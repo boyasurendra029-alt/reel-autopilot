@@ -1,0 +1,56 @@
+"""THE PUBLISHER: posts the newest made reel to Instagram with the official API."""
+import os, random, time
+
+from common import CFG, ROOT, ig, ig_user, now, telegram
+
+
+def wait_ready(cid, minutes=10):
+    for _ in range(minutes * 6):
+        st = ig("GET", cid, fields="status_code,status").get("status_code")
+        if st == "FINISHED":
+            return
+        if st in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"Instagram could not process the video ({st})")
+        time.sleep(10)
+    raise RuntimeError("Instagram took too long to process the video")
+
+
+def hosts(entry):
+    repo = os.environ["GITHUB_REPOSITORY"]
+    sha = os.environ.get("PUBLISH_SHA") or os.environ.get("GITHUB_REF_NAME", "main")
+    f = entry["folder"]
+    return [f"https://cdn.jsdelivr.net/gh/{repo}@{sha}/{f}",          # correct video type, fast CDN
+            f"https://raw.githubusercontent.com/{repo}/{sha}/{f}"]    # backup
+
+
+def publish(brain):
+    todo = [p for p in brain["posts"] if not p["published"] and not p.get("failed")]
+    if not todo:
+        print("Nothing to publish.")
+        return None
+    entry = todo[-1]
+    time.sleep(random.randint(0, 8 * 60))  # small random wait so timing looks natural
+
+    uid, username = ig_user()
+    lim = ig("GET", f"{uid}/content_publishing_limit", fields="quota_usage")
+    if (lim.get("data") or [{}])[0].get("quota_usage", 0) >= 10:
+        raise RuntimeError("Safety stop: 10+ API posts in the last 24 hours")
+
+    last = None
+    for base in hosts(entry):
+        try:
+            c = ig("POST", f"{uid}/media", media_type="REELS", video_url=f"{base}/reel.mp4",
+                   cover_url=f"{base}/reel.jpg", caption=entry["caption"], share_to_feed="true")
+            wait_ready(c["id"])
+            res = ig("POST", f"{uid}/media_publish", creation_id=c["id"])
+            entry.update(published=True, media_id=res["id"], published_at=now().isoformat())
+            print(f"🚀 PUBLISHED reel {entry['reel']} on @{username}: {res['id']}")
+            telegram(f"✅ Posted Reel {entry['reel']} ({'sales' if entry['reel'] == 'B' else 'growth'})\n"
+                     f"Topic: {entry['topic']}\nTesting: {entry['labels']}",
+                     photo=ROOT / entry["folder"] / "reel.jpg")
+            return entry
+        except Exception as e:
+            last = e
+            print("  publish try failed, trying backup host:", e)
+    entry["failed"] = str(last)[:300]
+    raise RuntimeError(f"Publishing failed: {last}")

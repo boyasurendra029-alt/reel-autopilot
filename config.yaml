@@ -1,0 +1,95 @@
+# ==================================================================
+#  REEL AUTOPILOT — settings. Ikkada matrame marchandi, code touch cheyyakandi.
+#  (GitHub lo ee file open chesi ✏️ edit -> "Commit changes")
+# ==================================================================
+
+page:
+  handle: "@nextversion_telugu"
+  audience: "18-35 Telugu people (students, job holders, homemakers) in AP & Telangana who want to earn money online"
+  language_style: >
+    Spoken Telugu in Telugu script, like friends talk. Common English words are OK
+    but write them in Telugu script (ex: జాబ్, సాలరీ, ఫోన్). Short, punchy, relatable, emotional.
+    No bookish Telugu.
+
+# ---------------- SALES ----------------
+cta_keyword: "START"            # Superprofile lo set chesina keyword ade undali
+# What the bridge may hint at. NEVER named in the reel.
+product_hint: "one high-income online skill that anyone can learn on a phone and earn from"
+banned_words:                   # these words will NEVER appear in a reel
+  - digital marketing
+  - freelancing
+  - freelance
+  - affiliate
+  - డిజిటల్ మార్కెటింగ్
+  - ఫ్రీలాన్సింగ్
+  - ఫ్రీలాన్స్
+  - అఫిలియేట్
+  - course
+  - కోర్స్
+  - గ్యారంటీ
+  - guaranteed
+
+# ---------------- REELS ----------------
+# A = pure content (growth).  B = pure content + bridge + CTA (sales)
+reels:
+  A: { points: 5 }
+  B: { points: 4 }              # + 2 lines bridge + CTA
+video_seconds: 5
+
+# Topic world: pure content that money-minded people love (NOT teaching the skills)
+topic_categories:
+  - money mindset (rich vs poor thinking)
+  - salary and job hard truths
+  - phone addiction and time wasting
+  - discipline and daily habits
+  - success psychology
+  - fear of future and staying stuck
+  - people psychology (respect, fake people, society pressure)
+  - 20s life lessons
+
+title_styles:
+  - "N signs (… సంకేతాలు)"
+  - "shock truth"
+  - "question"
+  - "mistakes list"
+  - "secret / nobody tells you"
+  - "rich vs poor comparison"
+
+bridge_types:
+  - "pain to skill: knowing all this is useless if you have no earning skill"
+  - "story: a normal person changed life with one online skill"
+  - "mistake: waiting only for a degree/job is the biggest mistake"
+  - "future fear: in the AI era people without a skill will be left behind"
+  - "easy path: with just a phone and 1 hour a day you can learn it"
+
+cta_types:
+  - "free gift: comment KEYWORD and get the free roadmap in DM"
+  - "curiosity: want the full method? comment KEYWORD"
+  - "question: want to learn this? comment KEYWORD"
+  - "challenge: only if you are serious, comment KEYWORD"
+  - "limited: only for the first 100 people, comment KEYWORD"
+
+# ---------------- LOOK ----------------
+theme:                          # only ONE background colour, text only black + red
+  background: "#F3E3C9"         # warm beige
+  text: "#111111"               # black
+  highlight: "#D11A1A"          # red (title keyword)
+  accent: "#D11A1A"             # red (numbers + CTA)
+
+# Instagram safe zones (pixels on a 1080x1920 reel). Nothing is written here.
+safe_zone:
+  top: 192                      # 10%
+  bottom: 326                   # 17%
+  right: 130                    # like/comment/share buttons
+
+# ---------------- BRAIN ----------------
+brain:
+  explore_rate: 0.2             # 20% experiments, 80% proven winners
+  min_tries: 3                  # an idea must be tried 3 times before it can be called a winner
+  score_after_hours: 48         # wait this long before judging a reel
+  topic_similarity_limit: 0.86  # 0-1. lower = stricter "never repeat"
+
+# ---------------- AI (free) ----------------
+ai:
+  text_models: ["gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-flash-latest"]
+  embed_model: "gemini-embedding-001"

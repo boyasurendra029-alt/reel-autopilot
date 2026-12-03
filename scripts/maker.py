@@ -1,0 +1,243 @@
+"""THE MAKER: unique topic -> Telugu text -> quality check -> 9:16 image (safe zones) -> 5 second video."""
+import base64, difflib, html, json, random, re, subprocess
+from pathlib import Path
+
+from common import CFG, EMB_FILE, POSTS, ROOT, cosine, embed, gemini, now
+
+W, H = 1080, 1920
+
+
+# ------------------------------------------------------------------ 1. NEVER-REPEAT TOPIC
+def used_topics(brain):
+    return [p["topic"] for p in brain["posts"]]
+
+
+def is_new(topic, vec, old_vecs, old_topics):
+    limit = CFG["brain"]["topic_similarity_limit"]
+    if vec is not None and old_vecs:
+        return max(cosine(vec, v) for v in old_vecs) < limit
+    return all(difflib.SequenceMatcher(None, topic.lower(), t.lower()).ratio() < 0.6 for t in old_topics)
+
+
+def pick_topic(brain, category, avoid_today=()):
+    old_topics = used_topics(brain) + list(avoid_today)
+    vectors = json.loads(EMB_FILE.read_text()) if EMB_FILE.exists() else {}
+    for attempt in range(3):
+        res = gemini(f"""Give 15 fresh, highly viral Instagram reel topic ideas for a Telugu page.
+Audience: {CFG['page']['audience']}.
+Category: {category}.
+Pure value content that this audience loves to share and save. Do NOT teach any online skill or business.
+Write each topic as one short line in Tenglish (roman letters).
+Do NOT repeat or rephrase any of these already-used topics: {old_topics[-120:]}
+Return JSON: {{"topics": ["..."]}}""")
+        cands = [t.strip() for t in res.get("topics", []) if t.strip()]
+        vecs = embed(cands) if cands else None
+        old_vecs = [vectors[t] for t in old_topics if t in vectors]
+        for i, t in enumerate(cands):
+            v = vecs[i] if vecs else None
+            if is_new(t, v, old_vecs, old_topics):
+                if v is not None:
+                    vectors[t] = v
+                    EMB_FILE.parent.mkdir(exist_ok=True)
+                    EMB_FILE.write_text(json.dumps(vectors))
+                return t
+        print(f"  all candidate topics were too similar to old ones, asking again ({attempt + 1})")
+    raise RuntimeError("Could not find a brand-new topic")
+
+
+# ------------------------------------------------------------------ 2. WRITE
+def write(brain, plan, topic, feedback=""):
+    reel, kw, n = plan["reel"], CFG["cta_keyword"], CFG["reels"][plan["reel"]]["points"]
+    rules = "\n".join(f"- {r}" for r in brain.get("playbook", [])) or "- (no data yet, use proven viral Telugu style)"
+    sales = ""
+    if reel == "B":
+        sales = f"""
+After the {n} points write the BRIDGE (exactly 2 short lines) and the CTA (1 line).
+- Bridge style: {plan['bridge_type']}
+- The bridge connects the feeling of the content to: {CFG['product_hint']}.
+  Hint lightly, like "ee skill nerchukunte phone tho online lo earn cheyochu". NEVER name the skill.
+- CTA style: {plan['cta_type'].replace('KEYWORD', kw)}
+- The CTA line must contain the English word {kw}. No price. No income promises."""
+    prompt = f"""You are the best Telugu Instagram reel writer. Page {CFG['page']['handle']}.
+Audience: {CFG['page']['audience']}
+Language: {CFG['page']['language_style']}
+
+Write ONE text-image reel on the topic: "{topic}"
+Title style: {plan['title_style']}
+
+Structure:
+- TITLE: scroll-stopping, max 8 words. Wrap the 1-2 most powerful words in **double stars** (they become red).
+- {n} POINTS: pure viral value (truths, psychology, mistakes, habits). Each point 8-16 words (1-2 lines):
+  a strong statement + why it matters, so it hits emotionally. No ** in points.
+  Do NOT talk about any skill, business, or earning method in the points.{sales}
+- caption: 2-3 short Telugu lines{' + "Comment ' + kw + '" line' if reel == 'B' else ' + ask to save/share'} + 6 hashtags.
+
+Lessons the brain learned from this page's real results (follow them):
+{rules}
+
+Never use these words: {CFG['banned_words']}
+{('FIX THESE PROBLEMS FROM YOUR LAST TRY: ' + feedback) if feedback else ''}
+
+Return JSON: {{"title": "...", "points": ["..."], "bridge": ["...", "..."], "cta": "...", "caption": "..."}}
+(bridge and cta only for this reel type: {'yes' if reel == 'B' else 'no, return empty'})"""
+    return gemini(prompt)
+
+
+# ------------------------------------------------------------------ 3. QUALITY CHECK
+def check(c, reel):
+    problems = []
+    n = CFG["reels"][reel]["points"]
+    text = " ".join([c.get("title", ""), *c.get("points", []), *(c.get("bridge") or []),
+                     c.get("cta") or "", c.get("caption", "")]).lower()
+    for w in CFG["banned_words"]:
+        if w.lower() in text:
+            problems.append(f"banned word used: {w}")
+    if len(c.get("title", "").split()) > 10:
+        problems.append("title too long (max 8 words)")
+    if "**" not in c.get("title", ""):
+        problems.append("title has no **highlighted** word")
+    pts = c.get("points", [])
+    if len(pts) != n:
+        problems.append(f"need exactly {n} points, got {len(pts)}")
+    for p in pts:
+        if len(p.split()) > 18:
+            problems.append(f"point too long (max 16 words): {p}")
+        if len(p.split()) < 6:
+            problems.append(f"point too short (write 1-2 full lines, 8-16 words): {p}")
+    if reel == "B":
+        if len(c.get("bridge") or []) != 2:
+            problems.append("bridge must be exactly 2 lines")
+        if CFG["cta_keyword"].upper() not in (c.get("cta") or "").upper():
+            problems.append(f"CTA must contain {CFG['cta_keyword']}")
+    if not re.search(r"[ఀ-౿]", c.get("title", "")):
+        problems.append("title must be in Telugu script")
+    return problems
+
+
+# ------------------------------------------------------------------ 4. DESIGN (HTML -> JPG)
+def rich(t):
+    return re.sub(r"\*\*(.+?)\*\*", r'<span class="hl">\1</span>', html.escape(t or ""))
+
+
+def page_html(c, reel):
+    t, sz = CFG["theme"], CFG["safe_zone"]
+    fonts = (ROOT / "assets" / "fonts").as_uri()
+    items = [f'<div class="pt"><span class="n">{i}.</span><span>{rich(p)}</span></div>'
+             for i, p in enumerate(c["points"], 1)]
+    if reel == "B":
+        kw = CFG["cta_keyword"]
+        items += [f'<p class="br">{rich(b)}</p>' for b in c["bridge"]]
+        cta = re.sub(rf"[\"'“”‘’]*{re.escape(kw)}[\"'“”‘’]*", f'<b class="kw">{kw}</b>',
+                     rich(c["cta"]).replace("&quot;", '"').replace("&#x27;", "'"), flags=re.I)
+        items.append(f'<div class="cta">{cta}</div>')
+    body = "".join(items)
+    return f"""<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{{font-family:Rama;src:url('{fonts}/Ramabhadra.ttf')}}
+@font-face{{font-family:Noto;src:url('{fonts}/NotoSansTelugu.ttf');font-weight:100 900}}
+*{{margin:0;padding:0;box-sizing:border-box}}
+html,body{{width:{W}px;height:{H}px;overflow:hidden;background:{t['background']};color:{t['text']};font-family:Noto,sans-serif}}
+:root{{--s:1}}
+#box{{position:absolute;top:{sz['top'] + 16}px;left:60px;right:{sz['right']}px;bottom:{sz['bottom'] + 16}px;
+      display:flex;flex-direction:column;overflow:hidden}}
+h1{{text-align:center;font-family:Rama;font-size:calc(128px*var(--s));line-height:1.25;font-weight:400;padding:0 6px;
+    text-shadow:0 0 1px {t['text']}}}
+.line{{width:calc(220px*var(--s));height:calc(8px*var(--s));background:{t['accent']};border-radius:8px;margin:calc(22px*var(--s)) auto 0}}
+.hl{{color:{t['highlight']}}}
+#body{{margin-top:calc(36px*var(--s))}}
+.pt{{display:flex;gap:16px;font-size:calc(48px*var(--s));font-weight:700;line-height:1.42;margin-bottom:calc(26px*var(--s));overflow:hidden}}
+.n{{color:{t['accent']};font-family:Rama;min-width:1.2em}}
+.br{{font-size:calc(48px*var(--s));font-weight:700;line-height:1.45;margin-bottom:calc(14px*var(--s))}}
+.cta{{margin-top:calc(16px*var(--s));color:{t['accent']};font-family:Rama;font-size:calc(58px*var(--s));line-height:1.35}}
+.kw{{font-family:sans-serif;font-weight:900;color:{t['accent']}}}
+.handle{{margin-top:auto;padding-top:14px;font-size:30px;font-weight:700;color:{t['text']};clear:both}}
+</style></head><body><div id="box">
+<h1>{rich(c['title'])}</h1><div class="line"></div>
+<div id="body">{body}</div>
+<div class="handle">{html.escape(CFG['page']['handle'])}</div>
+</div><script>
+const box=document.getElementById('box');
+function fits(){{return box.scrollHeight<=box.clientHeight+1}}
+function setS(v){{document.documentElement.style.setProperty('--s',v)}}
+document.fonts.ready.then(()=>{{
+  let s=1.5; setS(s);
+  while(!fits()&&s>0.6){{s-=0.02;setS(s)}}
+  window.FIT={{ok:fits(),scale:s}};
+}});
+</script></body></html>"""
+
+
+def render_image(c, reel, out):
+    from playwright.sync_api import sync_playwright
+    tmp = out.with_suffix(".html")
+    tmp.write_text(page_html(c, reel), encoding="utf-8")
+    with sync_playwright() as pw:
+        b = pw.chromium.launch()
+        pg = b.new_page(viewport={"width": W, "height": H})
+        pg.goto(tmp.as_uri())
+        pg.wait_for_function("window.FIT !== undefined")
+        pg.wait_for_timeout(300)
+        fit = pg.evaluate("window.FIT")
+        pg.screenshot(path=str(out), type="jpeg", quality=93)
+        b.close()
+    tmp.unlink()
+    return fit
+
+
+# ------------------------------------------------------------------ 5. VIDEO (5 seconds)
+def make_video(img, out):
+    secs = CFG["video_seconds"]
+    music = sorted((ROOT / "assets" / "music").glob("*.mp3")) + sorted((ROOT / "assets" / "music").glob("*.m4a"))
+    cmd = ["ffmpeg", "-y", "-loop", "1", "-framerate", "30", "-i", str(img)]
+    if music:
+        track = random.choice(music)
+        cmd += ["-i", str(track)]
+        af = f"afade=t=in:d=0.3,afade=t=out:st={secs - 0.6}:d=0.6"
+    else:
+        cmd += ["-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo"]
+        af = "anull"
+    cmd += ["-t", str(secs), "-map", "0:v", "-map", "1:a", "-vf", f"scale={W}:{H},format=yuv420p",
+            "-af", af, "-c:v", "libx264", "-preset", "veryfast", "-tune", "stillimage", "-crf", "20",
+            "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-movflags", "+faststart", "-shortest", str(out)]
+    subprocess.run(cmd, check=True, capture_output=True)
+    return music and track.name
+
+
+# ------------------------------------------------------------------ MAKE ONE REEL
+def make_reel(brain, plan, content=None):
+    reel = plan["reel"]
+    today_topics = [p["topic"] for p in brain["posts"] if p.get("made_on") == now().strftime("%Y-%m-%d")]
+    topic = content["topic"] if content else pick_topic(brain, plan["topic_category"], today_topics)
+    print(f"🎯 Reel {reel} | topic: {topic}")
+
+    stamp = now().strftime("%Y%m%d-%H%M") + reel
+    folder = POSTS / stamp
+    folder.mkdir(parents=True, exist_ok=True)
+
+    feedback = ""
+    for attempt in range(4):
+        c = content or write(brain, plan, topic, feedback)
+        problems = check(c, reel)
+        if not problems:
+            fit = render_image(c, reel, folder / "reel.jpg")
+            if fit["ok"]:
+                break
+            problems = ["text too long, does not fit the safe area. Make title and points shorter."]
+        if content:
+            raise RuntimeError(f"Test content failed: {problems}")
+        feedback = "; ".join(problems)
+        print(f"  quality check failed ({feedback}), rewriting...")
+    else:
+        raise RuntimeError("Could not write a reel that passes quality check: " + feedback)
+
+    track = make_video(folder / "reel.jpg", folder / "reel.mp4")
+    labels = {"topic_category": plan["topic_category"], "title_style": plan["title_style"]}
+    if reel == "B":
+        labels.update(bridge_type=plan["bridge_type"], cta_type=plan["cta_type"])
+    entry = {"id": stamp, "reel": reel, "topic": topic, "title": c["title"], "points": c["points"],
+             "bridge": c.get("bridge") if reel == "B" else None, "cta": c.get("cta") if reel == "B" else None,
+             "caption": c["caption"], "labels": labels, "music": track or "silent",
+             "why": {k: v for k, v in plan.items() if k.startswith("why_")},
+             "made_on": now().strftime("%Y-%m-%d"), "folder": f"posts/{stamp}", "published": False}
+    brain["posts"].append(entry)
+    print(f"✅ Made {folder} (text scale {fit['scale']:.2f})")
+    return entry
