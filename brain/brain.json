@@ -246,7 +246,9 @@
    },
    "made_on": "2026-12-05",
    "folder": "posts/20261205-0320B",
-   "published": false
+   "published": true,
+   "manual": true,
+   "published_at": "2026-12-05T03:20:59.670573+05:30"
   }
  ],
  "playbook": [],
