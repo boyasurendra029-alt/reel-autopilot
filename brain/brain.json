@@ -210,6 +210,43 @@
    "published": true,
    "manual": true,
    "published_at": "2026-12-04T21:41:43.420532+05:30"
+  },
+  {
+   "id": "20261205-0320B",
+   "reel": "B",
+   "topic": "Puttina ooru vadilesi city ki velli, rent room lo okadive kurchuni tiffin tinte vache gurtu.",
+   "title": "ఇంట్లో **ఆనందం** వర్సెస్ సిటీలో **ఒంటరితనం**",
+   "points": [
+    "అమ్మ చేతి వంటతో స్టార్ట్ అయ్యే రోజు, ఒంటరిగా రూమ్‌లో చల్లారిన టిఫిన్‌తో ముగిసిపోతుంది.",
+    "చుట్టూ నలుగురు ఉంటే నవ్వే నువ్వు, ఇప్పుడు ఫోన్ స్క్రీన్‌తో మాట్లాడుకోవడం అలవాటు చేసుకుంటావు.",
+    "సాలరీ పడినప్పుడు వచ్చే కిక్ కంటే, ఊరు వెళ్లే ట్రైన్ టికెట్ బుక్ చేసుకునేప్పుడే ఎక్కువ ఆనందం ఉంటుంది.",
+    "ఎవరికీ ఏది చెప్పుకోలేక, నీ కష్టాన్ని నీలోనే దాచుకుని రాత్రిళ్లు రూమ్‌లో ఒంటరిగా ఏడుస్తావు."
+   ],
+   "bridge": [
+    "ఇలాంటి లైఫ్ మార్చుకోవాలనిపਿలా ఫోన్‌తోనే ఆన్‌లైన్‌లో సంపాదించే ఒక హై-ఇన్కమ్ స్కిల్ నేర్చుకోండి.",
+    "ఎవరి కింద పని చేయకుండా సొంతంగా ఎర్న్ చేసే ఛాన్స్ ఉంటుంది."
+   ],
+   "cta": "ఇప్పుడే comment START చేయండి, ఫ్రీ రోడ్‌మ్యాప్ మీ DMకి వస్తుంది.",
+   "caption": "ఊరు వదిలి సిటీకి వచ్చిన ప్రతీ ఒక్కరికి ఈ బాధ అర్థమవుతుంది. ఇలాంటి లైఫ్ నుంచి బయటపడాలని ఉందా? Comment START మరియు మీ ఫ్రీ రోడ్‌మ్యాప్ పొందండి.\n\n#nextversiontelugu #telugureels #emotions #citylife #onlineearnings #teluguupdates",
+   "labels": {
+    "topic_category": "money mindset (rich vs poor thinking)",
+    "title_style": "rich vs poor comparison",
+    "pose": "sad",
+    "char_place": "top-right",
+    "char_size": "small",
+    "bridge_type": "story: a normal person changed life with one online skill",
+    "cta_type": "free gift: comment KEYWORD and get the free roadmap in DM"
+   },
+   "music": "silent",
+   "why": {
+    "why_topic": "testing",
+    "why_title": "testing",
+    "why_bridge": "testing",
+    "why_cta": "testing"
+   },
+   "made_on": "2026-12-05",
+   "folder": "posts/20261205-0320B",
+   "published": false
   }
  ],
  "playbook": [],
