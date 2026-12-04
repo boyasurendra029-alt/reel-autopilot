@@ -99,6 +99,43 @@
    "published": true,
    "manual": true,
    "published_at": "2026-12-04T17:32:51.747770+05:30"
+  },
+  {
+   "id": "20261204-1804B",
+   "reel": "B",
+   "topic": "Roju ratri padukune mundu phone lo reels chusi, poddunna late ga levadam valla waste avutunna morning hours.",
+   "title": "ప్రతిరోజు మనం చేసే **పెద్ద** తప్పులు",
+   "points": [
+    "రాత్రి పడుకునే ముందు గంటల తరబడి రీల్స్ చూస్తూ కంటి నిద్ర పాడుచేసుకోవడం అలవాటు అయిపోయింది.",
+    "ఉదయం లేవాల్సిన టైంకి అలారం ఆఫ్ చేసి మళ్లీ పడుకోవడం వల్ల రోజంతా సోమరితనం పెరుగుతుంది.",
+    "పొద్దున్నే విలువైన సమయం వేస్ట్ అవ్వడం వల్ల ఆ రోజంతా ఏదో కోల్పోయిన అసంతృప్తి మిగులుతుంది.",
+    "ఈ చిన్న చెడ్డ అలవాటే మన జీవితంలో పెద్ద లక్షణాలను దూరం చేస్తోంది అని గ్రహించండి."
+   ],
+   "bridge": [
+    "సమయం వృథా కాకుండా కేవలం ఫోన్ తో రోజుకి ఒక్క గంట కేటాయించి",
+    "ఈ ఒక్క హై-ఇన్కమ్ స్కిల్ నేర్చుకుంటే ఆన్లైన్ లో ఈజీగా సంపాదించవచ్చు."
+   ],
+   "cta": "ఇలాంటి వాళ్ళ కోసం మాత్రమే, వెంటనే START అని కామెంట్ చేయండి.",
+   "caption": "ప్రతిరోజు రాత్రి చేసే ఈ చిన్న తప్పు మన భవిష్యత్తును ఎలా మారుస్తుందో తెలుసా? ఆలస్యం చేయకుండా ఇప్పుడే మార్పు మొదలుపెట్టండి.\n\nComment START\n\n#telugureels #moneymaking #telugu #habitsthatchangelives #onlinemoney #nextversiontelugu",
+   "labels": {
+    "topic_category": "discipline and daily habits",
+    "title_style": "mistakes list",
+    "pose": "stressed",
+    "char_place": "bottom-right",
+    "char_size": "small",
+    "bridge_type": "easy path: with just a phone and 1 hour a day you can learn it",
+    "cta_type": "limited: only for the first 100 people, comment KEYWORD"
+   },
+   "music": "silent",
+   "why": {
+    "why_topic": "testing",
+    "why_title": "testing",
+    "why_bridge": "testing",
+    "why_cta": "testing"
+   },
+   "made_on": "2026-12-04",
+   "folder": "posts/20261204-1804B",
+   "published": false
   }
  ],
  "playbook": [],
