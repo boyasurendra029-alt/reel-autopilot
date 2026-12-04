@@ -96,7 +96,9 @@
    },
    "made_on": "2026-12-04",
    "folder": "posts/20261204-1732A",
-   "published": false
+   "published": true,
+   "manual": true,
+   "published_at": "2026-12-04T17:32:51.747770+05:30"
   }
  ],
  "playbook": [],
