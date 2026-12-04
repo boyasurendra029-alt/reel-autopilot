@@ -47,7 +47,7 @@ Return JSON: {{"topics": ["..."]}}""")
 
 # ------------------------------------------------------------------ 2. WRITE
 def poses():
-    return sorted(p.stem for p in (ROOT / "assets" / "character").glob("*.png"))
+    return sorted(p.stem for p in (ROOT / "assets" / "character").rglob("*.png"))
 
 
 def write(brain, plan, topic, feedback=""):
@@ -125,7 +125,7 @@ def rich(t):
 
 
 def char_uri(pose):
-    files = {p.stem: p for p in (ROOT / "assets" / "character").glob("*.png")}
+    files = {p.stem: p for p in (ROOT / "assets" / "character").rglob("*.png")}
     if not files:
         return None
     f = files.get(pose) or random.choice(list(files.values()))
