@@ -46,6 +46,10 @@ Return JSON: {{"topics": ["..."]}}""")
 
 
 # ------------------------------------------------------------------ 2. WRITE
+def poses():
+    return sorted(p.stem for p in (ROOT / "assets" / "character").glob("*.png"))
+
+
 def write(brain, plan, topic, feedback=""):
     reel, kw, n = plan["reel"], CFG["cta_keyword"], CFG["reels"][plan["reel"]]["points"]
     rules = "\n".join(f"- {r}" for r in brain.get("playbook", [])) or "- (no data yet, use proven viral Telugu style)"
@@ -70,6 +74,7 @@ Structure:
 - {n} POINTS: pure viral value (truths, psychology, mistakes, habits). Each point 8-16 words (1-2 lines):
   a strong statement + why it matters, so it hits emotionally. No ** in points.
   Do NOT talk about any skill, business, or earning method in the points.{sales}
+- pose: pick the character pose whose emotion best matches this reel, from {poses() or ["none"]}
 - caption: 2-3 short Telugu lines{' + "Comment ' + kw + '" line' if reel == 'B' else ' + ask to save/share'} + 6 hashtags.
 
 Lessons the brain learned from this page's real results (follow them):
@@ -78,7 +83,7 @@ Lessons the brain learned from this page's real results (follow them):
 Never use these words: {CFG['banned_words']}
 {('FIX THESE PROBLEMS FROM YOUR LAST TRY: ' + feedback) if feedback else ''}
 
-Return JSON: {{"title": "...", "points": ["..."], "bridge": ["...", "..."], "cta": "...", "caption": "..."}}
+Return JSON: {{"title": "...", "points": ["..."], "bridge": ["...", "..."], "cta": "...", "caption": "...", "pose": "..."}}
 (bridge and cta only for this reel type: {'yes' if reel == 'B' else 'no, return empty'})"""
     return gemini(prompt)
 
@@ -119,6 +124,19 @@ def rich(t):
     return re.sub(r"\*\*(.+?)\*\*", r'<span class="hl">\1</span>', html.escape(t or ""))
 
 
+def char_uri(pose):
+    files = {p.stem: p for p in (ROOT / "assets" / "character").glob("*.png")}
+    if not files:
+        return None
+    f = files.get(pose) or random.choice(list(files.values()))
+    return "data:image/png;base64," + base64.b64encode(f.read_bytes()).decode()
+
+
+PLACES = {"top-right": (0.0, "r"), "top-left": (0.0, "l"), "middle-right": (0.5, "r"),
+          "middle-left": (0.5, "l"), "bottom-right": (1.0, "r"), "bottom-left": (1.0, "l")}
+SIZES = {"large": 0.68, "medium": 0.56, "small": 0.44}
+
+
 def page_html(c, reel):
     t, sz = CFG["theme"], CFG["safe_zone"]
     fonts = (ROOT / "assets" / "fonts").as_uri()
@@ -130,7 +148,20 @@ def page_html(c, reel):
         cta = re.sub(rf"[\"'“”‘’]*{re.escape(kw)}[\"'“”‘’]*", f'<b class="kw">{kw}</b>',
                      rich(c["cta"]).replace("&quot;", '"').replace("&#x27;", "'"), flags=re.I)
         items.append(f'<div class="cta">{cta}</div>')
-    body = "".join(items)
+    uri = char_uri(c.get("pose"))
+    v, side = PLACES.get(c.get("char_place"), (1.0, "r"))
+    sizes = list(SIZES)
+    start = sizes.index(c.get("char_size", "medium")) if c.get("char_size") in SIZES else 1
+    fracs = [SIZES[k] for k in sizes[start:]]
+    fl = "right" if side == "r" else "left"
+    char = ""
+    # right side: text hugs the body shape (natural). left side: straight text edge (clean)
+    shape = f"shape-outside:url({uri});shape-image-threshold:.45;shape-margin:22px;" if side == "r" else ""
+    if uri:
+        char = (f'<div id="sp" style="float:{fl};width:0;height:0"></div>'
+                f'<img id="ch" src="{uri}" style="float:{fl};clear:{fl};{shape}'
+                f'margin-{"left" if side == "r" else "right"}:{18 if side == "r" else 30}px">')
+    body = char + "".join(items)
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{{font-family:Rama;src:url('{fonts}/Ramabhadra.ttf')}}
 @font-face{{font-family:Noto;src:url('{fonts}/NotoSansTelugu.ttf');font-weight:100 900}}
@@ -138,31 +169,60 @@ def page_html(c, reel):
 html,body{{width:{W}px;height:{H}px;overflow:hidden;background:{t['background']};color:{t['text']};font-family:Noto,sans-serif}}
 :root{{--s:1}}
 #box{{position:absolute;top:{sz['top'] + 16}px;left:60px;right:{sz['right']}px;bottom:{sz['bottom'] + 16}px;
-      display:flex;flex-direction:column;overflow:hidden}}
+      display:flex;flex-direction:column}}
 h1{{text-align:center;font-family:Rama;font-size:calc(128px*var(--s));line-height:1.25;font-weight:400;padding:0 6px;
     text-shadow:0 0 1px {t['text']}}}
-.line{{width:calc(220px*var(--s));height:calc(8px*var(--s));background:{t['accent']};border-radius:8px;margin:calc(22px*var(--s)) auto 0}}
+.line{{width:calc(220px*var(--s));height:calc(8px*var(--s));background:{t['accent']};border-radius:8px;margin:calc(22px*var(--s)) auto 0;flex-shrink:0}}
 .hl{{color:{t['highlight']}}}
-#body{{margin-top:calc(36px*var(--s))}}
-.pt{{display:flex;gap:16px;font-size:calc(48px*var(--s));font-weight:700;line-height:1.42;margin-bottom:calc(26px*var(--s));overflow:hidden}}
-.n{{color:{t['accent']};font-family:Rama;min-width:1.2em}}
+#body{{margin-top:calc(36px*var(--s));flex:1 1 0;min-height:0}}
+#ch{{display:block;filter:drop-shadow(0 8px 16px rgba(70,48,28,.16)) sepia(.06)}}
+.pt{{display:flex;gap:16px;font-size:calc(48px*var(--s));font-weight:700;line-height:1.42;margin-bottom:calc(26px*var(--s))}}
+.pt span:last-child{{display:block}}
+.n{{color:{t['accent']};font-family:Rama;min-width:1.2em;flex-shrink:0}}
 .br{{font-size:calc(48px*var(--s));font-weight:700;line-height:1.45;margin-bottom:calc(14px*var(--s))}}
 .cta{{margin-top:calc(16px*var(--s));color:{t['accent']};font-family:Rama;font-size:calc(58px*var(--s));line-height:1.35}}
 .kw{{font-family:sans-serif;font-weight:900;color:{t['accent']}}}
-.handle{{margin-top:auto;padding-top:14px;font-size:30px;font-weight:700;color:{t['text']};clear:both}}
+.handle{{padding-top:14px;font-size:30px;font-weight:700;color:{t['text']};text-align:{"left" if side == "r" else "right"};position:relative;z-index:2}}
 </style></head><body><div id="box">
 <h1>{rich(c['title'])}</h1><div class="line"></div>
 <div id="body">{body}</div>
 <div class="handle">{html.escape(CFG['page']['handle'])}</div>
 </div><script>
-const box=document.getElementById('box');
-function fits(){{return box.scrollHeight<=box.clientHeight+1}}
-function setS(v){{document.documentElement.style.setProperty('--s',v)}}
-document.fonts.ready.then(()=>{{
-  let s=1.5; setS(s);
-  while(!fits()&&s>0.6){{s-=0.02;setS(s)}}
-  window.FIT={{ok:fits(),scale:s}};
-}});
+const box=document.getElementById('box'), bd=document.getElementById('body');
+const ch=document.getElementById('ch'), sp=document.getElementById('sp');
+const V={v}, FR={fracs}, BLEED=0.10;
+const texts=[...document.querySelectorAll('h1,.pt,.br,.cta')];
+function setS(x){{document.documentElement.style.setProperty('--s',x)}}
+function place(fr){{
+  if(!ch) return;
+  const bh=bd.clientHeight, bw=bd.clientWidth;
+  let h=fr*bh; const ar=ch.naturalWidth/ch.naturalHeight;
+  if(h*ar>0.45*bw) h=0.45*bw/ar;                  // never take more than 45% of the width
+  ch.style.height=h+'px'; ch.style.width=(h*ar)+'px';
+  const bleed=V===1?h*BLEED:0;                     // bottom poses step slightly out of the frame
+  sp.style.height=Math.max(0,(bh-h)*V+bleed)+'px';
+}}
+function fits(){{
+  const bb=bd.getBoundingClientRect().bottom+1, xb=box.getBoundingClientRect().bottom+1;
+  if(texts.some(e=>e.getBoundingClientRect().bottom>bb)) return false;
+  const hd=document.querySelector('.handle').getBoundingClientRect();
+  if(hd.bottom>xb) return false;
+  if(ch){{ const c=ch.getBoundingClientRect();     // text must never touch the character box edge zone
+    for(const e of texts){{ const r=e.getBoundingClientRect();
+      if(e.tagName==='H1' && r.bottom>c.top && r.top<c.bottom) return false; }} }}
+  return true;
+}}
+async function run(){{
+  await document.fonts.ready;
+  if(ch && !ch.complete) await new Promise(r=>ch.onload=r);
+  for(let i=0;i<FR.length;i++){{
+    let s=1.5; setS(s); place(FR[i]);
+    while(!fits()&&s>0.6){{s-=0.02;setS(s);place(FR[i])}}
+    if(fits() && (s>=0.8 || i===FR.length-1)){{ window.FIT={{ok:true,scale:s,size:i}}; return; }}
+  }}
+  window.FIT={{ok:fits(),scale:0.6,size:FR.length-1}};
+}}
+run();
 </script></body></html>"""
 
 
@@ -213,9 +273,15 @@ def make_reel(brain, plan, content=None):
     folder = POSTS / stamp
     folder.mkdir(parents=True, exist_ok=True)
 
+    last = next((p["labels"] for p in reversed(brain["posts"])), {})
+    place = random.choice([k for k in PLACES if k != last.get("char_place")])
+    size = random.choice([k for k in SIZES if k != last.get("char_size")])
+
     feedback = ""
     for attempt in range(4):
         c = content or write(brain, plan, topic, feedback)
+        c.setdefault("char_place", place)
+        c.setdefault("char_size", size)
         problems = check(c, reel)
         if not problems:
             fit = render_image(c, reel, folder / "reel.jpg")
@@ -230,7 +296,9 @@ def make_reel(brain, plan, content=None):
         raise RuntimeError("Could not write a reel that passes quality check: " + feedback)
 
     track = make_video(folder / "reel.jpg", folder / "reel.mp4")
-    labels = {"topic_category": plan["topic_category"], "title_style": plan["title_style"]}
+    labels = {"topic_category": plan["topic_category"], "title_style": plan["title_style"],
+              "pose": c.get("pose"), "char_place": c["char_place"],
+              "char_size": list(SIZES)[min(len(SIZES) - 1, list(SIZES).index(c["char_size"]) + fit.get("size", 0))]}
     if reel == "B":
         labels.update(bridge_type=plan["bridge_type"], cta_type=plan["cta_type"])
     entry = {"id": stamp, "reel": reel, "topic": topic, "title": c["title"], "points": c["points"],
