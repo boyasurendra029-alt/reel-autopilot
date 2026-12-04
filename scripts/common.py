@@ -31,31 +31,64 @@ def save_brain(b):
 
 
 # ------------------------------------------------------------ Gemini (free tier)
+_MODELS = None
+
+
+def text_models():
+    """Your chosen models first, then any other free 'flash' model Google currently offers."""
+    global _MODELS
+    if _MODELS is not None:
+        return _MODELS
+    models = list(CFG["ai"]["text_models"])
+    try:
+        r = requests.get("https://generativelanguage.googleapis.com/v1beta/models",
+                         params={"key": os.environ["GEMINI_API_KEY"], "pageSize": 200}, timeout=60)
+        for m in r.json().get("models", []):
+            name = m["name"].replace("models/", "")
+            bad = ("image", "tts", "audio", "live", "embedding", "vision", "exp", "preview")
+            if ("flash" in name and "generateContent" in m.get("supportedGenerationMethods", [])
+                    and not any(x in name for x in bad) and name not in models):
+                models.append(name)
+    except Exception as e:
+        print("  could not list Gemini models:", e)
+    _MODELS = models
+    return models
+
+
 def gemini(prompt, want_json=True, temperature=0.9):
+    """Patient Gemini call: tries every model, waits and retries for ~10 min when Google is busy."""
     key = os.environ["GEMINI_API_KEY"]
     cfg = {"temperature": temperature}
     if want_json:
         cfg["responseMimeType"] = "application/json"
     body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": cfg}
-    last = None
-    for model in CFG["ai"]["text_models"]:
-        for attempt in range(3):
-            r = requests.post(
-                f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                params={"key": key}, json=body, timeout=180)
+    models, last = text_models(), None
+    for rnd, wait in enumerate([20, 60, 120, 240, 0]):
+        for model in list(models):
+            try:
+                r = requests.post(
+                    f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                    params={"key": key}, json=body, timeout=180)
+            except Exception as e:
+                last = f"{model}: {e}"
+                continue
             if r.status_code == 200:
                 try:
                     txt = r.json()["candidates"][0]["content"]["parts"][0]["text"]
                     return json.loads(txt) if want_json else txt
-                except Exception as e:  # blocked / malformed answer -> retry
+                except Exception as e:  # blocked / malformed answer -> try next
                     last = f"{model}: bad answer {e}"
-            else:
-                last = f"{model}: {r.status_code} {r.text[:200]}"
-                if r.status_code in (400, 404):
-                    break  # model not available -> next model
-            print("  gemini retry:", last)
-            time.sleep(15 * (attempt + 1))
-    raise RuntimeError("Gemini failed: " + str(last))
+                    continue
+            last = f"{model}: {r.status_code} {r.text[:200]}"
+            if r.status_code in (400, 404):
+                models.remove(model)  # model not available any more
+            print("  gemini busy/failed ->", last[:160])
+        if not models:
+            break
+        if wait:
+            print(f"  Google AI busy, waiting {wait}s then trying again (round {rnd + 2}/5)...")
+            time.sleep(wait)
+    raise RuntimeError("Gemini failed after ~10 min of retries: " + str(last))
 
 
 def embed(texts):
