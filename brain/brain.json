@@ -138,6 +138,43 @@
    "published": true,
    "manual": true,
    "published_at": "2026-12-04T18:05:35.183111+05:30"
+  },
+  {
+   "id": "20261204-1819B",
+   "reel": "B",
+   "topic": "Evaro ocharu, meeru inka em chestunnaru ani question cheste, andari mundu insult ayinappudu vache kopam.",
+   "title": "ఇన్సల్ట్ అయ్యాక వచ్చే **కసే** నిన్ను మార్చేయాలి",
+   "points": [
+    "ఎవరో వచ్చి ఏం చేస్తున్నావ్ అని అడిగినప్పుడు కలిగే మంట జీవితాన్ని మార్చేస్తుంది.",
+    "బంధువుల ముందు తలవంచుకోవాల్సి వచ్చినప్పుడు వచ్చే ఆ రోత నిద్రలేకుండా చేస్తుంది.",
+    "నాలుగు డబ్బులు చేతిలో లేకపోతే సొంత వాళ్ళే మనల్ని లెక్కచేయని నిజం తెలుస్తుంది.",
+    "ఇతరుల ముందు నవ్వులపాలైన ప్రతిసారీ మన కసి మరింత పెరగాలి కానీ ఆగిపోకూడదు."
+   ],
+   "bridge": [
+    "ఇలాంటి అవమానాలన్నీ మరచిపోవాలంటే నీకు కావాల్సింది ఒకే ఒక్క పవర్ఫుల్ ఆన్‌లైన్ స్కిల్.",
+    "ఈ ఒక్క స్కిల్ నీ ఫోన్ ద్వారా నేర్చుకుంటే ఎవరిపై ఆధారపడకుండా ఆన్‌లైన్‌లో ఎర్న్ చేయొచ్చు."
+   ],
+   "cta": "ఫుల్ మెథడ్ కావాలంటే వెంటనే START అని కామెంట్ చేయండి",
+   "caption": "అవమానాలే నిన్ను సక్సెస్ వైపు నడిపిస్తాయి. ఇంకెవరి ముందు తలవంచకుండా ఉండాలంటే ఈ ఒక్క ఛాన్స్ తీసుకో.\n\nఫుల్ మెథడ్ కావాలంటే వెంటనే START అని కామెంట్ చేయండి.\n\n#nextversiontelugu #telugureels #moneymaking #telugu #inspirational #successmindset",
+   "labels": {
+    "topic_category": "people psychology (respect, fake people, society pressure)",
+    "title_style": "rich vs poor comparison",
+    "pose": "serious",
+    "char_place": "top-right",
+    "char_size": "small",
+    "bridge_type": "pain to skill: knowing all this is useless if you have no earning skill",
+    "cta_type": "curiosity: want the full method? comment KEYWORD"
+   },
+   "music": "silent",
+   "why": {
+    "why_topic": "testing",
+    "why_title": "testing",
+    "why_bridge": "testing",
+    "why_cta": "testing"
+   },
+   "made_on": "2026-12-04",
+   "folder": "posts/20261204-1819B",
+   "published": false
   }
  ],
  "playbook": [],
