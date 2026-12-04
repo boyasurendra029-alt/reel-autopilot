@@ -177,6 +177,37 @@
    "published": true,
    "manual": true,
    "published_at": "2026-12-04T18:19:44.010037+05:30"
+  },
+  {
+   "id": "20261204-2140A",
+   "reel": "A",
+   "topic": "Evado oka roju success avtav ante nammanu, kani roju badhapadadam thappa em cheyyalem kada anukune aasa.",
+   "title": "సక్సెస్ అవుతావు అంటే **ఎవడూ** నమ్మట్లేదా?",
+   "points": [
+    "ప్రతి రోజూ కష్టపడటం తప్ప భవిష్యత్తు మీద ఏ మాత్రం నమ్మకం లేని పరిస్థితి చాలా భయంకరంగా ఉంటుంది.",
+    "ఎవరికైనా మన కష్టం చెబితే సింపతి ఇస్తారు కానీ మన అప్పులు తీర్చరుగా.",
+    "ఉన్న పరిస్థితులు చూసి మనల్ని మనమే తక్కువ చేసుకునే రోజులు వస్తే ప్రాణం ఉక్కిరిబిక్కిరి అవుతుంది.",
+    "ఎవరో వస్తారు ఉద్ధరిస్తారు అని ఎదురుచూడటం మానితేనే మన బతుకు మారుతుంది.",
+    "రేపటి రోజు ఎలా గడుస్తుందో అనే భయంతోనే ప్రతి రాత్రి నిద్రలేకుండా గడిచిపోతుంది."
+   ],
+   "bridge": null,
+   "cta": null,
+   "caption": "ఈ పరిస్థితి ఎవరికీ రాకూడదు.\n\nసేవ్ చేయండి, కష్టంలో ఉన్న మీ ఫ్రెండ్ కి షేర్ చేయండి.\n\n#nextversiontelugu #telugumotivations #lifequotes #telugufacts #struggle #telugureels",
+   "labels": {
+    "topic_category": "success psychology",
+    "title_style": "shock truth",
+    "pose": "stressed",
+    "char_place": "middle-left",
+    "char_size": "large"
+   },
+   "music": "silent",
+   "why": {
+    "why_topic": "testing",
+    "why_title": "testing"
+   },
+   "made_on": "2026-12-04",
+   "folder": "posts/20261204-2140A",
+   "published": false
   }
  ],
  "playbook": [],
