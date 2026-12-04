@@ -103,17 +103,30 @@ def ig_user():
 
 
 # ------------------------------------------------------------ Telegram (optional, free)
-def telegram(text, photo=None):
+def telegram(text, photo=None, video=None):
     tok, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
     if not tok or not chat:
-        return
+        return False
     try:
-        if photo:
+        if video:
+            with open(video, "rb") as f:
+                r = requests.post(f"https://api.telegram.org/bot{tok}/sendVideo",
+                                  data={"chat_id": chat, "caption": text[:1000], "supports_streaming": "true"},
+                                  files={"video": f}, timeout=180)
+        elif photo:
             with open(photo, "rb") as f:
-                requests.post(f"https://api.telegram.org/bot{tok}/sendPhoto",
-                              data={"chat_id": chat, "caption": text[:1000]}, files={"photo": f}, timeout=60)
+                r = requests.post(f"https://api.telegram.org/bot{tok}/sendPhoto",
+                                  data={"chat_id": chat, "caption": text[:1000]}, files={"photo": f}, timeout=60)
         else:
-            requests.post(f"https://api.telegram.org/bot{tok}/sendMessage",
-                          data={"chat_id": chat, "text": text[:4000]}, timeout=60)
+            r = requests.post(f"https://api.telegram.org/bot{tok}/sendMessage",
+                              data={"chat_id": chat, "text": text[:4000]}, timeout=60)
+        r.raise_for_status()
+        return True
     except Exception as e:
         print("  telegram failed:", e)
+        return False
+
+
+def instagram_ready():
+    """Full auto only when the Instagram token secret is added. Otherwise Telegram mode."""
+    return bool(os.environ.get("IG_ACCESS_TOKEN", "").strip())

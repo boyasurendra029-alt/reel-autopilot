@@ -1,7 +1,7 @@
 """THE PUBLISHER: posts the newest made reel to Instagram with the official API."""
 import os, random, time
 
-from common import CFG, ROOT, ig, ig_user, now, telegram
+from common import CFG, ROOT, ig, ig_user, instagram_ready, now, telegram
 
 
 def wait_ready(cid, minutes=10):
@@ -29,6 +29,10 @@ def publish(brain):
         print("Nothing to publish.")
         return None
     entry = todo[-1]
+
+    if not instagram_ready():
+        return send_to_telegram(entry)
+
     time.sleep(random.randint(0, 8 * 60))  # small random wait so timing looks natural
 
     uid, username = ig_user()
@@ -54,3 +58,18 @@ def publish(brain):
             print("  publish try failed, trying backup host:", e)
     entry["failed"] = str(last)[:300]
     raise RuntimeError(f"Publishing failed: {last}")
+
+
+def send_to_telegram(entry):
+    """TELEGRAM MODE: no Instagram token yet -> send the ready reel to you. You post it in 30 seconds."""
+    kind = "Reel A (growth)" if entry["reel"] == "A" else "Reel B (sales, START)"
+    ok = telegram(f"🎬 Today's {kind} is ready!\n\n1. Tap video → ⋮ → Save to gallery\n"
+                  f"2. Instagram → + → Reel → choose video\n3. Add trending music (optional)\n"
+                  f"4. Paste the caption from the next message → Share",
+                  video=ROOT / entry["folder"] / "reel.mp4")
+    ok = telegram(entry["caption"]) and ok  # separate message = easy to copy
+    if not ok:
+        raise RuntimeError("Could not send the reel to Telegram. Check TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID secrets.")
+    entry.update(published=True, manual=True, published_at=now().isoformat())
+    print(f"📲 Sent reel {entry['reel']} to Telegram (Telegram mode — add IG_ACCESS_TOKEN for full auto)")
+    return entry
