@@ -115,7 +115,9 @@ def write(brain, plan, topic, feedback=""):
     if fmt == "pairs":
         shape = f"""- Exactly {n} items. problem = a feeling/situation ending with a comma (2-4 words, lowercase).
   action = one simple physical action ending with a full stop (2-4 words). Like "stressed ga anipisthe, / gym ki vellu."
-- why = exactly {CFG['why_points']} reasons, each 4-9 words, wrap 1-2 key words in **double stars** (become bold).
+- why = exactly {CFG['why_points']} reasons, each 4-9 words, in TENGLISH (Telugu words in English letters mixed with
+  simple English), like "Body lo unna **stress release** avthadhi", "Night **sleep deep** ga vasthadhi".
+  NOT full English sentences. Wrap 1-2 key words in **double stars** (become bold).
 - Photo words: real-life cinematic, dark and moody, ONE man (or his silhouette), no text in photo.
   photo_problem shows the problem moment, photo_action shows the action, photo_why is calm/atmospheric."""
     else:
@@ -136,6 +138,7 @@ def write(brain, plan, topic, feedback=""):
 Audience: {CFG['page']['audience']}
 Language: {CFG['page']['language_style']}
 
+Spelling: use the common Tenglish spellings people type on Instagram (cheyyi, tagginchu, vellu, avthadhi, untadhi).
 Write {CFG['create']['drafts']} DIFFERENT drafts of one carousel on the topic: "{topic}"
 Title style: {plan['title_style']}. Format: {fmt_desc(fmt)}
 Rules:
@@ -310,7 +313,8 @@ def img(p, extra=""):
     if not p:
         return f'<div class="ph empty {extra}"></div>'
     data = base64.b64encode(Path(p).read_bytes()).decode()
-    return f'<div class="ph {extra}" style="background-image:url(data:image/jpeg;base64,{data})"></div>'
+    return (f'<div class="ph {extra}" data-src="data:image/jpeg;base64,{data}" '
+            f'style="background-image:url(data:image/jpeg;base64,{data})"></div>')
 
 
 def font_uri(name):
@@ -334,11 +338,11 @@ body{{font-family:Inter,NotoTe,sans-serif;color:{t['text']};--s:1;position:relat
 .ph{{position:absolute;left:0;right:0;background-size:cover;background-position:center;
      filter:brightness({dark}) contrast(1.08) saturate(.82)}}
 .ph.empty{{background:radial-gradient(ellipse at 50% 35%,#3a3632 0%,#141312 60%,#0b0b0c 100%);filter:none}}
-.full{{top:0;bottom:0}} .top{{top:0;height:50%}} .bot{{top:50%;bottom:0}}
-.dim{{filter:brightness({dark * .62}) contrast(1.05) saturate(.75) blur(1.5px);transform:scale(1.03)}}
+.full{{top:0;bottom:0}} .top{{top:0;height:{H // 2 - 2}px}} .bot{{top:{H // 2 + 2}px;bottom:0}}
+.dim{{transform:scale(1.03)}}
 .vig{{position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(0,0,0,0) 45%,rgba(0,0,0,.55) 100%)}}
-.wm{{position:absolute;top:44px;left:0;right:0;text-align:center;font-size:17px;letter-spacing:5px;font-weight:600;opacity:.75}}
-.num{{position:absolute;top:40px;right:48px;font-size:22px;font-weight:600;opacity:.85}}
+.wm{{position:absolute;top:40px;left:0;right:0;text-align:center;font-size:24px;letter-spacing:1.5px;font-weight:600;opacity:.85}}
+.num{{position:absolute;bottom:40px;left:0;right:0;text-align:center;font-size:24px;font-weight:600;opacity:.85}}
 .sh{{text-shadow:0 2px 22px rgba(0,0,0,.75),0 1px 3px rgba(0,0,0,.6)}}
 .fit{{position:absolute;overflow:hidden;display:flex;flex-direction:column}}
 .half{{left:70px;right:70px;height:300px;justify-content:center;align-items:center;text-align:center}}
@@ -375,6 +379,19 @@ body{{font-family:Inter,NotoTe,sans-serif;color:{t['text']};--s:1;position:relat
 
 FIT_JS = """async () => {
   await document.fonts.ready;
+  // AUTO LIGHT BALANCE: bright photos get more dark, dark photos less -> every slide same mood
+  for (const el of document.querySelectorAll('.ph[data-src]')) {
+    const im = new Image(); im.src = el.dataset.src; await im.decode();
+    const c = document.createElement('canvas'); c.width = c.height = 48;
+    const x = c.getContext('2d'); x.drawImage(im, 0, 0, 48, 48);
+    const d = x.getImageData(0, 0, 48, 48).data; let sum = 0;
+    for (let i = 0; i < d.length; i += 4) sum += (0.2126 * d[i] + 0.7152 * d[i + 1] + 0.0722 * d[i + 2]) / 255;
+    const mean = Math.max(sum / (d.length / 4), 0.04);
+    const dim = el.classList.contains('dim');
+    const target = TARGET * (dim ? 0.62 : 1);
+    const b = Math.min(Math.max(target / mean, 0.2), 1.0);
+    el.style.filter = `brightness(${b.toFixed(3)}) contrast(1.08) saturate(${dim ? .75 : .82})` + (dim ? ' blur(1.5px)' : '');
+  }
   const boxes = [...document.querySelectorAll('.fit')];
   const ok = () => boxes.every(b => b.scrollHeight <= b.clientHeight + 1 && b.scrollWidth <= b.clientWidth + 1);
   let s = 1;
@@ -404,8 +421,8 @@ def slides_html(c, reel, fmt, ph):
         for k, it in enumerate(c["items"]):
             (pa, pb), pw = ph[2 * k], ph[2 * k + 1]
             out.append(img(pa, "top") + img(pb, "bot") +
-                       f'<div class="fit half sh" style="top:225px"><p>{esc(it["problem"])}</p></div>'
-                       f'<div class="fit half sh" style="top:900px"><p>{esc(it["action"])}</p></div>'
+                       f'<div class="fit half sh" style="top:{H // 4 - 150}px"><p>{esc(it["problem"])}</p></div>'
+                       f'<div class="fit half sh" style="top:{3 * H // 4 - 150}px"><p>{esc(it["action"])}</p></div>'
                        + ('<div class="swipe sh">⟶</div>' if k == 0 else ""))
             lis = "".join(f"<li>{bold(w)}</li>" for w in it["why"])
             out.append(img(pw, "full dim") + '<div class="vig"></div>' +
@@ -433,7 +450,7 @@ def render(pages, folder):
             f = folder / f"slide{i + 1:02d}.html"
             f.write_text(h, encoding="utf-8")
             pg.goto(f.as_uri())
-            fit = pg.evaluate(FIT_JS)
+            fit = pg.evaluate(FIT_JS.replace("TARGET", str(round(0.42 * CFG["theme"]["photo_darkness"], 3))))
             worst = min(worst, fit["scale"] if fit["ok"] else 0)
             out = folder / f"slide{i + 1:02d}.jpg"
             pg.screenshot(path=str(out), type="jpeg", quality=92)

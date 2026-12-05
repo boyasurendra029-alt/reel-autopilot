@@ -5,7 +5,7 @@
 
 page:
   handle: "@nextversion_telugu"
-  watermark: "NEXTVERSION TELUGU"          # small text on top of every slide
+  watermark: "@nextversion_telugu"         # small text on top of every slide
   audience: "18-35 Telugu people (students, job holders) in AP & Telangana who want to grow and earn money online"
   language_style: >
     Tenglish: spoken Telugu written in English letters, mixed with simple English words,
@@ -68,7 +68,7 @@ cta_types:
 theme:
   text: "#FFFFFF"
   keyword: "#FFD54A"           # colour of START on the last slide
-  photo_darkness: 0.55         # 0 = black, 1 = original photo
+  photo_darkness: 0.55         # lower = darker slides (0.45 dark, 0.65 bright). Auto-balanced per photo
 size: { width: 1080, height: 1350 }   # 4:5, best for Instagram feed
 
 # ---------------- CREATE ----------------
