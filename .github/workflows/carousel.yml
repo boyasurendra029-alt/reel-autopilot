@@ -1,0 +1,80 @@
+name: Carousel Autopilot
+
+on:
+  schedule:
+    - cron: "30 3 * * *"    # 9:00 AM IST -> Carousel A (pure value, growth)
+    - cron: "30 15 * * *"   # 9:00 PM IST -> Carousel B (value + bridge + CTA, sales)
+  workflow_dispatch:
+    inputs:
+      reel:
+        description: "Which post? A = growth, B = sales"
+        default: "B"
+        type: choice
+        options: ["A", "B"]
+
+permissions:
+  contents: write
+
+concurrency: autopilot   # same group as reels: never run at the same time
+
+jobs:
+  carousel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install tools
+        run: |
+          pip install requests pyyaml playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Which post?
+        id: which
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then R="${{ inputs.reel }}";
+          elif [ "${{ github.event.schedule }}" = "30 3 * * *" ]; then R="A"; else R="B"; fi
+          echo "reel=$R" >> "$GITHUB_OUTPUT"; echo "Making carousel $R"
+
+      - name: Brain thinks + makes the carousel
+        run: python carousel/scripts/run.py make ${{ steps.which.outputs.reel }}
+
+      - name: Save slides to repo (Instagram downloads them from here)
+        run: |
+          git config user.name "autopilot-bot"
+          git config user.email "autopilot-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "carousel ${{ steps.which.outputs.reel }} $(date -u +%F)" || true
+          git pull --rebase
+          git push
+          echo "PUBLISH_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+          sleep 30
+
+      - name: Post (Instagram) or send to Telegram
+        run: python carousel/scripts/run.py publish
+
+      - name: Save brain
+        if: always()
+        run: |
+          git add -A
+          git commit -m "brain update $(date -u +%F)" || true
+          git pull --rebase && git push || true
+
+      - name: Alert on problem
+        if: failure()
+        run: |
+          if [ -n "$TELEGRAM_BOT_TOKEN" ]; then
+            curl -s "https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN/sendMessage" \
+              --data-urlencode "chat_id=$TELEGRAM_CHAT_ID" \
+              --data-urlencode "text=⚠️ Carousel autopilot failed. Open GitHub → Actions: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          fi
