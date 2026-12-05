@@ -95,8 +95,8 @@ def pick_topic(brain, plan):
         if s:
             plan["news"] = s
             return s["topic"]
-        print("  no safe news found today -> making a facts Short instead")
-        plan["niche"] = "facts"
+        print("  no safe news found today -> making a psychology Short instead")
+        plan["niche"] = "psychology"
     extra = calendar_hint()
     t = trends() if random.random() < CFG["create"]["trend_chance"] else []
     if t:
@@ -236,8 +236,8 @@ Points: {json.dumps(c['points'], ensure_ascii=False)}
 For each point say if it is TRUE. If false or misleading, give a corrected version in the same style and language (Telugu script).
 Return JSON: {{"results": [{{"true": true/false, "fix": "corrected point or empty"}}]}}""")
     if not res or len(res.get("results", [])) != len(c["points"]):
-        print("  fact check not available today -> not risking it")
-        return ["fact check could not verify the points"]
+        print("  fact check not available right now -> switching to a non-fact niche (no risk of wrong facts)")
+        return ["__nocheck__"]
     bad = []
     for i, r in enumerate(res["results"]):
         if not r.get("true"):
@@ -483,13 +483,23 @@ def make_short(brain, plan, content=None, photos=None):
         print(f"  {len(good)}/{len(drafts)} drafts passed the quality + safety check")
         for d in (judge(brain, plan, good) if good else []):
             bad = [] if content else fact_check(d, plan)
-            if bad:
+            if bad == ["__nocheck__"]:
+                break
                 problems += bad
                 continue
             c = d if content else hook_powerup(brain, plan, d)
             break
         if c:
             break
+        if good and not content and plan["niche"] in ("facts", "news") and not c:
+            import common
+            if common.SEARCH_DOWN:
+                plan["niche"] = "psychology"
+                plan.pop("news", None)
+                topic = pick_topic(brain, plan)
+                print(f"  🔁 new niche: psychology | topic: {topic}")
+                feedback = ""
+                continue
         feedback = "; ".join(dict.fromkeys(problems))[:1500]
         print(f"  no draft was good enough ({feedback[:300]}), rewriting...")
     if not c:

@@ -115,27 +115,40 @@ def cosine(a, b):
     return dot / (na * nb + 1e-9)
 
 
+SEARCH_DOWN = False
+
+
 def gemini_search(prompt):
-    """Gemini + Google Search (free grounding): for news and fact-checking. Returns parsed JSON or None."""
+    """Gemini + Google Search (free grounding): for news and fact-checking. Returns parsed JSON or None.
+    Fast: max ~1 minute. If Google Search is not available today, it says so once and is skipped for this run."""
+    global SEARCH_DOWN
+    if SEARCH_DOWN:
+        return None
     key = os.environ["GEMINI_API_KEY"]
     body = {"contents": [{"parts": [{"text": prompt + "\nAnswer ONLY with the JSON, no other text."}]}],
             "tools": [{"google_search": {}}], "generationConfig": {"temperature": 0.2}}
-    for model in text_models()[:3]:
-        for wait in (0, 30, 90):
+    t0 = time.time()
+    for model in text_models()[:2]:
+        for wait in (0, 15):
+            if time.time() - t0 > 75:
+                break
             time.sleep(wait)
             try:
                 r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                                  params={"key": key}, json=body, timeout=180)
+                                  params={"key": key}, json=body, timeout=90)
                 if r.status_code != 200:
                     print("  search-gemini busy/failed:", r.status_code, r.text[:120])
-                    if r.status_code in (400, 404):
+                    if r.status_code in (400, 403, 404):
                         break
                     continue
                 txt = "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"])
                 m = re.search(r"\{.*\}", txt, re.S)
-                return json.loads(m.group(0)) if m else None
+                if m:
+                    return json.loads(m.group(0))
             except Exception as e:
                 print("  search-gemini problem:", str(e)[:120])
+    SEARCH_DOWN = True
+    print("  Google Search (Gemini) not available right now -> skipping search for this run")
     return None
 
 
