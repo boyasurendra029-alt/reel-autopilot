@@ -282,9 +282,46 @@
    "published": true,
    "manual": true,
    "published_at": "2026-12-05T21:59:52.399150+05:30"
+  },
+  {
+   "id": "20261206-0311B",
+   "reel": "B",
+   "topic": "Roju okate mata meeda nilabdalekapoyinanappudu, mana meeda manake vache kopam.",
+   "title": "రోజూ చేసే **తప్పులు** ఇవే",
+   "points": [
+    "ఈ రోజు నుంచి మారుతాను అనుకోవడం, మరుసటి రోజు ఉదయమే మళ్లీ పాత అలవాట్లే రిపీట్ చేయడం.",
+    "ఇతరులు ఎదుగుతుంటే చూసి బాధపడటం తప్ప, మనల్ని మనం మార్చుకోవడానికి ఒక్క అడుగు కూడా వేయకపోవడం.",
+    "సమయం లేదు అనే సాకుతో రోజుల్ని గడిపేయడం, రేపు అనే రోజు ఎప్పటికీ మారదు అని గ్రహించలేకపోవడం.",
+    "నా వల్ల కాదు అనే చిన్న చూపుతో మన ప్రతిభను మనమే అణిచిపెట్టుకుని బతికేయడం."
+   ],
+   "bridge": [
+    "నిన్నటి వరకు ఫోన్ వాడి టైమ్ వేస్ట్ చేసిన ఒక కుర్రాడు, ఇప్పుడు అదే ఫోన్ తో ఆన్లైన్ లో సొంతంగా సంపాదిస్తున్నాడు.",
+    "ఎవరి సహాయం లేకుండా నీ ఫోన్ తోనే ఒక హై-ఇన్కమ్ స్కిల్ నేర్చుకుంటే ఆన్లైన్ లో అర్న్ చేయొచ్చు."
+   ],
+   "cta": "ఫుల్ మెథడ్ కావాలంటే వెంటనే START అని కామెంట్ చేయి.",
+   "caption": "రోజూ నీ మీద నీకే కోపం వస్తోందా? ఈ ఒక్క మార్పు నీ జీవితాన్ని మారుస్తుంది. \n\nఫుల్ మెథడ్ కావాలంటే వెంటనే START అని కామెంట్ చేయి.\n\n#telugureels #nextversiontelugu #onlineearnings #telugumotivations #lifehacks #telugugrowth",
+   "labels": {
+    "topic_category": "discipline and daily habits",
+    "title_style": "mistakes list",
+    "pose": "stressed",
+    "char_place": "middle-left",
+    "char_size": "small",
+    "bridge_type": "story: a normal person changed life with one online skill",
+    "cta_type": "curiosity: want the full method? comment KEYWORD"
+   },
+   "music": "silent",
+   "why": {
+    "why_topic": "testing",
+    "why_title": "testing",
+    "why_bridge": "testing",
+    "why_cta": "testing"
+   },
+   "made_on": "2026-12-06",
+   "folder": "posts/20261206-0311B",
+   "published": false
   }
  ],
  "playbook": [],
  "baseline": {},
- "last_report": ""
+ "last_report": "2026-12-06"
 }
