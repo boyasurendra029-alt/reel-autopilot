@@ -354,6 +354,43 @@
    "published": true,
    "manual": true,
    "published_at": "2026-12-06T22:00:49.040729+05:30"
+  },
+  {
+   "id": "20261207-0307B",
+   "reel": "B",
+   "topic": "20s lo intlo vallu pelli gurinchi matladithe, career set avvakunda em cheppalo teliyaka vachhe tension.",
+   "title": "పెళ్లి మాట వస్తే వచ్చే **భయం**కరమైన 4 సంకేతాలు",
+   "points": [
+    "కరియర్ సెట్ అవ్వకుండా పెళ్లి అడిగితే వచ్చే టెన్షన్ గుండెను పిండేస్తుంది.",
+    "బంధువులు అడిగే ప్రశ్నలకు సమాధానం చెప్పలేక ఇంట్లో ఒంటరిగా ఏడుపు వస్తుంది.",
+    "ఫ్రెండ్స్ సెటిల్ అవుతుంటే మనం మాత్రం ఇంకా వెనకే ఉన్నామనే అభద్రతాభావం.",
+    "నా భవిష్యత్తు ఏంటనే భయంతో రాత్రులు నిద్రపట్టకుండా ఆలోచించడం."
+   ],
+   "bridge": [
+    "కానీ కేవలం ఫోన్ ఉంటే చాలు, రోజుకి 1 గంట పెట్టి ఈ స్కిల్ నేర్చుకోవచ్చు.",
+    "ఈ ఒక్క హై-ఇన్‌కమ్ స్కిల్ నేర్చుకుంటే ఆన్ లైన్ లో సొంతంగా సంపాదించవచ్చు."
+   ],
+   "cta": "ఇప్పుడే మొదటి 100 మందిలో ఉండటానికిమెంట్ START చేయండి.",
+   "caption": "పెళ్లి భయాల నుంచి బయటపడి మీ లైఫ్ మీ చేతుల్లోకి తీసుకోండి. కేవలం ఫోన్ తో ఆన్ లైన్ లో ఎర్న్ చేసే ఛాన్స్.\n\nComment START\n\n#nextversiontelugu #careergoals #telugureels #onlineearnings #telugumotivations #jobsearch",
+   "labels": {
+    "topic_category": "20s life lessons",
+    "title_style": "N signs (… సంకేతాలు)",
+    "pose": "stressed",
+    "char_place": "top-right",
+    "char_size": "small",
+    "bridge_type": "easy path: with just a phone and 1 hour a day you can learn it",
+    "cta_type": "limited: only for the first 100 people, comment KEYWORD"
+   },
+   "music": "silent",
+   "why": {
+    "why_topic": "testing",
+    "why_title": "testing",
+    "why_bridge": "testing",
+    "why_cta": "testing"
+   },
+   "made_on": "2026-12-07",
+   "folder": "posts/20261207-0307B",
+   "published": false
   }
  ],
  "playbook": [],
