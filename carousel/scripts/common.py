@@ -56,13 +56,14 @@ def text_models():
     return models
 
 
-def gemini(prompt, want_json=True, temperature=0.9):
+def gemini(prompt, want_json=True, temperature=0.9, images=None):
     """Patient Gemini call: tries every model, waits and retries for ~10 min when Google is busy."""
     key = os.environ["GEMINI_API_KEY"]
     cfg = {"temperature": temperature}
     if want_json:
         cfg["responseMimeType"] = "application/json"
-    body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": cfg}
+    parts = [{"text": prompt}] + [{"inlineData": {"mimeType": "image/jpeg", "data": b}} for b in (images or [])]
+    body = {"contents": [{"parts": parts}], "generationConfig": cfg}
     models, last = text_models(), None
     for rnd, wait in enumerate([20, 60, 120, 240, 0]):
         for model in list(models):
@@ -190,14 +191,14 @@ def _pixabay(q, key, n):
     r = requests.get("https://pixabay.com/api/", params={"key": key, "q": q[:95], "image_type": "photo",
                      "orientation": "vertical", "safesearch": "true", "per_page": n}, timeout=60)
     r.raise_for_status()
-    return [("pb" + str(h["id"]), h["largeImageURL"], None) for h in r.json().get("hits", [])]
+    return [("pb" + str(h["id"]), h["largeImageURL"], h["webformatURL"], None) for h in r.json().get("hits", [])]
 
 
 def _unsplash(q, key, n):
     r = requests.get("https://api.unsplash.com/search/photos", headers={"Authorization": f"Client-ID {key}"},
                      params={"query": q, "orientation": "portrait", "per_page": n, "content_filter": "high"}, timeout=60)
     r.raise_for_status()
-    return [("us" + p["id"], p["urls"]["regular"] + "&w=1080", p["links"]["download_location"])
+    return [("us" + p["id"], p["urls"]["regular"] + "&w=1080", p["urls"]["small"], p["links"]["download_location"])
             for p in r.json().get("results", [])]
 
 
@@ -205,7 +206,7 @@ def _pexels(q, key, n):
     r = requests.get("https://api.pexels.com/v1/search", headers={"Authorization": key},
                      params={"query": q, "orientation": "portrait", "per_page": n}, timeout=60)
     r.raise_for_status()
-    return [("px" + str(p["id"]), p["src"]["large2x"], None) for p in r.json().get("photos", [])]
+    return [("px" + str(p["id"]), p["src"]["large2x"], p["src"]["medium"], None) for p in r.json().get("photos", [])]
 
 
 SOURCES = [("PIXABAY_API_KEY", _pixabay), ("UNSPLASH_ACCESS_KEY", _unsplash), ("PEXELS_API_KEY", _pexels)]
@@ -215,8 +216,9 @@ def photo_keys_ready():
     return any(os.environ.get(k, "").strip() for k, _ in SOURCES)
 
 
-def find_photo(query, used, n=20):
-    """Search free photo sites (whichever keys you added). Returns (photo_id, image_url) not used before, or None."""
+def find_photos(query, used, k=4, n=20):
+    """Search free photo sites (whichever keys you added). Returns up to k fresh options:
+    [(photo_id, full_url, small_url, ping_url, key)]"""
     import random
     for q in [query, " ".join(query.split()[-3:]), "dark moody man alone"]:
         for env, fn in SOURCES:
@@ -229,14 +231,20 @@ def find_photo(query, used, n=20):
                 print(f"  {env.split('_')[0].lower()} problem:", str(e)[:150])
                 continue
             if fresh:
-                pid, url, ping = random.choice(fresh[:8])
-                if ping:  # Unsplash rule: tell them the photo was used
-                    try:
-                        requests.get(ping, headers={"Authorization": f"Client-ID {key}"}, timeout=20)
-                    except Exception:
-                        pass
-                return pid, url
-    return None
+                top = fresh[:10]
+                random.shuffle(top)
+                return [(*h, key) for h in top[:k]]
+    return []
+
+
+def photo_used(option):
+    """Unsplash rule: tell them when a photo is used."""
+    pid, full, small, ping, key = option
+    if ping:
+        try:
+            requests.get(ping, headers={"Authorization": f"Client-ID {key}"}, timeout=20)
+        except Exception:
+            pass
 
 
 def instagram_ready():

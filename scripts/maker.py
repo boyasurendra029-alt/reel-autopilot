@@ -52,7 +52,7 @@ def poses():
 
 def write(brain, plan, topic, feedback=""):
     reel, kw, n = plan["reel"], CFG["cta_keyword"], CFG["reels"][plan["reel"]]["points"]
-    rules = "\n".join(f"- {r}" for r in brain.get("playbook", [])) or "- (no data yet, use proven viral Telugu style)"
+    rules = "\n".join(f"- {r}" for r in brain.get("playbook", []) + brain.get("market_rules", [])) or "- (no data yet, use proven viral Telugu style)"
     sales = ""
     if reel == "B":
         sales = f"""

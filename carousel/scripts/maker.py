@@ -4,7 +4,7 @@ from pathlib import Path
 
 import requests
 
-from common import CFG, EMB_FILE, POSTS, REPO, ROOT, cosine, embed, gemini, now, find_photo, photo_keys_ready
+from common import CFG, EMB_FILE, POSTS, REPO, ROOT, cosine, embed, gemini, now, find_photos, photo_used, photo_keys_ready
 
 W, H = CFG["size"]["width"], CFG["size"]["height"]
 KW = CFG["cta_keyword"]
@@ -111,7 +111,7 @@ def recent_ctas(brain):
 def write(brain, plan, topic, feedback=""):
     reel, fmt = plan["reel"], plan["format"]
     n = CFG["pairs_items"] if fmt == "pairs" else CFG["list_items"]
-    rules = "\n".join(f"- {r}" for r in brain.get("playbook", [])) or "- (no data yet, use proven viral style)"
+    rules = "\n".join(f"- {r}" for r in brain.get("playbook", []) + brain.get("market_rules", [])) or "- (no data yet, use proven viral style)"
     if fmt == "pairs":
         shape = f"""- Exactly {n} items. problem = a feeling/situation ending with a comma (2-4 words, lowercase).
   action = one simple physical action ending with a full stop (2-4 words). Like "stressed ga anipisthe, / gym ki vellu."
@@ -170,7 +170,7 @@ def judge(brain, plan, drafts):
     try:
         res = gemini(f"""You are a strict Instagram viral judge for a Telugu carousel page. Audience: {CFG['page']['audience']}.
 Goal: {goal}. Score each draft 1-10 on: first-slide hook, relatability, swipe-worthiness, save/share value{', how natural the bridge + CTA feel' if plan['reel'] == 'B' else ''}.
-Page lessons: {brain.get('playbook', [])}
+Page lessons: {brain.get('playbook', []) + brain.get('market_rules', [])}
 Drafts: {json.dumps(show, ensure_ascii=False)}
 Return JSON: {{"ranking": [draft numbers, best first], "why": "one short line"}}""", temperature=0.2)
         order = [i for i in res.get("ranking", []) if isinstance(i, int) and 0 <= i < len(drafts)]
@@ -180,6 +180,41 @@ Return JSON: {{"ranking": [draft numbers, best first], "why": "one short line"}}
     except Exception as e:
         print("  judge unavailable, using first draft:", e)
         return drafts
+
+
+def hook_powerup(brain, plan, c, reel, fmt):
+    """Slide 1 decides everything: write 5 hooks, a judge picks the most scroll-stopping one."""
+    if fmt == "pairs":
+        now_hook = f"{c['items'][0]['problem']} / {c['items'][0]['action']}"
+        shape = ('each hook = {"problem": "situation, (2-4 words, ends with comma)", "action": "simple action. (2-4 words)"} '
+                 '- it replaces the FIRST pair, so the WHY reasons must still fit; keep the same action meaning')
+    else:
+        now_hook = c["title"]
+        shape = 'each hook = {"title": "max 7 words, 1 key word in **double stars**"} - same topic and same items'
+    try:
+        res = gemini(f"""You are the best Instagram hook writer for a Telugu (Tenglish) carousel page. Audience: {CFG['page']['audience']}.
+Carousel topic: {c.get('title')}. Current first slide: "{now_hook}".
+Page lessons: {brain.get('playbook', []) + brain.get('market_rules', [])}
+Write 5 different first-slide hooks that make a scrolling Telugu person STOP and SWIPE (curiosity, pain, relatable moment).
+{shape}. Language: {CFG['page']['language_style']}
+Then judge all 6 (5 new + current) and choose the strongest.
+Return JSON: {{"hooks": [...], "best": index in hooks or -1 if current is best, "hook_type": "question/pain/relatable/shock/curiosity"}}""",
+                     temperature=0.8)
+        b = res.get("best", -1)
+        c["hook_type"] = res.get("hook_type", "")
+        if isinstance(b, int) and 0 <= b < len(res.get("hooks", [])):
+            new = json.loads(json.dumps(c))
+            h = res["hooks"][b]
+            if fmt == "pairs":
+                new["items"][0]["problem"], new["items"][0]["action"] = h["problem"], h["action"]
+            else:
+                new["title"] = h["title"]
+            if not check(new, reel, fmt, brain):
+                print(f"  🪝 stronger hook chosen: {h}")
+                return new
+    except Exception as e:
+        print("  hook power-up skipped:", str(e)[:120])
+    return c
 
 
 # ================================================================== 3. QUALITY + SAFETY CHECK
@@ -259,19 +294,49 @@ def check(c, reel, fmt, brain=None):
 
 
 # ================================================================== 4. PHOTOS (free, real)
-def get_photo(query, folder, name, brain):
-    used = set(brain.setdefault("used_photos", []))
-    hit = find_photo(query or "dark moody man", used)
-    if not hit:
-        return None
-    pid, url = hit
+def ai_pick(options, line, hook=False):
+    """Gemini LOOKS at the photo options and picks the one that best fits the slide text."""
+    if len(options) < 2 or not CFG["create"].get("ai_photo_pick", True):
+        return options[0] if options else None
+    thumbs = []
+    for o in options:
+        try:
+            r = requests.get(o[2], timeout=40)
+            r.raise_for_status()
+            thumbs.append(base64.b64encode(r.content).decode())
+        except Exception:
+            thumbs.append(None)
+    ok = [i for i, t in enumerate(thumbs) if t]
+    if len(ok) < 2:
+        return options[ok[0]] if ok else options[0]
     try:
-        r = requests.get(url, timeout=90)
+        res = gemini(f"""You pick photos for a dark, cinematic Telugu self-improvement Instagram carousel.
+Slide text: "{line}"
+{'This is the FIRST slide (the hook): pick the most emotional, scroll-stopping photo (a person/face/strong mood).' if hook else ''}
+Look at the {len(ok)} photos (numbered 0 to {len(ok) - 1} in order). Pick the one that best matches the meaning and feeling
+of the text, looks real (not cheesy stock), has no text/watermark/logo, and has calm space where white text can sit.
+Return JSON: {{"best": number, "fits": true/false}}""", temperature=0.1, images=[thumbs[i] for i in ok])
+        b = int(res.get("best", 0))
+        return options[ok[b]] if 0 <= b < len(ok) else options[ok[0]]
+    except Exception as e:
+        print("  photo pick by AI skipped:", str(e)[:120])
+        return options[ok[0]]
+
+
+def get_photo(query, folder, name, brain, line="", hook=False):
+    used = set(brain.setdefault("used_photos", []))
+    opts = find_photos(query or "dark moody man", used, k=5 if hook else 4)
+    pick = ai_pick(opts, line, hook) if line else (opts[0] if opts else None)
+    if not pick:
+        return None
+    try:
+        r = requests.get(pick[1], timeout=90)
         r.raise_for_status()
         f = folder / "photos" / f"{name}.jpg"
         f.parent.mkdir(parents=True, exist_ok=True)
         f.write_bytes(r.content)
-        brain["used_photos"] = (brain["used_photos"] + [pid])[-3000:]  # same photo never used twice
+        photo_used(pick)
+        brain["used_photos"] = (brain["used_photos"] + [pick[0]])[-3000:]  # same photo never used twice
         return f
     except Exception as e:
         print("  photo download failed:", e)
@@ -279,16 +344,19 @@ def get_photo(query, folder, name, brain):
 
 
 def photos_for(c, fmt, folder, brain):
-    """Returns the list of photo files needed for every slide (None = dark background)."""
-    get = lambda q, n: get_photo(q, folder, n, brain)
+    """Returns the photo file for every slide (None = dark background). AI matches photo to text."""
+    def get(q, n, line, hook=False):
+        return get_photo(q, folder, n, brain, line, hook)
     if fmt == "pairs":
         ph = []
         for i, it in enumerate(c["items"]):
-            ph.append((get(it.get("photo_problem"), f"{i}a"), get(it.get("photo_action"), f"{i}b")))
-            ph.append(get(it.get("photo_why"), f"{i}w"))
+            ph.append((get(it.get("photo_problem"), f"{i}a", it["problem"], hook=i == 0),
+                       get(it.get("photo_action"), f"{i}b", it["action"], hook=i == 0)))
+            ph.append(get(it.get("photo_why"), f"{i}w", "calm background for a list of reasons: " + it["problem"]))
     else:
-        ph = [get(c.get("photo_cover"), "cover")] + [get(it.get("photo"), f"{i}") for i, it in enumerate(c["items"])]
-    ph.append(get(c.get("photo_end"), "end"))
+        ph = [get(c.get("photo_cover"), "cover", c["title"].replace("**", ""), hook=True)]
+        ph += [get(it.get("photo"), f"{i}", it["heading"].replace("**", "")) for i, it in enumerate(c["items"])]
+    ph.append(get(c.get("photo_end"), "end", c.get("cta") or c.get("closing") or CFG["page"]["end_title"]))
     return ph
 
 
@@ -484,6 +552,8 @@ def make_carousel(brain, plan, content=None, photos=None):
         print(f"  {len(good)}/{len(drafts)} drafts passed the quality + safety check")
         if good:
             c = judge(brain, plan, good)[0]
+            if not content:
+                c = hook_powerup(brain, plan, c, reel, fmt)
             break
         feedback = "; ".join(dict.fromkeys(problems))[:1500]
         print(f"  no draft was good enough ({feedback[:300]}), rewriting...")
@@ -495,7 +565,8 @@ def make_carousel(brain, plan, content=None, photos=None):
     if scale < 0.6:
         print("  ⚠️ some text was very long and got small")
 
-    labels = {"format": fmt, "topic_category": plan["topic_category"], "title_style": plan["title_style"]}
+    labels = {"format": fmt, "topic_category": plan["topic_category"], "title_style": plan["title_style"],
+              "hook_type": c.get("hook_type") or "unknown"}
     if reel == "B":
         labels.update(bridge_type=plan["bridge_type"], cta_type=plan["cta_type"])
     entry = {"id": stamp, "reel": reel, "topic": topic, "title": c.get("title", ""),

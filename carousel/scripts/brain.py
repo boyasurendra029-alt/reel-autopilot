@@ -331,6 +331,7 @@ def report(brain, days, title):
               f"Topic: {best_of(brain, 'topic_category', 'viral_score')}",
               f"Format: {best_of(brain, 'format', 'viral_score')}",
               f"Title style: {best_of(brain, 'title_style', 'viral_score')}",
+              f"Hook type: {best_of(brain, 'hook_type', 'viral_score')}",
               f"Bridge: {best_of(brain, 'bridge_type', 'comment_rate', 'B')}",
               f"CTA: {best_of(brain, 'cta_type', 'comment_rate', 'B')}"]
     if brain.get("online_hours"):

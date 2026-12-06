@@ -76,6 +76,7 @@ create:
   drafts: 3                    # AI writes 3 versions, judge picks the best
   trend_chance: 0.3            # 30% of days look at Google Trends India
   max_hashtags: 5
+  ai_photo_pick: true          # Gemini looks at photo options and picks the one that fits the text
 
 # ---------------- BRAIN ----------------
 brain:

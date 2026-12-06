@@ -1,0 +1,23 @@
+# ==================================================================
+#  INSTAGRAM RADAR — settings. Ikkada matrame marchandi.
+#  Free: Apify free plan ($5 credit every month). This setup uses about $2-3/month.
+# ==================================================================
+
+my_username: "nextversion_telugu"     # mee Instagram username (@ lekunda)
+
+# Mee niche lo Telugu pages (5-10). @ lekunda, okkokati okka line lo.
+# Example:  - "selfmaxtelugu"
+competitors:
+  # - "page_name_1"
+  # - "page_name_2"
+
+own_posts_per_run: 30          # daily: mee last 30 posts stats
+competitor_posts_each: 10      # each competitor nundi latest 10 posts
+competitor_every_days: 3       # competitors ni prathi 3 days ki okasari chustundi
+viral_multiplier: 2.0          # a page's normal kanna 2x ekkuva = "viral"
+monthly_budget_usd: 4.5        # free credit $5 - deeni kanna ekkuva spend cheyyadu
+
+apify:
+  posts_actor: "apify~instagram-post-scraper"
+  comments_actor: "apify~instagram-comment-scraper"
+  max_comments_per_post: 200
