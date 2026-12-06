@@ -1,0 +1,53 @@
+name: Instagram Radar
+
+on:
+  schedule:
+    - cron: "30 1 * * *"    # 7:00 AM IST daily (before the 9 AM carousel)
+  workflow_dispatch:
+    inputs:
+      competitors_now:
+        description: "Scan competitors today too?"
+        default: "yes"
+        type: choice
+        options: ["yes", "no"]
+
+permissions:
+  contents: write
+
+concurrency: autopilot   # same group as reels/carousels/shorts: never at the same time
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install tools
+        run: pip install requests pyyaml
+
+      - name: Read my account + competitors, feed the brains
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.competitors_now }}" = "yes" ]; then
+            python insights/scripts/radar.py --force
+          else
+            python insights/scripts/radar.py
+          fi
+
+      - name: Save brain updates
+        run: |
+          git config user.name "autopilot-bot"
+          git config user.email "autopilot-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "radar $(date -u +%F)" || exit 0
+          git pull --rebase
+          git push
