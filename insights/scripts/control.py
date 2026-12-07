@@ -1,0 +1,143 @@
+"""TELEGRAM REMOTE CONTROL: type commands to your bot, the autopilot obeys.
+
+  /sales off        sales posts OFF (every B post becomes a pure-value post)
+  /sales off 14     sales OFF for 14 days, then turns ON by itself
+  /sales on         sales posts ON (B posts = value + bridge + START)
+  /pause            stop ALL posting (posts are still made but nothing is sent)
+  /resume           start again
+  /status           show current settings
+  /help             show this list
+
+Runs every 10 minutes (control.yml) AND right before each reel/carousel is made.
+Only YOUR chat (TELEGRAM_CHAT_ID) can control it.
+"""
+import json, os, sys
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import requests
+
+FILE = Path(__file__).resolve().parent.parent / "data" / "control.json"
+IST = timezone(timedelta(hours=5, minutes=30))
+DEFAULT = {"sales": False, "sales_on_date": None, "paused": False, "last_update": 0, "started": None}
+
+
+def now():
+    return datetime.now(IST)
+
+
+def load():
+    try:
+        s = json.loads(FILE.read_text(encoding="utf-8"))
+    except Exception:
+        s = {}
+    out = {**DEFAULT, **s}
+    if not out["started"]:  # first ever run: sales OFF for the first 14 days
+        out["started"] = now().date().isoformat()
+        out["sales_on_date"] = (now().date() + timedelta(days=14)).isoformat()
+    return out
+
+
+def save(s):
+    FILE.parent.mkdir(parents=True, exist_ok=True)
+    FILE.write_text(json.dumps(s, indent=1), encoding="utf-8")
+
+
+def tg_send(text):
+    tok, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+    if tok and chat:
+        try:
+            requests.post(f"https://api.telegram.org/bot{tok}/sendMessage",
+                          data={"chat_id": chat, "text": text[:3900]}, timeout=30)
+        except Exception as e:
+            print("  telegram failed:", e)
+
+
+def auto_turn_on(s):
+    """sales_on_date reached -> sales ON automatically."""
+    d = s.get("sales_on_date")
+    if d and not s["sales"] and now().date() >= datetime.fromisoformat(d).date():
+        s["sales"], s["sales_on_date"] = True, None
+        tg_send("💰 The sales-off period is over. Sales posts are now ON.\nTo stop them: /sales off")
+        return True
+    return False
+
+
+def status_text(s):
+    if s["sales"]:
+        sales = "ON ✅ (B posts = value + bridge + START)"
+    elif s.get("sales_on_date"):
+        sales = f"OFF ⏸ (turns ON by itself on {s['sales_on_date']})"
+    else:
+        sales = "OFF ⏸ (turn on with /sales on)"
+    return (f"⚙️ AUTOPILOT STATUS\nSales posts: {sales}\n"
+            f"Posting: {'PAUSED 🛑' if s['paused'] else 'RUNNING ▶️'}\n\n"
+            "Commands: /sales on | /sales off | /sales off 14 | /pause | /resume | /status")
+
+
+def handle(s, text):
+    t = text.strip().lower().replace("@", " @").split()
+    if not t:
+        return None
+    cmd = t[0].split("@")[0]
+    arg = [a for a in t[1:] if not a.startswith("@")]
+    if cmd in ("/start", "/help"):
+        return "🤖 Remote control\n\n" + status_text(s)
+    if cmd == "/status":
+        return status_text(s)
+    if cmd == "/pause":
+        s["paused"] = True
+        return "🛑 Paused. Nothing will be posted until you send /resume."
+    if cmd == "/resume":
+        s["paused"] = False
+        return "▶️ Running again. Next post goes out on schedule."
+    if cmd == "/sales":
+        if arg and arg[0] == "on":
+            s["sales"], s["sales_on_date"] = True, None
+            return "💰 Sales posts ON. From the next B post: value + bridge + START."
+        if arg and arg[0] == "off":
+            days = int(arg[1]) if len(arg) > 1 and arg[1].isdigit() else 0
+            s["sales"] = False
+            s["sales_on_date"] = (now().date() + timedelta(days=days)).isoformat() if days else None
+            return (f"⏸ Sales posts OFF for {days} days (back ON on {s['sales_on_date']})." if days
+                    else "⏸ Sales posts OFF until you send /sales on.") + "\nAll posts will be pure value."
+        return "Use: /sales on  or  /sales off  or  /sales off 14"
+    return "I don't know that command. Send /help"
+
+
+def sync():
+    """Read new Telegram messages, apply commands, reply. Returns current settings."""
+    s = load()
+    changed = auto_turn_on(s)
+    tok, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), str(os.environ.get("TELEGRAM_CHAT_ID", ""))
+    if tok and chat:
+        try:
+            r = requests.get(f"https://api.telegram.org/bot{tok}/getUpdates",
+                             params={"offset": s["last_update"] + 1, "timeout": 0}, timeout=30).json()
+            for u in r.get("result", []):
+                s["last_update"] = max(s["last_update"], u["update_id"])
+                m = u.get("message") or {}
+                if str(m.get("chat", {}).get("id")) != chat or not (m.get("text") or "").startswith("/"):
+                    continue  # only you, only /commands
+                reply = handle(s, m["text"])
+                changed = True
+                if reply:
+                    tg_send(reply)
+        except Exception as e:
+            print("  could not read Telegram commands:", e)
+    if changed or not FILE.exists():
+        save(s)
+    return s
+
+
+def sales_on():
+    return bool(sync()["sales"])
+
+
+def paused():
+    return bool(load()["paused"])
+
+
+if __name__ == "__main__":
+    s = sync()
+    print("control:", s)

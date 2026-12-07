@@ -10,6 +10,9 @@ from datetime import timedelta
 from common import POSTS, load_brain, now, save_brain, telegram
 import brain as B
 import maker
+import sys as _s, pathlib as _p
+_s.path.insert(0, str(_p.Path(__file__).resolve().parents[2] / "insights" / "scripts"))
+import control  # noqa: E402
 import publisher
 
 
@@ -85,16 +88,26 @@ def main():
     try:
         if cmd == "make":
             reel = sys.argv[2].upper()
+            ctl = control.sync()
+            if ctl["paused"]:
+                print("🛑 Paused from Telegram: nothing made today.")
+                return
             B.think(brain)
             if reel == "A" and B.slow_mode(brain):
                 print("🐢 Slow mode: skipping the growth post today (account safety).")
                 save_brain(brain)
                 return
+            if reel == "B" and not ctl["sales"]:
+                print("⏸ Sales are OFF (Telegram): making a pure-value post instead of the sales post.")
+                reel = "A"
             plan = B.plan(brain, reel)
             print("📋 Plan:", {k: v for k, v in plan.items() if k not in ("playbook", "winners")})
             maker.make_carousel(brain, plan)
             cleanup()
         elif cmd == "publish":
+            if control.sync()["paused"]:
+                print("🛑 Paused from Telegram: not posting.")
+                return
             publisher.publish(brain)
         elif cmd == "preview":
             fmt, reel = sys.argv[2], sys.argv[3].upper()
