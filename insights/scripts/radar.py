@@ -430,8 +430,14 @@ def layout_votes(res, kind):
 
 
 def competitors(state, mine):
-    same = [str(c).lstrip("@").lower() for c in (CFG.get("competitors") or []) if c]
-    other = [str(c).lstrip("@").lower() for c in (CFG.get("formula_pages") or []) if c]
+    try:
+        import control
+        tg = control.sync()          # also picks up pages you added in Telegram
+    except Exception as e:
+        print("  control not read:", e)
+        tg = {}
+    same = [str(c).lstrip("@").lower() for c in list(CFG.get("competitors") or []) + list(tg.get("competitors") or []) if c]
+    other = [str(c).lstrip("@").lower() for c in list(CFG.get("formula_pages") or []) + list(tg.get("formula_pages") or []) if c]
     names = same + [o for o in other if o not in same]
     if not names:
         print("  (no competitors in insights/config.yaml yet)")

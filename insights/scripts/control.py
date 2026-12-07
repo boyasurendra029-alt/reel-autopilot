@@ -3,6 +3,10 @@
   /sales off        sales posts OFF (every B post becomes a pure-value post)
   /sales off 14     sales OFF for 14 days, then turns ON by itself
   /sales on         sales posts ON (B posts = value + bridge + START)
+  /add name1 name2      add competitor pages in YOUR niche
+  /addformula name      add viral pages from ANOTHER niche (formula donors)
+  /remove name          remove a page from both lists
+  /pages                show all pages
   /pause            stop ALL posting (posts are still made but nothing is sent)
   /resume           start again
   /status           show current settings
@@ -19,7 +23,7 @@ import requests
 
 FILE = Path(__file__).resolve().parent.parent / "data" / "control.json"
 IST = timezone(timedelta(hours=5, minutes=30))
-DEFAULT = {"sales": False, "sales_on_date": None, "paused": False, "last_update": 0, "started": None}
+DEFAULT = {"competitors": [], "formula_pages": [], "sales": False, "sales_on_date": None, "paused": False, "last_update": 0, "started": None}
 
 
 def now():
@@ -72,19 +76,49 @@ def status_text(s):
         sales = "OFF ⏸ (turn on with /sales on)"
     return (f"⚙️ AUTOPILOT STATUS\nSales posts: {sales}\n"
             f"Posting: {'PAUSED 🛑' if s['paused'] else 'RUNNING ▶️'}\n\n"
-            "Commands: /sales on | /sales off | /sales off 14 | /pause | /resume | /status")
+            "Commands: /sales on|off|off 14 | /add page | /addformula page | /remove page | /pages | /pause | /resume | /status")
+
+
+def clean_name(x):
+    x = x.strip().lower().rstrip("/")
+    if "instagram.com/" in x:
+        x = x.split("instagram.com/")[1].split("/")[0].split("?")[0]
+    return x.lstrip("@").strip(" \"',")
+
+
+def pages_text(s):
+    return ("📋 PAGES THE BRAIN STUDIES\nYour niche: " + (", ".join(s["competitors"]) or "none") +
+            "\nOther niches (formulas): " + (", ".join(s["formula_pages"]) or "none") +
+            "\n(plus the ones in insights/config.yaml)")
 
 
 def handle(s, text):
-    t = text.strip().lower().replace("@", " @").split()
+    t = text.strip().lower().split()
     if not t:
         return None
-    cmd = t[0].split("@")[0]
-    arg = [a for a in t[1:] if not a.startswith("@")]
+    cmd = t[0].split("@")[0]          # "/sales@mybot" -> "/sales"
+    arg = t[1:]
     if cmd in ("/start", "/help"):
         return "🤖 Remote control\n\n" + status_text(s)
     if cmd == "/status":
         return status_text(s)
+    if cmd in ("/add", "/addformula"):
+        key = "competitors" if cmd == "/add" else "formula_pages"
+        names = [clean_name(a) for a in arg if clean_name(a)]
+        if not names:
+            return "Use: /add page_name   (or /addformula page_name). Several names are fine: /add a b c"
+        for n in names:
+            if n not in s[key]:
+                s[key].append(n)
+        return f"✅ Added {', '.join(names)} to {'your-niche pages' if key == 'competitors' else 'formula pages'}.\n" \
+               "The brain studies them in the next competitor scan (every 3 days, or run Instagram Radar now).\n\n" + pages_text(s)
+    if cmd == "/remove":
+        names = [clean_name(a) for a in arg]
+        for k in ("competitors", "formula_pages"):
+            s[k] = [n for n in s[k] if n not in names]
+        return "🗑 Removed.\n\n" + pages_text(s)
+    if cmd == "/pages":
+        return pages_text(s)
     if cmd == "/pause":
         s["paused"] = True
         return "🛑 Paused. Nothing will be posted until you send /resume."
