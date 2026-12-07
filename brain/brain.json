@@ -393,6 +393,39 @@
    "published": true,
    "manual": true,
    "published_at": "2026-12-07T03:07:40.625796+05:30"
+  },
+  {
+   "id": "20261208-0225A",
+   "reel": "A",
+   "topic": "Middle class intlo putti, pedda dreams kanadam thappa, financial freedom ela teliyakunda peragadam.",
+   "title": "మిడిల్ క్లాస్ లో **డ్రీమ్స్** కన్నేయడం తప్సా?",
+   "points": [
+    "చిన్నప్పటి నుండి మనీ గురించి మాట్లాడడం తప్పు అనుకుంటూ పెరిగాము.",
+    "సాలరీ రాగానే సగం బిల్స్ కి పోతే, లోపల గిల్టీ ఫీల్ మాత్రమే మిగులుతుంది.",
+    "ఎవరో వచ్చి మన జీవితం మారుస్తారు అని ఎదురుచూడడంలోనే టైమ్ అయిపోతుంది.",
+    "డబ్బు గురించి నేర్చుకోకపోవడం మన తప్పు కాదు, కానీ అలానే ఉండిపోవడం మన తప్పు.",
+    "ఈ రోజు నుండే మారకపోతే, మన నెక్స్ట్ జనరేషన్ కి కూడా ఇదే కష్టం మిగులుతుంది."
+   ],
+   "bridge": null,
+   "cta": null,
+   "caption": "మిడిల్ క్లాస్ నుంచి బయటపడాలి అనుకునే వాళ్ళకి ఈ రీల్ షేర్ చేయండి.\n\nసేవ్ చేసుకోండి, మర్చిపోవద్దు.\n\n#nextversiontelugu #financialfreedom #middleclass #telugufacts #moneytips #telugureels",
+   "labels": {
+    "topic_category": "money mindset (rich vs poor thinking)",
+    "title_style": "question",
+    "layout": "classic",
+    "pose": "stressed",
+    "char_place": "bottom-right",
+    "char_size": "large"
+   },
+   "music": "silent",
+   "why": {
+    "why_topic": "testing",
+    "why_title": "testing",
+    "why_layout": "testing"
+   },
+   "made_on": "2026-12-08",
+   "folder": "posts/20261208-0225A",
+   "published": false
   }
  ],
  "playbook": [],
