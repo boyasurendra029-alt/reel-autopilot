@@ -657,7 +657,18 @@
    "folder": "carousel/posts/20261207-1020A",
    "published": true,
    "buffer_id": "6b163b6a33eb5c4cdc736a79",
-   "published_at": "2026-12-07T10:22:04.624923+05:30"
+   "published_at": "2026-12-07T10:22:37.622000+05:30",
+   "ig_code": "DgonT1XEXJh",
+   "ig_url": "https://www.instagram.com/p/DgonT1XEXJh/",
+   "metrics": {
+    "reach": 8,
+    "views": 0,
+    "likes": 8,
+    "comments": 0,
+    "keyword_comments": 0,
+    "source": "public (Apify)"
+   },
+   "age_hours": 5
   }
  ],
  "playbook": [],
