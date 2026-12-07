@@ -2,6 +2,9 @@
 import os, random, time
 
 from common import CFG, REPO, ig, ig_user, instagram_ready, now, telegram, telegram_album
+import sys
+sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parents[2] / "insights" / "scripts"))
+from buffer_api import buffer_ready, create_post  # noqa: E402
 
 
 def wait_ready(cid, minutes=6):
@@ -36,6 +39,8 @@ def publish(brain):
         return None
     entry = todo[-1]
     if not instagram_ready():
+        if buffer_ready():
+            return send_to_buffer(entry)
         return send_to_telegram(entry)
 
     time.sleep(random.randint(0, 8 * 60))  # natural timing
@@ -82,4 +87,20 @@ def send_to_telegram(entry):
         raise RuntimeError("Could not send to Telegram. Check TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID secrets.")
     entry.update(published=True, manual=True, published_at=now().isoformat())
     print(f"📲 Sent carousel {entry['reel']} to Telegram (add IG_ACCESS_TOKEN for full auto)")
+    return entry
+
+
+def send_to_buffer(entry):
+    """BUFFER MODE: Buffer (Meta-approved app) posts it on Instagram for you. If Buffer fails -> Telegram."""
+    base = hosts(entry)[0]
+    try:
+        pid = create_post(entry["caption"], [{"image": {"url": f"{base}/{s}"}} for s in entry["slides"]], "post")
+    except Exception as e:
+        print("  Buffer failed:", e)
+        telegram(f"⚠️ Buffer could not post this one ({str(e)[:200]}).\nSending it here so you can post by hand.")
+        return send_to_telegram(entry)
+    entry.update(published=True, buffer_id=pid, published_at=now().isoformat())
+    telegram(f"✅ Carousel {entry['reel']} sent to Buffer → posting on Instagram now\n"
+             f"Topic: {entry['topic']}\n{testing_line(entry)}", photo=REPO / entry["folder"] / entry["slides"][0])
+    print(f"🚀 Sent carousel {entry['reel']} to Buffer: {pid}")
     return entry

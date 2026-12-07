@@ -2,6 +2,9 @@
 import os, random, time
 
 from common import CFG, ROOT, ig, ig_user, instagram_ready, now, telegram
+import sys
+sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parents[1] / "insights" / "scripts"))
+from buffer_api import buffer_ready, create_post  # noqa: E402
 
 
 def wait_ready(cid, minutes=10):
@@ -31,6 +34,8 @@ def publish(brain):
     entry = todo[-1]
 
     if not instagram_ready():
+        if buffer_ready():
+            return send_to_buffer(entry)
         return send_to_telegram(entry)
 
     time.sleep(random.randint(0, 8 * 60))  # small random wait so timing looks natural
@@ -72,4 +77,20 @@ def send_to_telegram(entry):
         raise RuntimeError("Could not send the reel to Telegram. Check TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID secrets.")
     entry.update(published=True, manual=True, published_at=now().isoformat())
     print(f"📲 Sent reel {entry['reel']} to Telegram (Telegram mode — add IG_ACCESS_TOKEN for full auto)")
+    return entry
+
+
+def send_to_buffer(entry):
+    """BUFFER MODE: Buffer (Meta-approved app) posts it on Instagram for you. If Buffer fails -> Telegram."""
+    base = hosts(entry)[0]
+    try:
+        pid = create_post(entry["caption"], [{"video": {"url": f"{base}/reel.mp4", "metadata": {"thumbnailOffset": 4500}}}], "reel")
+    except Exception as e:
+        print("  Buffer failed:", e)
+        telegram(f"⚠️ Buffer could not post this one ({str(e)[:200]}).\nSending it here so you can post by hand.")
+        return send_to_telegram(entry)
+    entry.update(published=True, buffer_id=pid, published_at=now().isoformat())
+    telegram(f"✅ Reel {entry['reel']} sent to Buffer → posting on Instagram now\n"
+             f"Topic: {entry['topic']}\nTesting: {entry['labels']}", photo=ROOT / entry["folder"] / "reel.jpg")
+    print(f"🚀 Sent reel {entry['reel']} to Buffer: {pid}")
     return entry

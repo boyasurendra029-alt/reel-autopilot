@@ -18,6 +18,9 @@ from pathlib import Path
 import requests
 import yaml
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from buffer_api import buffer_ready, post_info  # noqa: E402
+
 HERE = Path(__file__).resolve().parent.parent          # insights/
 REPO = HERE.parent
 CFG = yaml.safe_load((HERE / "config.yaml").read_text(encoding="utf-8"))
@@ -244,6 +247,10 @@ def give_numbers(brain, mine, kind, state):
                     p["kw_checked"] = True
                 except Exception as e:
                     print("  comment read failed:", e)
+        if old.get("source") == "buffer":  # Buffer already gave the real numbers -> only add START count
+            old["keyword_comments"] = kw_n
+            updated += 1
+            continue
         if kind == "reel":
             reach = m["views"] or m["likes"] * 20
         else:  # carousels: Instagram hides views publicly -> engagement is the size signal
@@ -277,6 +284,55 @@ def own_account(state):
         summary[kind] = (n_link, n_upd)
     jsave(DATA / "my_posts.json", mine)
     return mine, summary
+
+
+def buffer_numbers():
+    """Posts sent through Buffer -> REAL Instagram numbers (reach, saves, shares, watch time). Free."""
+    fixed, alerts = 0, []
+    for kind, path in BRAINS.items():
+        if not path.exists():
+            continue
+        brain = jload(path, {"posts": []})
+        for p in brain.get("posts", []):
+            if not p.get("buffer_id") or p.get("final"):
+                continue
+            try:
+                info = post_info(p["buffer_id"])
+            except Exception as e:
+                print("  Buffer stats failed:", str(e)[:150])
+                continue
+            if info.get("error") and not p.get("buffer_error"):
+                p["buffer_error"] = info["error"].get("message", "error")
+                alerts.append(f"⚠️ Buffer could not publish {kind} {p['id']}: {p['buffer_error']}\n"
+                              f"Open Buffer app → post it by hand from there.")
+            link = info.get("externalLink") or ""
+            code = re.search(r"/(?:p|reel|reels)/([^/?#]+)", link)
+            if code and not p.get("ig_code"):
+                p["ig_code"], p["ig_url"] = code.group(1), link
+            if info.get("sentAt"):
+                p["published_at"] = ptime(info["sentAt"]).isoformat()
+            mt = {m["type"]: m["value"] for m in info.get("metrics") or []}
+            if not info.get("metricsUpdatedAt") or not any(mt.values()):
+                continue
+            old = p.get("metrics", {})
+            reach = mt.get("reach") or mt.get("views") or mt.get("impressions") or 0
+            p["metrics"] = {"reach": reach, "views": mt.get("views", 0), "likes": mt.get("reactions", mt.get("likes", 0)),
+                            "comments": mt.get("comments", 0), "shares": mt.get("shares", 0),
+                            "saved": mt.get("saves", 0), "follows": mt.get("follows", 0),
+                            "avg_watch_sec": mt.get("averageTimeWatched", 0),
+                            "keyword_comments": old.get("keyword_comments", 0), "source": "buffer"}
+            age = (now() - ptime(p["published_at"])).total_seconds() / 3600
+            p["age_hours"] = round(age)
+            if 18 <= age <= 40 and "reach_24h" not in p:
+                p["reach_24h"] = reach
+            if age > 24 * 8:
+                p["final"] = True
+            fixed += 1
+        jsave(path, brain)
+    if alerts:
+        telegram("\n\n".join(alerts))
+    print(f"  📊 Buffer gave real numbers for {fixed} posts")
+    return fixed
 
 
 # ================================================================== 2. COMPETITORS -> RULES
@@ -371,7 +427,10 @@ def report(mine, summary, market):
                   f"'{KW}' comments seen: {kw}",
                   f"🔥 Best: {best['url']} ({best['views'] or best['likes']:,} {'views' if best['views'] else 'likes'})"]
     for kind, (a, b) in summary.items():
-        lines.append(f"🧠 {kind} brain: {a} new posts matched, {b} posts got fresh numbers")
+        if kind == "buffer":
+            lines.append(f"📊 Buffer: real numbers (reach, saves, shares) for {a} posts")
+        else:
+            lines.append(f"🧠 {kind} brain: {a} new posts matched, {b} posts got fresh numbers")
     if market:
         les = market["lessons"]
         lines += [f"\n🕵️ COMPETITORS ({len(market['pages'])} pages) — viral right now:"]
@@ -388,19 +447,26 @@ def report(mine, summary, market):
 
 
 def main():
-    if not token():
-        print("APIFY_TOKEN secret missing -> radar off.")
-        return
-    if not ME:
-        print("my_username missing in insights/config.yaml")
+    if not token() and not buffer_ready():
+        print("No APIFY_TOKEN or BUFFER_API_KEY secret -> radar off.")
         return
     state = jload(STATE_FILE, {})
+    mine, summary, market = [], {}, None
+    if buffer_ready():
+        print("📊 Reading real stats from Buffer...")
+        try:
+            summary["buffer"] = (buffer_numbers(), 0)
+        except Exception as e:
+            print("  Buffer step failed:", e)
+    if not token() or not ME:
+        jsave(STATE_FILE, state)
+        return
     if not budget_ok(state, 0.05):
         telegram("📡 Radar paused: Apify free credit for this month is almost used. Restarts next month.")
         return
     print("📡 Reading your account...")
-    mine, summary = own_account(state)
-    market = None
+    mine, summary2 = own_account(state)
+    summary.update(summary2)
     last = state.get("last_competitor_scan")
     due = (not last or (now().date() - datetime.fromisoformat(last).date()).days >= int(CFG["competitor_every_days"]))
     if due or "--force" in sys.argv:

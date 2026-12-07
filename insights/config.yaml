@@ -8,7 +8,7 @@ my_username: "nextversion_telugu"     # mee Instagram username (@ lekunda)
 # Mee niche lo Telugu pages (5-10). @ lekunda, okkokati okka line lo.
 # Example:  - "selfmaxtelugu"
 competitors:
-   - "selfmaxtelugu"
+  # - "page_name_1"
   # - "page_name_2"
 
 own_posts_per_run: 30          # daily: mee last 30 posts stats
