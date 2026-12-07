@@ -221,6 +221,23 @@ def choose_pair(brain):
     return bridge, why_b, cta, ("winning pair" if len(pairs.get((bridge, cta), [])) >= BC["min_tries"] else "testing")
 
 
+
+
+# ------------------------------------------------------------------ LAYOUT TEMPLATES (brain can switch; brand look stays locked)
+LAYOUTS = {"pairs": ["pairs-split", "pairs-band"], "list": ["list-classic", "list-center", "list-bottom"]}
+
+
+def pick_layout(brain, fmt):
+    """Test every layout, keep the winners. Competitor-proven layouts get extra test chances."""
+    best, why = choose(brain, "layout", LAYOUTS[fmt], "viral_score")
+    hint = [h for h in brain.get("layout_hint", []) if h in LAYOUTS[fmt]]
+    if hint and random.random() < 0.3:
+        tries = sum(1 for p in brain["posts"] if p["labels"].get("layout") == hint[0])
+        if tries < BC["min_tries"] * 2:
+            return hint[0], "competitor-proven layout (testing)"
+    return best, why
+
+
 def plan(brain, reel):
     last = next((p["labels"] for p in reversed(brain["posts"])), {})
     p = {"reel": reel}
@@ -228,6 +245,7 @@ def plan(brain, reel):
                                                  avoid=last.get("topic_category"))
     p["format"], p["why_format"] = choose(brain, "format", CFG["formats"], "viral_score")
     p["title_style"], p["why_title"] = choose(brain, "title_style", CFG["title_styles"], "viral_score")
+    p["layout"], p["why_layout"] = pick_layout(brain, p["format"])
     if reel == "B":
         p["bridge_type"], p["why_bridge"], p["cta_type"], p["why_cta"] = choose_pair(brain)
     p["playbook"] = brain.get("playbook", [])
@@ -330,6 +348,7 @@ def report(brain, days, title):
     lines += ["\n🏆 WINNERS",
               f"Topic: {best_of(brain, 'topic_category', 'viral_score')}",
               f"Format: {best_of(brain, 'format', 'viral_score')}",
+              f"Layout: {best_of(brain, 'layout', 'viral_score')}",
               f"Title style: {best_of(brain, 'title_style', 'viral_score')}",
               f"Hook type: {best_of(brain, 'hook_type', 'viral_score')}",
               f"Bridge: {best_of(brain, 'bridge_type', 'comment_rate', 'B')}",

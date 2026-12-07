@@ -114,10 +114,28 @@ def choose(brain, dim, options, metric, reel=None):
     return best, "winner"
 
 
+
+
+# ------------------------------------------------------------------ LAYOUT TEMPLATES (brain can switch; brand look stays locked)
+LAYOUTS = ["classic", "statement", "bignum"]
+
+
+def pick_layout(brain, opts):
+    """Test every layout, keep the winners. Competitor-proven layouts get extra test chances."""
+    best, why = choose(brain, "layout", opts, "viral_score")
+    hint = [h for h in brain.get("layout_hint", []) if h in opts]
+    if hint and random.random() < 0.3:
+        tries = sum(1 for p in brain["posts"] if p["labels"].get("layout") == hint[0])
+        if tries < CFG["brain"]["min_tries"] * 2:
+            return hint[0], "competitor-proven layout (testing)"
+    return best, why
+
+
 def plan(brain, reel):
     p = {"reel": reel}
     p["topic_category"], p["why_topic"] = choose(brain, "topic_category", CFG["topic_categories"], "viral_score")
     p["title_style"], p["why_title"] = choose(brain, "title_style", CFG["title_styles"], "viral_score")
+    p["layout"], p["why_layout"] = pick_layout(brain, LAYOUTS)
     if reel == "B":
         p["bridge_type"], p["why_bridge"] = choose(brain, "bridge_type", CFG["bridge_types"], "comment_rate", "B")
         p["cta_type"], p["why_cta"] = choose(brain, "cta_type", CFG["cta_types"], "comment_rate", "B")
@@ -193,6 +211,7 @@ def weekly_report(brain):
     lines += ["\n🏆 WINNERS SO FAR",
               f"Topic: {best('topic_category', 'viral_score')}",
               f"Title style: {best('title_style', 'viral_score')}",
+             f"Layout: {best('layout', 'viral_score')}",
               f"Bridge: {best('bridge_type', 'comment_rate', 'B')}",
               f"CTA: {best('cta_type', 'comment_rate', 'B')}",
               f"\n🧠 Insight: {brain.get('insight', 'collecting data...')}"]

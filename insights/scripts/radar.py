@@ -175,6 +175,9 @@ def clean(i):
         "views": int(views or 0), "likes": max(int(i.get("likesCount") or 0), 0),
         "comments": int(i.get("commentsCount") or 0),
         "cover": i.get("displayUrl") or (i.get("images") or [None])[0],
+        "slides": [u for u in ([i.get("displayUrl")] + list(i.get("images") or []) +
+                               [c.get("displayUrl") for c in (i.get("childPosts") or []) if isinstance(c, dict)]) if u],
+        "video_url": i.get("videoUrl"),
         "latest_comments": [{"user": str(c.get("ownerUsername") or "").lower(), "text": c.get("text") or ""}
                             for c in lc if isinstance(c, dict)],
     }
@@ -364,8 +367,72 @@ def cover_b64(url):
     return None
 
 
+def get_bytes(url, limit=25_000_000):
+    try:
+        r = requests.get(url, timeout=60)
+        if r.status_code == 200 and len(r.content) < limit:
+            return r.content
+    except Exception:
+        pass
+    return None
+
+
+def b64(raw):
+    return base64.b64encode(raw).decode()
+
+
+def frames_for(m):
+    """Pictures Gemini studies for one viral post: carousel = first 4 slides, reel = 3 video frames (or the cover)."""
+    out = []
+    if m["kind"] == "reel" and m.get("video_url"):
+        raw = get_bytes(m["video_url"])
+        if raw:
+            import subprocess, tempfile
+            with tempfile.TemporaryDirectory() as d:
+                (Path(d) / "v.mp4").write_bytes(raw)
+                for k, t in enumerate(("0.4", "2.0", "4.0")):
+                    o = Path(d) / f"f{k}.jpg"
+                    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", t, "-i", str(Path(d) / "v.mp4"),
+                                    "-frames:v", "1", "-vf", "scale=540:-2", str(o)], timeout=60)
+                    if o.exists() and o.stat().st_size > 1000:
+                        out.append(b64(o.read_bytes()))
+    if not out:
+        for u in (m["slides"][:4] if m["kind"] == "carousel" else [m.get("cover")]):
+            raw = get_bytes(u, 3_000_000) if u else None
+            if raw:
+                out.append(b64(raw))
+    return out
+
+
+# BRAND LOCK: lessons may change words / hook / order of ideas only - never colours, fonts, backgrounds, layout, logo.
+LOOK_WORDS = re.compile(r"colou?r|font|typeface|gradient|neon|background|\bbg\b|border|sticker|logo|watermark|filter|"
+                        r"overlay|animation|transition|emoji|layout|split.?screen|template|theme|"
+                        r"\b(red|yellow|green|blue|pink|purple|orange|white|black|beige)\b|dark mode", re.I)
+
+
+def brand_safe(text):
+    """Keep only advice about words/ideas. Anything about how the post LOOKS is dropped (the system keeps the look fixed)."""
+    return bool(text) and not LOOK_WORDS.search(str(text))
+
+
+REEL_LAYOUTS = ["classic", "statement", "bignum"]
+CAROUSEL_LAYOUTS = ["pairs-split", "pairs-band", "list-classic", "list-center", "list-bottom"]
+
+
+def layout_votes(res, kind):
+    """Which of MY templates do the viral competitor posts look like most? -> brain tests those more."""
+    valid = REEL_LAYOUTS if kind == "reel" else CAROUSEL_LAYOUTS
+    votes = {}
+    for b in res.get("blueprints") or []:
+        if isinstance(b, dict) and b.get("closest_template") in valid:
+            votes[b["closest_template"]] = votes.get(b["closest_template"], 0) + 1
+    return sorted(votes, key=votes.get, reverse=True)
+
+
 def competitors(state, mine):
-    names = [str(c).lstrip("@").lower() for c in (CFG.get("competitors") or []) if c]
+    same = [str(c).lstrip("@").lower() for c in (CFG.get("competitors") or []) if c]
+    other = [str(c).lstrip("@").lower() for c in (CFG.get("formula_pages") or []) if c]
+    names = same + [o for o in other if o not in same]
     if not names:
         print("  (no competitors in insights/config.yaml yet)")
         return None
@@ -379,21 +446,46 @@ def competitors(state, mine):
         return None
     viral = find_viral(posts)
     my_med = statistics.median([size(m) for m in mine]) if mine else 0
-    pics = [b for b in (cover_b64(m["cover"]) for m in viral[:6] if m.get("cover")) if b]
-    show = [{"page": m["owner"], "type": m["kind"], "times_their_normal": m["power"], "views": m["views"],
+    study, pics, index = viral[:5], [], []
+    for n, m in enumerate(study, 1):
+        fr = frames_for(m)
+        index.append(f"post {n} = images {len(pics) + 1}-{len(pics) + len(fr)} "
+                     f"({'carousel slides in order' if m['kind'] == 'carousel' else 'reel frames at 0.4s, 2s, 4s'})" if fr
+                     else f"post {n} = no images")
+        pics += fr
+    show = [{"page": m["owner"], "group": "other_niche" if m["owner"] in other and m["owner"] not in same else "my_niche",
+             "type": m["kind"], "times_their_normal": m["power"], "views": m["views"],
              "likes": m["likes"], "comments": m["comments"], "caption": m["caption"][:400]} for m in viral]
     res = gemini(f"""You are a top Instagram growth strategist for Telugu pages.
 My page: @{ME}. Audience: {MAIN['page']['audience']}.
 My content: Telugu money-mindset / self-growth reels (5-sec text reels) and photo carousels. I NEVER name any skill or course.
 These are my competitors' posts that did {CFG['viral_multiplier']}x+ better than their own normal posts:
 {json.dumps(show, ensure_ascii=False)}
-The attached images are the covers (first frame / first slide) of the first {len(pics)} posts in that list, same order.
-Read the hook text on the covers. Find WHY these went viral: topic, hook words, emotion, format, cover design, caption trick.
-Give rules I can copy (adapt, never copy word for word). No rules about naming skills/courses.
+Attached images belong to the first {len(study)} posts of that list: {"; ".join(index)}.
+LOOK at every image like a designer + strategist: layout (split screen / top-bottom / centered / full photo), where the text sits,
+text size and contrast, background type, how many words per slide, the hook text, how points are numbered, colour use,
+how the last slide closes. Read the hook text. Find WHY these went viral: topic, hook words, emotion, format, cover design, caption trick.
+Posts with group "my_niche" teach topics, angles and formulas. Posts with group "other_niche" are from DIFFERENT niches:
+never take their topic - extract only the transferable FORMULA (hook structure, first-line pattern, number of points, text length,
+pacing, emotion trigger, format, caption pattern, comment bait) and say exactly how to rebuild it for MY Telugu self-growth content.
+Think like the world's best Instagram content strategist. Give rules I can copy (adapt, never copy word for word). No rules about naming skills/courses.
+MY TEMPLATE LIBRARY (the brain can switch between these; colours/fonts/watermark/character never change):
+ reels: classic = title on top, numbered small points, character at the side | statement = very big centered title + centered points, no numbers
+        | bignum = big red numbers 1,2,3 beside short points
+ carousels: pairs-split = 50/50 two photos, text on each half | pairs-band = same split with a dark text band across each half
+        | list-classic = full photo, left-aligned heading + bullets | list-center = same but centered | list-bottom = text anchored at the bottom over a dark fade
+For every blueprint pick "closest_template" = the ONE name from this library that is closest to that viral post's layout (reel posts: reel names, carousel posts: carousel names).
+If the viral layout is clearly NOT covered, describe it in "missing_layout" (one line), else "none".
 Return JSON: {{
  "reel_rules": ["max 5 short rules for my text reels"],
  "carousel_rules": ["max 5 short rules for my carousels, esp. the first slide"],
  "hot_topics": ["6 topic ideas trending in this niche now, one line each"],
+ "blueprints": [{{"post": "post number", "layout": "e.g. split screen top/bottom, 2 photos + text", "text_placement": "where + how big",
+   "hook_pattern": "how the first line/slide is built", "points": "how many + how written (length, numbering)",
+   "structure": "slide-by-slide or second-by-second flow", "why_it_works": "1 sentence psychology", "closest_template": "name from my library", "missing_layout": "none or one line",
+   "my_version": "how to rebuild it in MY brand: reels = warm beige background, black text, red keyword; carousels = dark photo background, white text, yellow keyword, @nextversion_telugu watermark; give a concrete Telugu example hook"}}],
+ "winning_layout": "the 1-2 layouts that appear most among the viral posts",
+ "formulas": ["up to 6 proven formulas, each: 'PATTERN: ... -> FOR ME: concrete example hook/slide idea for Telugu self-growth'"],
  "hooks_seen": ["up to 6 best hooks you saw on the covers, translated to simple English"],
  "summary": "2 sentences in simple English: what is winning in this niche right now"
 }}""", images=pics) or {}
@@ -406,9 +498,15 @@ Return JSON: {{
         brain = jload(path, {"posts": []})
         rules = res.get("reel_rules" if kind == "reel" else "carousel_rules", [])[:5]
         topics = res.get("hot_topics", [])[:6]
-        brain["market_rules"] = ([f"COMPETITOR LESSON: {r}" for r in rules] +
+        bp = [f"FORMAT BLUEPRINT (words + structure only): hook={b.get('hook_pattern')}; points={b.get('points')}; "
+              f"flow={b.get('structure')}; why={b.get('why_it_works')}; REBUILD: {b.get('my_version') if brand_safe(b.get('my_version')) else 'write your own Telugu version'}"
+              for b in (res.get("blueprints") or [])[:4] if isinstance(b, dict)]
+        brain["market_rules"] = [r for r in (bp + [f"PROVEN FORMULA (apply to my content): {x}" for x in res.get("formulas", [])[:6]] +
+                                 [f"COMPETITOR LESSON: {r}" for r in rules] +
                                  [f"HOT TOPIC idea (adapt in your own way): {t}" for t in topics])
+                                 if brand_safe(re.sub(r"^[A-Z ()\-+]+[:]", "", r, count=1).split("REBUILD:")[0])]
         brain["market_date"] = market["date"]
+        brain["layout_hint"] = layout_votes(res, kind)
         jsave(path, brain)
     return market
 
@@ -436,9 +534,21 @@ def report(mine, summary, market):
         lines += [f"\n🕵️ COMPETITORS ({len(market['pages'])} pages) — viral right now:"]
         for m in market["viral"][:5]:
             lines.append(f"• @{m['owner']} {m['power']}x normal — {m['url']}")
+        miss = sorted({str(b.get("missing_layout")) for b in (les.get("blueprints") or []) if isinstance(b, dict)
+                       and str(b.get("missing_layout") or "none").lower() not in ("none", "")})
+        if les.get("winning_layout"):
+            lines.append(f"\n🧩 Winning layouts: {les['winning_layout']}")
+        if miss:
+            lines.append("🆕 Layouts you don't have yet (tell Claude to add one): " + " | ".join(miss[:3]))
         if les.get("summary"):
             lines.append(f"\n💡 {les['summary']}")
-        for k, title in (("reel_rules", "Reel lessons"), ("carousel_rules", "Carousel lessons"),
+        if les.get("winning_layout"):
+            lines.append(f"\n🧩 Winning layout: {les['winning_layout']}")
+        for b in (les.get("blueprints") or [])[:3]:
+            if isinstance(b, dict):
+                lines.append(f"\n📐 Post {b.get('post')}: {b.get('layout')}\nHook: {b.get('hook_pattern')}\n"
+                             f"Why: {b.get('why_it_works')}\nFor you: {b.get('my_version')}")
+        for k, title in (("formulas", "Proven formulas for you"), ("reel_rules", "Reel lessons"), ("carousel_rules", "Carousel lessons"),
                          ("hot_topics", "Hot topics")):
             if les.get(k):
                 lines.append(f"\n{title}:\n- " + "\n- ".join(les[k][:5]))

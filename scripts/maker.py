@@ -52,7 +52,7 @@ def poses():
 
 def write(brain, plan, topic, feedback=""):
     reel, kw, n = plan["reel"], CFG["cta_keyword"], CFG["reels"][plan["reel"]]["points"]
-    rules = "\n".join(f"- {r}" for r in brain.get("playbook", []) + brain.get("market_rules", [])) or "- (no data yet, use proven viral Telugu style)"
+    rules = "BRAND LOCK: the lessons below change only the WORDS, hook, order and number of ideas. Layout, colours, fonts, photo style and watermark are fixed by the system - never mention or ask for them.\n" + "\n".join(f"- {r}" for r in brain.get("playbook", []) + brain.get("market_rules", [])) or "- (no data yet, use proven viral Telugu style)"
     sales = ""
     if reel == "B":
         sales = f"""
@@ -182,8 +182,16 @@ h1{{text-align:center;font-family:Rama;font-size:calc(128px*var(--s));line-heigh
 .br{{font-size:calc(48px*var(--s));font-weight:700;line-height:1.45;margin-bottom:calc(14px*var(--s))}}
 .cta{{margin-top:calc(16px*var(--s));color:{t['accent']};font-family:Rama;font-size:calc(58px*var(--s));line-height:1.35}}
 .kw{{font-family:sans-serif;font-weight:900;color:{t['accent']}}}
+#box.L-statement h1{{font-size:calc(176px*var(--s));line-height:1.18}}
+#box.L-statement .line{{width:calc(300px*var(--s))}}
+#box.L-statement .pt,#box.L-statement .br{{justify-content:center;text-align:center}}
+#box.L-statement .n{{display:none}}
+#box.L-statement .pt{{font-size:calc(52px*var(--s))}}
+#box.L-bignum .n{{font-size:calc(104px*var(--s));line-height:.95;min-width:1.05em}}
+#box.L-bignum .pt{{font-size:calc(44px*var(--s));align-items:flex-start;gap:20px;margin-bottom:calc(30px*var(--s))}}
+#box.L-bignum h1{{font-size:calc(112px*var(--s))}}
 .handle{{padding-top:14px;font-size:30px;font-weight:700;color:{t['text']};text-align:{"left" if side == "r" else "right"};position:relative;z-index:2}}
-</style></head><body><div id="box">
+</style></head><body><div id="box" class="L-{c.get('layout') or 'classic'}">
 <h1>{rich(c['title'])}</h1><div class="line"></div>
 <div id="body">{body}</div>
 <div class="handle">{html.escape(CFG['page']['handle'])}</div>
@@ -280,6 +288,7 @@ def make_reel(brain, plan, content=None):
     feedback = ""
     for attempt in range(4):
         c = content or write(brain, plan, topic, feedback)
+        c["layout"] = plan.get("layout") or "classic"
         c.setdefault("char_place", place)
         c.setdefault("char_size", size)
         problems = check(c, reel)
@@ -297,6 +306,7 @@ def make_reel(brain, plan, content=None):
 
     track = make_video(folder / "reel.jpg", folder / "reel.mp4")
     labels = {"topic_category": plan["topic_category"], "title_style": plan["title_style"],
+              "layout": c["layout"],
               "pose": c.get("pose"), "char_place": c["char_place"],
               "char_size": list(SIZES)[min(len(SIZES) - 1, list(SIZES).index(c["char_size"]) + fit.get("size", 0))]}
     if reel == "B":

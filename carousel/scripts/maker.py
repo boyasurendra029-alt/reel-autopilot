@@ -111,7 +111,7 @@ def recent_ctas(brain):
 def write(brain, plan, topic, feedback=""):
     reel, fmt = plan["reel"], plan["format"]
     n = CFG["pairs_items"] if fmt == "pairs" else CFG["list_items"]
-    rules = "\n".join(f"- {r}" for r in brain.get("playbook", []) + brain.get("market_rules", [])) or "- (no data yet, use proven viral style)"
+    rules = "BRAND LOCK: the lessons below change only the WORDS, hook, order and number of ideas. Layout, colours, fonts, photo style and watermark are fixed by the system - never mention or ask for them.\n" + "\n".join(f"- {r}" for r in brain.get("playbook", []) + brain.get("market_rules", [])) or "- (no data yet, use proven viral style)"
     if fmt == "pairs":
         shape = f"""- Exactly {n} items. problem = a feeling/situation ending with a comma (2-4 words, lowercase).
   action = one simple physical action ending with a full stop (2-4 words). Like "stressed ga anipisthe, / gym ki vellu."
@@ -441,6 +441,21 @@ body{{font-family:Inter,NotoTe,sans-serif;color:{t['text']};--s:1;position:relat
 .end .br{{font-size:calc(var(--s)*48px);font-weight:600;line-height:1.3;margin-bottom:calc(var(--s)*20px)}}
 .end .cta{{margin-top:calc(var(--s)*40px);font-size:calc(var(--s)*58px);font-weight:800;line-height:1.18}}
 .kw{{color:{t['keyword']}}}
+.wm,.num,.fit,.tip,.swipe{{z-index:2}}
+/* ---- layout templates (look of the brand stays: same fonts, white text, yellow keyword, dark photos) ---- */
+body.L-center .item{{align-items:center;text-align:center;justify-content:center}}
+body.L-center .item h2{{font-size:calc(var(--s)*78px)}}
+body.L-center .item li{{padding-left:0}} body.L-center .item li:before{{display:none}}
+body.L-center .tip{{right:50%;margin-right:-230px}}
+body.L-bottom::after{{content:"";position:absolute;left:0;right:0;bottom:0;height:72%;z-index:1;
+     background:linear-gradient(to bottom,rgba(0,0,0,0),rgba(0,0,0,.86) 55%)}}
+body.L-bottom .item{{top:560px;bottom:130px;justify-content:flex-end}}
+body.L-bottom .tip{{top:170px;bottom:auto;right:70px}}
+body.L-bottom .cover{{top:560px;bottom:130px;align-items:flex-start;text-align:left;justify-content:flex-end}}
+body.L-bottom .cover h1{{font-size:calc(var(--s)*104px)}}
+body.L-bottom .end{{top:560px;bottom:130px;align-items:flex-start;text-align:left;justify-content:flex-end}}
+body.L-band .half{{left:0;right:0;padding:0 70px;height:250px;background:rgba(0,0,0,.52);transform:translateY(25px)}}
+body.L-band .half p{{font-size:calc(var(--s)*78px);font-weight:800}}
 """
     return CSS
 
@@ -468,8 +483,8 @@ FIT_JS = """async () => {
 }"""
 
 
-def frame(inner, i, total):
-    return (f'<!doctype html><html><head><meta charset="utf-8"><style>{css()}</style></head><body>{inner}'
+def frame(inner, i, total, layout=""):
+    return (f'<!doctype html><html><head><meta charset="utf-8"><style>{css()}</style></head><body class="L-{layout}">{inner}'
             f'<div class="wm sh">{esc(CFG["page"]["watermark"])}</div><div class="num sh">{i}/{total}</div></body></html>')
 
 
@@ -483,7 +498,7 @@ def end_slide(c, reel, photo, fmt):
     return img(photo, "full dim") + '<div class="vig"></div>' + f'<div class="fit end sh">{body}</div>'
 
 
-def slides_html(c, reel, fmt, ph):
+def slides_html(c, reel, fmt, ph, layout=""):
     out = []
     if fmt == "pairs":
         for k, it in enumerate(c["items"]):
@@ -505,7 +520,7 @@ def slides_html(c, reel, fmt, ph):
                        f'<div class="fit item sh"><p class="no">({k + 1:03d})</p><h2>{under(it["heading"])}</h2><ul>{lis}</ul></div>'
                        f'<div class="tip sh">{esc(it["tip"])}</div>')
     out.append(end_slide(c, reel, ph[-1], fmt))
-    return [frame(s, i + 1, len(out)) for i, s in enumerate(out)]
+    return [frame(s, i + 1, len(out), layout) for i, s in enumerate(out)]
 
 
 def render(pages, folder):
@@ -531,6 +546,7 @@ def render(pages, folder):
 # ================================================================== 6. MAKE ONE CAROUSEL
 def make_carousel(brain, plan, content=None, photos=None):
     reel, fmt = plan["reel"], plan["format"]
+    layout = (plan.get("layout") or ("pairs-split" if fmt == "pairs" else "list-classic")).split("-", 1)[1]
     if photos is None and not photo_keys_ready():
         raise RuntimeError("No photo key found. Add the PIXABAY_API_KEY secret in GitHub (Settings → Secrets → Actions).")
     topic = content["topic"] if content else pick_topic(brain, plan)
@@ -561,11 +577,12 @@ def make_carousel(brain, plan, content=None, photos=None):
         raise RuntimeError("Could not write a carousel that passes quality check: " + feedback)
 
     ph = photos if photos is not None else photos_for(c, fmt, folder, brain)
-    files, scale = render(slides_html(c, reel, fmt, ph), folder)
+    files, scale = render(slides_html(c, reel, fmt, ph, layout), folder)
     if scale < 0.6:
         print("  ⚠️ some text was very long and got small")
 
-    labels = {"format": fmt, "topic_category": plan["topic_category"], "title_style": plan["title_style"],
+    labels = {"format": fmt, "layout": plan.get("layout") or ("pairs-split" if fmt == "pairs" else "list-classic"),
+              "topic_category": plan["topic_category"], "title_style": plan["title_style"],
               "hook_type": c.get("hook_type") or "unknown"}
     if reel == "B":
         labels.update(bridge_type=plan["bridge_type"], cta_type=plan["cta_type"])

@@ -112,7 +112,8 @@ def main():
         elif cmd == "preview":
             fmt, reel = sys.argv[2], sys.argv[3].upper()
             plan = {"reel": reel, "format": fmt, "topic_category": "test", "title_style": "test",
-                    "bridge_type": "test", "cta_type": "test"}
+                    "bridge_type": "test", "cta_type": "test",
+                    "layout": __import__("os").environ.get("LAYOUT")}
             ph = None
             if len(sys.argv) > 4:  # local test photos folder
                 from pathlib import Path

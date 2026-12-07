@@ -5,11 +5,17 @@
 
 my_username: "nextversion_telugu"     # mee Instagram username (@ lekunda)
 
-# Mee niche lo Telugu pages (5-10). @ lekunda, okkokati okka line lo.
-# Example:  - "selfmaxtelugu"
+# LIST 1: pages in YOUR niche (Telugu self-growth / money). Brain learns topics + formulas.
+# @ lekunda, okkokati okka line lo.   Example:  - "selfmaxtelugu"
 competitors:
   # - "page_name_1"
   # - "page_name_2"
+
+# LIST 2: pages in ANY OTHER niche (fitness, facts, finance, english, news, any language) that go viral
+# with the same kind of content (reels / carousels). Brain copies only their PROVEN FORMULA
+# (hook structure, pacing, format, caption pattern) and adapts it to your Telugu content. Topics are never copied.
+formula_pages:
+  # - "viral_page_other_niche"
 
 own_posts_per_run: 30          # daily: mee last 30 posts stats
 competitor_posts_each: 10      # each competitor nundi latest 10 posts

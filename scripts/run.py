@@ -70,7 +70,8 @@ def main():
             else:
                 c["points"] = c["points"][:4]
             plan = {"reel": reel, "topic_category": "test", "title_style": "test",
-                    "bridge_type": "test", "cta_type": "test"}
+                    "bridge_type": "test", "cta_type": "test",
+                    "layout": __import__("os").environ.get("LAYOUT")}
             maker.make_reel(brain, plan, content=c)
             return  # preview never saves to the brain
         save_brain(brain)
