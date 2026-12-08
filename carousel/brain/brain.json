@@ -661,14 +661,19 @@
    "ig_code": "DgonT1XEXJh",
    "ig_url": "https://www.instagram.com/p/DgonT1XEXJh/",
    "metrics": {
-    "reach": 8,
-    "views": 0,
-    "likes": 8,
+    "reach": 642,
+    "views": 1606,
+    "likes": 9,
     "comments": 0,
+    "shares": 1,
+    "saved": 5,
+    "follows": 0,
+    "avg_watch_sec": 0,
     "keyword_comments": 0,
-    "source": "public (Apify)"
+    "source": "buffer"
    },
-   "age_hours": 5
+   "age_hours": 24,
+   "reach_24h": 642
   },
   {
    "id": "20261207-1936A",
@@ -737,7 +742,22 @@
    "folder": "carousel/posts/20261207-1936A",
    "published": true,
    "buffer_id": "6b16be2208343928cfce9ab2",
-   "published_at": "2026-12-07T19:39:49.097339+05:30"
+   "published_at": "2026-12-07T19:40:28.427000+05:30",
+   "ig_code": "DgpnJDwFnvN",
+   "ig_url": "https://www.instagram.com/p/DgpnJDwFnvN/",
+   "metrics": {
+    "reach": 550,
+    "views": 1330,
+    "likes": 15,
+    "comments": 0,
+    "shares": 6,
+    "saved": 12,
+    "follows": 0,
+    "avg_watch_sec": 0,
+    "keyword_comments": 0,
+    "source": "buffer"
+   },
+   "age_hours": 14
   },
   {
    "id": "20261208-1002A",
@@ -797,7 +817,18 @@
    "folder": "carousel/posts/20261208-1002A",
    "published": true,
    "buffer_id": "6b1788ba8f7a00e624f4241e",
-   "published_at": "2026-12-08T10:04:12.882273+05:30"
+   "published_at": "2026-12-08T10:04:34.944000+05:30",
+   "ig_code": "DgrKCiPlZps",
+   "ig_url": "https://www.instagram.com/p/DgrKCiPlZps/",
+   "metrics": {
+    "reach": 0,
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "keyword_comments": 0,
+    "source": "public (Apify)"
+   },
+   "age_hours": 0
   }
  ],
  "playbook": [],
@@ -906,17 +937,30 @@
   "usJheUTRkr4oo"
  ],
  "market_rules": [
-  "COMPETITOR LESSON: Use high-contrast, bold Telugu typography on the very first slide.",
-  "COMPETITOR LESSON: Trigger instant curiosity or a sense of urgency about wasted time.",
-  "COMPETITOR LESSON: Break down heavy concepts into numbered steps or ultra-manageable chunks.",
-  "COMPETITOR LESSON: Incorporate aesthetic mood visuals matching the exact emotion of the hook.",
-  "COMPETITOR LESSON: End the caption with a direct, low-friction question to drive comments.",
-  "HOT TOPIC idea (adapt in your own way): How breaking phone addiction instantly clears daily brain fog",
-  "HOT TOPIC idea (adapt in your own way): The hard truth about why scrolling leaves you feeling empty",
-  "HOT TOPIC idea (adapt in your own way): Simple morning routines that cost zero rupees but change your life",
-  "HOT TOPIC idea (adapt in your own way): How to stop overthinking when you feel completely stuck in life",
-  "HOT TOPIC idea (adapt in your own way): Why doing fewer things consistently beats juggling twenty habits",
-  "HOT TOPIC idea (adapt in your own way): How to stop waiting for a fresh year and start winning this month"
+  "FORMAT BLUEPRINT (words + structure only): hook=Direct identity challenge pointing to essential lessons every man/person must learn; points=3-4 short, hard-hitting directional sentences per slide; flow=Hook cover -> actionable mindset shift -> deeper philosophical truth -> strong closing principle; why=Gritty imagery combined with authoritative cultural wisdom stops the thumb instantly.; REBUILD: write your own Telugu version",
+  "FORMAT BLUEPRINT (words + structure only): hook=Challenging a common mental trap (Overthinking vs. Deep thinking); points=Numbered points (1, 2) followed by 4 ultra-short bullet items; flow=Minimalist hook -> observation phase -> questioning phase -> clarity resolution; why=Sleek, distraction-free minimalist design makes complex mental shifts feel digestible and profound.; REBUILD: write your own Telugu version",
+  "FORMAT BLUEPRINT (words + structure only): hook=Quoting timeless philosophical frameworks ('Gita Saramsam'); points=Deep situational truths broken down into impactful two-line maxims; flow=Illuminated header -> situational reality -> emotional detachment -> self-respect rule; why=Leans heavily on cultural authority and emotional resonance, driving massive saves and shares.; REBUILD: write your own Telugu version",
+  "FORMAT BLUEPRINT (words + structure only): hook=Time-urgency countdown calling out procrastination and wasted months; points=Paragraph-style continuous narrative broken into sharp line-breaks; flow=Visual timeline indicator -> brutal reality check -> reflective questioning -> future regret warning; why=Fears of wasted time and looking back with regret trigger high emotional urgency and introspection.; REBUILD: write your own Telugu version",
+  "PROVEN FORMULA (apply to my content): PATTERN: Boldly call out a negative mental loop (e.g., Overthinking) -> FOR ME: Overthinking kaadhu, Money-thinking cheyi.",
+  "PROVEN FORMULA (apply to my content): PATTERN: Time-shaming hook about the next 6 months -> FOR ME: Next 6 months lo kuda same financial excuses chepthava?",
+  "PROVEN FORMULA (apply to my content): PATTERN: Ancient wisdom or philosophical principle re-applied to modern life -> FOR ME: ఆర్థిక సూత్రాలు: డబ్బు విలువ తెలియకపోతే ఏమవుతుంది?",
+  "PROVEN FORMULA (apply to my content): PATTERN: Shift from a weak driver (Motivation) to a strong driver (Momentum) -> FOR ME: Nee account ki motivation kaadhu, consistent savings avasaram.",
+  "PROVEN FORMULA (apply to my content): PATTERN: Direct identity challenge (Every young person must know...) -> FOR ME: ప్రతి మధ్యతరగతి యువకుడు డబ్బు గురించి తెలుసుకోవాల్సిన నిజం.",
+  "PROVEN FORMULA (apply to my content): PATTERN: Direct warning against seeking approval/validation -> FOR ME: ఎక్కడ విలువ లేదో, అక్కడ డబ్బు కోసం ఆరాటపడకు.",
+  "COMPETITOR LESSON: Keep the hook bold and provocative to force the viewer to swipe immediately.",
+  "COMPETITOR LESSON: Limit each content slide to 3-4 short, punchy bullet points with clear numbering.",
+  "COMPETITOR LESSON: End with a powerful psychological closing statement instead of a generic call-to-action.",
+  "HOT TOPIC idea (adapt in your own way): Overcoming financial paralysis and the trap of endless overthinking.",
+  "HOT TOPIC idea (adapt in your own way): The true cost of wasting the next 6 months on excuses.",
+  "HOT TOPIC idea (adapt in your own way): Ancient wisdom applied to modern money and life discipline.",
+  "HOT TOPIC idea (adapt in your own way): Why temporary motivation fails without daily action momentum.",
+  "HOT TOPIC idea (adapt in your own way): Building financial self-respect and breaking free from dependent mindsets.",
+  "HOT TOPIC idea (adapt in your own way): The unspoken truths about wealth-building and personal accountability."
  ],
- "market_date": "2026-12-06"
+ "market_date": "2026-12-08",
+ "layout_hint": [
+  "list-classic",
+  "list-bottom",
+  "list-center"
+ ]
 }
