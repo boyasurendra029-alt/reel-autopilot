@@ -40,7 +40,9 @@
    "music": "silent",
    "made_on": "2026-12-08",
    "folder": "youtube/posts/20261208-1609A",
-   "published": false
+   "published": true,
+   "buffer_id": "6b17dfab1c781cfeae6dcc88",
+   "published_at": "2026-12-08T16:15:01.190528+05:30"
   }
  ],
  "playbook": [],
