@@ -42,7 +42,15 @@
    "folder": "youtube/posts/20261208-1609A",
    "published": true,
    "buffer_id": "6b17dfab1c781cfeae6dcc88",
-   "published_at": "2026-12-08T16:15:01.190528+05:30"
+   "published_at": "2026-12-08T16:15:01.190528+05:30",
+   "video_id": "878g4U9zs0c",
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "reach": 0
+   },
+   "age_hours": 13
   }
  ],
  "playbook": [],
