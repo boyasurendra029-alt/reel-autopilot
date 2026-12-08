@@ -8,9 +8,32 @@ REPORT   weekly (Sunday) + monthly (1st) Telegram reports
 import difflib, math, random, re, statistics
 from datetime import datetime, timedelta
 
+import json, sys
+from pathlib import Path
+
 from common import CFG, gemini, ig, ig_user, instagram_ready, now, telegram
 
-BC = CFG["brain"]
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "insights" / "scripts"))
+BC = {"explore_floor": 0.1, "min_tries": 3, "score_after_hours": 48, "recency_half_life_days": 30,
+      "weights": {"reach": 0.3, "spread": 0.3, "value": 0.2, "follow": 0.2}, **CFG["brain"]}
+OTHER_BRAIN = Path(__file__).resolve().parents[2] / "brain" / "brain.json"   # the reel brain
+ENGAGE_OPTIONS = ["none", "save", "share", "follow"]
+
+
+def goal_weights():
+    try:
+        import control
+        return control.goal_weights()
+    except Exception:
+        return None
+
+
+def current_goal():
+    try:
+        import control
+        return control.load().get("goal", "balanced")
+    except Exception:
+        return "balanced"
 METRICS = ["reach", "views", "likes", "comments", "shares", "saved", "follows",
            "total_interactions"]
 
@@ -148,13 +171,16 @@ def score(brain):
     keys = ["reach", "spread", "value", "follow"]
     med = {k: max(statistics.median([ratios(p)[k] for p in recent]), 1e-6) for k in keys}
     brain["baseline"] = {k: round(v, 3) for k, v in med.items()}
-    w = BC["weights"]
+    sales_vals = [ratios(p)["sales"] for p in recent if p["reel"] == "B" and ratios(p)["sales"] > 0]
+    med_sales = statistics.median(sales_vals) if sales_vals else None
+    w = goal_weights() or BC["weights"]          # the goal you set in Telegram (/goal) decides what "success" means
     for p in ready:
         r = ratios(p)
         rel = {k: min(r[k] / med[k], 5) for k in keys}
+        rel["sales"] = min(r["sales"] / med_sales, 5) if (p["reel"] == "B" and med_sales) else 1.0
         p["powers"] = {k: round(v, 2) for k, v in rel.items()}
         p["powers"]["sales"] = round(r["sales"], 2)
-        p["viral_score"] = round(sum(w[k] * rel[k] for k in keys), 3)
+        p["viral_score"] = round(sum(w.get(k, 0) * rel[k] for k in keys + ["sales"]), 3)
         if p["reel"] == "B":
             p["comment_rate"] = round(r["sales"], 3)
 
@@ -248,6 +274,8 @@ def plan(brain, reel):
     p["layout"], p["why_layout"] = pick_layout(brain, p["format"])
     if reel == "B":
         p["bridge_type"], p["why_bridge"], p["cta_type"], p["why_cta"] = choose_pair(brain)
+    else:   # pure-value posts: test a soft caption line that asks for a save / share / follow
+        p["engage"], p["why_engage"] = choose(brain, "engage", ENGAGE_OPTIONS, "viral_score", "A")
     p["playbook"] = brain.get("playbook", [])
     p["winners"] = brain.get("winner_formulas", [])
     return p
@@ -258,6 +286,13 @@ def short(p):
     return {"reel": p["reel"], "title": p.get("title"), "slides": p.get("slides_text", [])[:6],
             "bridge": p.get("bridge"), "cta": p.get("cta"), "labels": p["labels"],
             "powers": p.get("powers"), "viral": p.get("viral_score"), "comment_rate": p.get("comment_rate")}
+
+
+def other_rules():
+    try:
+        return json.loads(OTHER_BRAIN.read_text(encoding="utf-8")).get("playbook", [])[:8]
+    except Exception:
+        return []
 
 
 def learn(brain):
@@ -279,6 +314,10 @@ WORST overall: {[short(p) for p in by_v[-6:]]}
 BEST sellers: {[short(p) for p in sales[:4]]}
 WORST sellers: {[short(p) for p in sales[-4:]]}
 Previous rules: {brain.get('playbook', [])}
+CURRENT GOAL set by the owner: {current_goal()} (viral = reach+shares, followers = new followers, sales = START comments, balanced = all). Weigh your rules toward this goal.
+Also tested: caption engagement line (none / save / share / follow) on pure-value posts.
+Rules that worked on the OTHER format (the reel page) - reuse only what also fits carousels: {other_rules()}
+Competitor lessons already given to the writer: {brain.get('market_rules', [])[:6]}
 
 Return JSON:
 {{"rules": ["max 12 short actionable rules for the writer, start each with HOOK:/CONTENT:/SALES:/AVOID:"],
@@ -345,18 +384,20 @@ def report(brain, days, title):
         if s:
             b = max(s, key=lambda p: p["comment_rate"])
             lines.append(f"💰 Best seller: {b.get('title', '').replace('**', '')} ({b['comment_rate']}/1000)")
+    lines.append(f"🎯 Brain goal: {current_goal()}")
     lines += ["\n🏆 WINNERS",
               f"Topic: {best_of(brain, 'topic_category', 'viral_score')}",
               f"Format: {best_of(brain, 'format', 'viral_score')}",
               f"Layout: {best_of(brain, 'layout', 'viral_score')}",
               f"Title style: {best_of(brain, 'title_style', 'viral_score')}",
+              f"Caption line (save/share/follow): {best_of(brain, 'engage', 'viral_score')}",
               f"Hook type: {best_of(brain, 'hook_type', 'viral_score')}",
               f"Bridge: {best_of(brain, 'bridge_type', 'comment_rate', 'B')}",
               f"CTA: {best_of(brain, 'cta_type', 'comment_rate', 'B')}"]
     if brain.get("online_hours"):
         top = sorted(brain["online_hours"].items(), key=lambda kv: -kv[1])[:3]
         lines.append("⏰ Followers most online (hour, Instagram time): " + ", ".join(h for h, _ in top))
-    lines.append(f"\n🧠 {brain.get('insight') or 'Collecting data... (add the Instagram token to start learning)'}")
+    lines.append(f"\n🧠 {brain.get('insight') or 'Collecting data... (numbers arrive from Buffer + the Instagram Radar after about 2 days)'}")
     if brain.get("playbook"):
         lines.append("\n📘 Rules now:\n- " + "\n- ".join(brain["playbook"]))
     if brain.get("slow_until"):

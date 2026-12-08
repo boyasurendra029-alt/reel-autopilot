@@ -2,7 +2,11 @@
 import base64, difflib, html, json, random, re, subprocess
 from pathlib import Path
 
+import sys
 from common import CFG, EMB_FILE, POSTS, ROOT, cosine, embed, gemini, now
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "insights" / "scripts"))
+import boost  # noqa: E402
 
 W, H = 1080, 1920
 
@@ -252,9 +256,13 @@ def render_image(c, reel, out):
 
 
 # ------------------------------------------------------------------ 5. VIDEO (5 seconds)
-def make_video(img, out):
+def make_video(img, out, mood=None):
     secs = CFG["video_seconds"]
-    music = sorted((ROOT / "assets" / "music").glob("*.mp3")) + sorted((ROOT / "assets" / "music").glob("*.m4a"))
+    base = ROOT / "assets" / "music"
+    folder = base / mood if mood and (base / mood).is_dir() else base
+    music = sorted(folder.glob("*.mp3")) + sorted(folder.glob("*.m4a"))
+    if not music and folder != base:
+        music = sorted(base.glob("*.mp3")) + sorted(base.glob("*.m4a"))
     cmd = ["ffmpeg", "-y", "-loop", "1", "-framerate", "30", "-i", str(img)]
     if music:
         track = random.choice(music)
@@ -304,13 +312,16 @@ def make_reel(brain, plan, content=None):
     else:
         raise RuntimeError("Could not write a reel that passes quality check: " + feedback)
 
-    track = make_video(folder / "reel.jpg", folder / "reel.mp4")
+    track = make_video(folder / "reel.jpg", folder / "reel.mp4", plan.get("music_mood"))
     labels = {"topic_category": plan["topic_category"], "title_style": plan["title_style"],
-              "layout": c["layout"],
+              "layout": c["layout"], **({"music_mood": plan["music_mood"]} if plan.get("music_mood") else {}),
               "pose": c.get("pose"), "char_place": c["char_place"],
               "char_size": list(SIZES)[min(len(SIZES) - 1, list(SIZES).index(c["char_size"]) + fit.get("size", 0))]}
     if reel == "B":
         labels.update(bridge_type=plan["bridge_type"], cta_type=plan["cta_type"])
+    elif plan.get("engage"):
+        labels["engage"] = plan["engage"]
+        c["caption"] = boost.add_line(c["caption"], plan["engage"], CFG["page"]["handle"], lang="te")
     entry = {"id": stamp, "reel": reel, "topic": topic, "title": c["title"], "points": c["points"],
              "bridge": c.get("bridge") if reel == "B" else None, "cta": c.get("cta") if reel == "B" else None,
              "caption": c["caption"], "labels": labels, "music": track or "silent",

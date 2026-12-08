@@ -50,6 +50,10 @@ def main():
                 print("🛑 Paused from Telegram: nothing made today.")
                 return
             B.think(brain)
+            if reel == "A" and B.slow_mode(brain):
+                print("🐢 Slow mode: skipping the morning reel today.")
+                save_brain(brain)
+                return
             if reel == "B" and not ctl["sales"]:
                 print("⏸ Sales are OFF (Telegram): making a pure-value post instead of the sales post.")
                 reel = "A"

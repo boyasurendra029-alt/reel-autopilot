@@ -4,7 +4,11 @@ from pathlib import Path
 
 import requests
 
+import sys
 from common import CFG, EMB_FILE, POSTS, REPO, ROOT, cosine, embed, gemini, now, find_photos, photo_used, photo_keys_ready
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "insights" / "scripts"))
+import boost  # noqa: E402
 
 W, H = CFG["size"]["width"], CFG["size"]["height"]
 KW = CFG["cta_keyword"]
@@ -586,6 +590,9 @@ def make_carousel(brain, plan, content=None, photos=None):
               "hook_type": c.get("hook_type") or "unknown"}
     if reel == "B":
         labels.update(bridge_type=plan["bridge_type"], cta_type=plan["cta_type"])
+    elif plan.get("engage"):
+        labels["engage"] = plan["engage"]
+        c["caption"] = boost.add_line(c["caption"], plan["engage"], CFG["page"]["handle"])
     entry = {"id": stamp, "reel": reel, "topic": topic, "title": c.get("title", ""),
              "slides_text": all_text(c), "bridge": c.get("bridge") if reel == "B" else None,
              "cta": c.get("cta") if reel == "B" else None, "caption": c["caption"], "labels": labels,

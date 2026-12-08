@@ -7,6 +7,7 @@
   /addformula name      add viral pages from ANOTHER niche (formula donors)
   /remove name          remove a page from both lists
   /pages                show all pages
+  /goal viral|followers|sales|balanced   tell the brain what to optimise for
   /pause            stop ALL posting (posts are still made but nothing is sent)
   /resume           start again
   /status           show current settings
@@ -23,7 +24,13 @@ import requests
 
 FILE = Path(__file__).resolve().parent.parent / "data" / "control.json"
 IST = timezone(timedelta(hours=5, minutes=30))
-DEFAULT = {"competitors": [], "formula_pages": [], "sales": False, "sales_on_date": None, "paused": False, "last_update": 0, "started": None}
+GOALS = {   # what the brain tries to maximise (weights add up to 1). "balanced" = config.yaml weights
+    "balanced": None,
+    "viral": {"reach": 0.45, "spread": 0.35, "value": 0.10, "follow": 0.10, "sales": 0.0},
+    "followers": {"reach": 0.20, "spread": 0.10, "value": 0.10, "follow": 0.60, "sales": 0.0},
+    "sales": {"reach": 0.15, "spread": 0.10, "value": 0.15, "follow": 0.10, "sales": 0.50},
+}
+DEFAULT = {"goal": "balanced", "competitors": [], "formula_pages": [], "sales": False, "sales_on_date": None, "paused": False, "last_update": 0, "started": None}
 
 
 def now():
@@ -74,9 +81,11 @@ def status_text(s):
         sales = f"OFF ⏸ (turns ON by itself on {s['sales_on_date']})"
     else:
         sales = "OFF ⏸ (turn on with /sales on)"
-    return (f"⚙️ AUTOPILOT STATUS\nSales posts: {sales}\n"
+    g = s.get("goal", "balanced")
+    note = " (sales are OFF, so this works like balanced for now)" if g == "sales" and not s["sales"] else ""
+    return (f"⚙️ AUTOPILOT STATUS\nSales posts: {sales}\nBrain goal: {g}{note}\n"
             f"Posting: {'PAUSED 🛑' if s['paused'] else 'RUNNING ▶️'}\n\n"
-            "Commands: /sales on|off|off 14 | /add page | /addformula page | /remove page | /pages | /pause | /resume | /status")
+            "Commands: /goal viral|followers|sales|balanced | /sales on|off|off 14 | /add page | /addformula page | /remove page | /pages | /pause | /resume | /status")
 
 
 def clean_name(x):
@@ -119,6 +128,15 @@ def handle(s, text):
         return "🗑 Removed.\n\n" + pages_text(s)
     if cmd == "/pages":
         return pages_text(s)
+    if cmd == "/goal":
+        g = arg[0] if arg else ""
+        if g not in GOALS:
+            return "Use: /goal viral  |  /goal followers  |  /goal sales  |  /goal balanced\nNow: " + s.get("goal", "balanced")
+        s["goal"] = g
+        return {"viral": "🚀 Goal: VIRAL. The brain now rewards reach + shares most.",
+                "followers": "➕ Goal: FOLLOWERS. The brain now rewards new followers most.",
+                "sales": "💰 Goal: SALES. The brain rewards START comments most (works once sales are ON).",
+                "balanced": "⚖️ Goal: BALANCED (reach, shares, saves, followers)."}[g]
     if cmd == "/pause":
         s["paused"] = True
         return "🛑 Paused. Nothing will be posted until you send /resume."
@@ -162,6 +180,15 @@ def sync():
     if changed or not FILE.exists():
         save(s)
     return s
+
+
+def goal_weights():
+    """Weights for the brain's score, or None = use config.yaml weights."""
+    s = load()
+    g = s.get("goal", "balanced")
+    if g == "sales" and not s["sales"]:
+        return None
+    return GOALS.get(g)
 
 
 def sales_on():
