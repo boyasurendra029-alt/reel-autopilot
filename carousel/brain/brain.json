@@ -672,7 +672,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 24,
+   "age_hours": 31,
    "reach_24h": 642
   },
   {
@@ -757,7 +757,8 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 14
+   "age_hours": 22,
+   "reach_24h": 550
   },
   {
    "id": "20261208-1002A",
@@ -821,14 +822,14 @@
    "ig_code": "DgrKCiPlZps",
    "ig_url": "https://www.instagram.com/p/DgrKCiPlZps/",
    "metrics": {
-    "reach": 0,
+    "reach": 3,
     "views": 0,
-    "likes": 0,
+    "likes": 3,
     "comments": 0,
     "keyword_comments": 0,
     "source": "public (Apify)"
    },
-   "age_hours": 0
+   "age_hours": 8
   }
  ],
  "playbook": [],

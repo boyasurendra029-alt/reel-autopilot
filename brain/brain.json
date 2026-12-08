@@ -442,7 +442,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 8
+   "age_hours": 15
   },
   {
    "id": "20261208-0849A",
@@ -492,7 +492,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 1
+   "age_hours": 9
   },
   {
    "id": "20261208-1019A",
@@ -529,7 +529,18 @@
    "folder": "posts/20261208-1019A",
    "published": true,
    "buffer_id": "6b178c86fefd84487b42b2c2",
-   "published_at": "2026-12-08T10:20:24.867321+05:30"
+   "published_at": "2026-12-08T10:21:12.179000+05:30",
+   "ig_code": "DgrL3EUxu2G",
+   "ig_url": "https://www.instagram.com/reel/DgrL3EUxu2G/",
+   "metrics": {
+    "reach": 5692,
+    "views": 5692,
+    "likes": 27,
+    "comments": 0,
+    "keyword_comments": 0,
+    "source": "public (Apify)"
+   },
+   "age_hours": 7
   }
  ],
  "playbook": [],
