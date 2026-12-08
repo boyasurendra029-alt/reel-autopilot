@@ -8,6 +8,10 @@
   /remove name          remove a page from both lists
   /pages                show all pages
   /goal viral|followers|sales|balanced   tell the brain what to optimise for
+  /ytadd handle1 handle2   add competitor YouTube channels (for the YouTube brain)
+  /ytremove handle         remove a YouTube competitor
+  /ytpages                 show YouTube competitors
+  /ytgoal views|likes|subs|balanced   what the YouTube brain should maximise
   /pause            stop ALL posting (posts are still made but nothing is sent)
   /resume           start again
   /status           show current settings
@@ -30,7 +34,13 @@ GOALS = {   # what the brain tries to maximise (weights add up to 1). "balanced"
     "followers": {"reach": 0.20, "spread": 0.10, "value": 0.10, "follow": 0.60, "sales": 0.0},
     "sales": {"reach": 0.15, "spread": 0.10, "value": 0.15, "follow": 0.10, "sales": 0.50},
 }
-DEFAULT = {"goal": "balanced", "competitors": [], "formula_pages": [], "sales": False, "sales_on_date": None, "paused": False, "last_update": 0, "started": None}
+YT_GOALS = {   # YouTube brain: what to maximise. hook = % watched, reach = views, value = likes, follow = subscribers
+    "balanced": None,
+    "views": {"hook": 0.05, "reach": 0.60, "spread": 0.0, "value": 0.20, "follow": 0.15},
+    "likes": {"hook": 0.10, "reach": 0.25, "spread": 0.0, "value": 0.55, "follow": 0.10},
+    "subs": {"hook": 0.05, "reach": 0.20, "spread": 0.0, "value": 0.15, "follow": 0.60},
+}
+DEFAULT = {"yt_competitors": [], "yt_goal": "balanced", "goal": "balanced", "competitors": [], "formula_pages": [], "sales": False, "sales_on_date": None, "paused": False, "last_update": 0, "started": None}
 
 
 def now():
@@ -83,9 +93,10 @@ def status_text(s):
         sales = "OFF ⏸ (turn on with /sales on)"
     g = s.get("goal", "balanced")
     note = " (sales are OFF, so this works like balanced for now)" if g == "sales" and not s["sales"] else ""
-    return (f"⚙️ AUTOPILOT STATUS\nSales posts: {sales}\nBrain goal: {g}{note}\n"
+    return (f"⚙️ AUTOPILOT STATUS\nSales posts: {sales}\nInstagram goal: {g}{note}\n"
+            f"YouTube goal: {s.get('yt_goal', 'balanced')}\n"
             f"Posting: {'PAUSED 🛑' if s['paused'] else 'RUNNING ▶️'}\n\n"
-            "Commands: /goal viral|followers|sales|balanced | /sales on|off|off 14 | /add page | /addformula page | /remove page | /pages | /pause | /resume | /status")
+            "Commands: /goal viral|followers|sales|balanced | /sales on|off|off 14 | /add page | /addformula page | /remove page | /pages | /ytadd | /ytgoal | /pause | /resume | /status")
 
 
 def clean_name(x):
@@ -93,6 +104,10 @@ def clean_name(x):
     if "instagram.com/" in x:
         x = x.split("instagram.com/")[1].split("/")[0].split("?")[0]
     return x.lstrip("@").strip(" \"',")
+
+
+def yt_pages_text(s):
+    return "📋 YOUTUBE COMPETITORS: " + (", ".join(s["yt_competitors"]) or "none") + "\n(plus the ones in youtube/config.yaml)"
 
 
 def pages_text(s):
@@ -126,6 +141,25 @@ def handle(s, text):
         for k in ("competitors", "formula_pages"):
             s[k] = [n for n in s[k] if n not in names]
         return "🗑 Removed.\n\n" + pages_text(s)
+    if cmd in ("/ytadd", "/ytremove"):
+        names = [clean_name(a.replace("youtube.com/", "instagram.com/")) for a in arg if clean_name(a)]
+        if not names:
+            return "Use: /ytadd channel_handle another_handle"
+        if cmd == "/ytadd":
+            for n in names:
+                if n not in s["yt_competitors"]:
+                    s["yt_competitors"].append(n)
+            return "✅ Added to YouTube competitors. The YouTube brain studies them in its next scan (every 3 days).\n\n" + yt_pages_text(s)
+        s["yt_competitors"] = [n for n in s["yt_competitors"] if n not in names]
+        return "🗑 Removed.\n\n" + yt_pages_text(s)
+    if cmd == "/ytpages":
+        return yt_pages_text(s)
+    if cmd == "/ytgoal":
+        g = arg[0] if arg else ""
+        if g not in YT_GOALS:
+            return "Use: /ytgoal views | likes | subs | balanced\nNow: " + s.get("yt_goal", "balanced")
+        s["yt_goal"] = g
+        return f"🎯 YouTube goal: {g.upper()}. The YouTube brain now rewards that most."
     if cmd == "/pages":
         return pages_text(s)
     if cmd == "/goal":
@@ -180,6 +214,10 @@ def sync():
     if changed or not FILE.exists():
         save(s)
     return s
+
+
+def yt_goal_weights():
+    return YT_GOALS.get(load().get("yt_goal", "balanced"))
 
 
 def goal_weights():

@@ -51,6 +51,17 @@ def instagram_channel():
     raise RuntimeError("No Instagram channel in Buffer. Buffer → Channels → Connect Instagram first.")
 
 
+def find_channel(service, env_name):
+    """Channel id of a connected service in Buffer (None if you haven't connected it)."""
+    if os.environ.get(env_name, "").strip():
+        return os.environ[env_name].strip()
+    for o in gql("query { account { organizations { id } } }")["account"]["organizations"]:
+        for c in gql("query { channels(input: {organizationId: %s}) { id name service } }" % json.dumps(o["id"]))["channels"]:
+            if str(c.get("service", "")).lower() == service:
+                return c["id"]
+    return None
+
+
 CREATE = """mutation($input: CreatePostInput!) {
   createPost(input: $input) {
     __typename
@@ -62,8 +73,31 @@ CREATE = """mutation($input: CreatePostInput!) {
 
 def create_post(caption, assets, ig_type):
     """assets: [{"video": {"url": ...}}] or [{"image": {"url": ...}}, ...]. ig_type: "reel" or "post"."""
-    base = {"channelId": instagram_channel(), "text": caption, "schedulingType": "automatic", "assets": assets,
-            "metadata": {"instagram": {"type": ig_type, "shouldShareToFeed": True}}}
+    return submit({"channelId": instagram_channel(), "text": caption, "schedulingType": "automatic", "assets": assets,
+                   "metadata": {"instagram": {"type": ig_type, "shouldShareToFeed": True}}})
+
+
+def youtube_short(title, description, video_url):
+    """Same reel -> YouTube Shorts (needs your YouTube channel connected in Buffer). Returns post id or None if no channel."""
+    ch = find_channel("youtube", "BUFFER_YOUTUBE_CHANNEL_ID")
+    if not ch:
+        return None
+    last = None
+    for t in (None, "short", "shorts"):          # Buffer's 'type' value: try without, then the likely names
+        yt = {"title": title[:100], "privacy": "public", "categoryId": "22", "madeForKids": False,
+              "notifySubscribers": True, "embeddable": True, "isAiGenerated": False}
+        if t:
+            yt["type"] = t
+        try:
+            return submit({"channelId": ch, "text": description, "schedulingType": "automatic",
+                           "assets": [{"video": {"url": video_url}}], "metadata": {"youtube": yt}})
+        except Exception as e:
+            last = e
+            print("  Buffer YouTube try failed:", str(e)[:160])
+    raise RuntimeError(str(last))
+
+
+def submit(base):
     due = (datetime.now(timezone.utc) + timedelta(minutes=3)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
     last = None
     for extra in ({"mode": "shareNow"}, {"mode": "customScheduled", "dueAt": due}):
