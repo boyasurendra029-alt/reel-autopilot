@@ -541,6 +541,41 @@
     "source": "public (Apify)"
    },
    "age_hours": 7
+  },
+  {
+   "id": "20261209-0110A",
+   "reel": "A",
+   "topic": "Samaajam em anukuntundo ani bayapadi, mana ishtamaina pani cheyyakapovadam valla oche regret.",
+   "title": "సమాజం ఏమనుకుంటుందో అని ఆగిపోతే మిగిలేది **పెద్ద శూన్యం**",
+   "points": [
+    "పది మంది ఏమనుకుంటారు అనే భయంతో నీ ఇష్టాన్ని చంపుకుంటే జీవితాంతం వాళ్ల కోసమే బతికేసినట్లు అవుతుంది.",
+    "సమాజం ఎప్పుడూ నీ కష్టాన్ని చూడదు, కేవలం నీ ఫలితాన్ని మాత్రమే చూసి మాట్లాడుతుంది.",
+    "రేపు నీవు చనిపోయే ముందు బాధపడేది సమాజం గురించిన భయానికే కానీ నువ్వు చేసిన తప్పులకి కాదు.",
+    "ఎవరినో మెప్పించడం కోసం నీ కలలను వదులుకుంటే ఎప్పటికీ నీకు నువ్వుగా బతకలేవు.",
+    "నా జీవితం నా ఇష్టం అనుకున్న రోజే అసలైన స్వేచ్ఛ ఏంటో నీకు అర్థమవుతుంది."
+   ],
+   "bridge": null,
+   "cta": null,
+   "caption": "సమాజం మాటలకి భయపడి ఆగిపోకండి, మీ మనసుకు నచ్చిందే చేయండి.\n\nఈ రీల్ నచ్చితే మీ ఫ్రెండ్స్ కి షేర్ చేయండి.\n\n🔖 సేవ్ చేసుకోండి — రేపు మళ్ళీ కావాలి.\n\n#nextversiontelugu #telugumindset #lifequotes #telugufacts #inspiration #selflove",
+   "labels": {
+    "topic_category": "people psychology (respect, fake people, society pressure)",
+    "title_style": "rich vs poor comparison",
+    "layout": "statement",
+    "pose": "sad",
+    "char_place": "bottom-left",
+    "char_size": "small",
+    "engage": "save"
+   },
+   "music": "silent",
+   "why": {
+    "why_topic": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_layout": "competitor-proven layout (testing)",
+    "why_engage": "testing (new idea)"
+   },
+   "made_on": "2026-12-09",
+   "folder": "posts/20261209-0110A",
+   "published": false
   }
  ],
  "playbook": [],
