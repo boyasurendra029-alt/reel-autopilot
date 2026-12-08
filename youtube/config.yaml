@@ -1,0 +1,88 @@
+# ==================================================================
+#  YOUTUBE SHORTS AUTOPILOT — settings. Ikkada matrame marchandi.
+# ==================================================================
+
+page:
+  handle: "@nextversion_telugu"
+  audience: "18-35 Telugu people (students, job holders) in AP & Telangana"
+  language_style: >
+    Spoken Telugu (mana roju maatlade Telugu) written in TELUGU SCRIPT. Simple English words allowed
+    in Telugu script (ఫోన్, స్కిల్, జాబ్). Like a friend talking. Short, clear, punchy. No bookish Telugu.
+
+# ---------------- YOUTUBE ----------------
+youtube:
+  my_handle: ""             # mee YouTube channel handle (@ lekunda). Example: "nextversion_telugu"  (brain stats chadavadaniki)
+  privacy: "public"
+  category_id: "22"         # 22 = People & Blogs, 27 = Education
+
+# Competitor YouTube channels (handles, @ lekunda). Brain studies their viral Shorts: title formula, hook, points, picture style.
+# Telegram lo kuda add cheyochu:  /ytadd handle1 handle2
+competitors:
+  # - "channel_handle_1"
+  # - "channel_handle_2"
+competitor_videos_each: 15
+competitor_every_days: 3
+viral_multiplier: 2.0
+
+# ---------------- CONTENT ----------------
+# Brain tests all niches and gives more posts to the winners.
+niches:
+  money_growth: "money mindset, saving, earning online, self-improvement for youth"
+  facts: "surprising, true, useful facts (science, human body, money, history, world) explained simply"
+  news: "today's useful/interesting news for Telugu youth (jobs, tech, money, education). NO politics, crime, deaths, disasters"
+  psychology: "human behaviour, relationships, life lessons, dark psychology awareness (ethical)"
+
+points: { A: 5, B: 5 }      # both Shorts = pure content (no selling on YouTube)
+video_seconds: 6            # one still picture for 6 seconds (no zoom, no moving text)
+
+title_styles:
+  - "number + curiosity (5 ... meeku teliyani)"
+  - "hard truth"
+  - "nobody tells you"
+  - "question hook"
+  - "shock fact"
+
+title_lengths: ["short (3-4 words)", "medium (5-6 words)", "long (7-8 words)"]
+
+banned_words: [digital marketing, freelancing, freelance, affiliate, course, guaranteed, guarantee, కోర్స్, గ్యారంటీ]
+
+# ---------------- LOOK ----------------
+theme:
+  background: "#FFFFFF"
+  text: "#111111"
+  highlight: "#D11A1A"      # 1-2 title words + point numbers
+  muted: "#8A8A8A"
+size: { width: 1080, height: 1920 }
+layout:
+  photo_area: 0.32          # top 32% = photos
+  bottom_safe: 0.22         # YouTube buttons/title area kept empty
+  right_safe: 140
+
+# ---------------- CREATE ----------------
+create:
+  drafts: 3
+  trend_chance: 0.3
+  max_hashtags: 5
+  ai_photo_pick: true
+  fact_check: true          # facts + news: Gemini checks every point with Google Search
+  market_radar: true        # study top viral Telugu Shorts of the week (needs YouTube connected)
+  search_demand: true       # what Telugu people search on YouTube right now (free autocomplete)
+  viewer_requests: true     # read your comments for topic requests (needs YouTube connected)
+
+# ---------------- BRAIN ----------------
+brain:
+  explore_floor: 0.1
+  min_tries: 3
+  score_after_hours: 48
+  recency_half_life_days: 30
+  topic_similarity_limit: 0.86
+  weights: { hook: 0.10, reach: 0.40, spread: 0.05, value: 0.25, follow: 0.20 }   # reach = views, value = likes, follow = subscribers
+
+safety:
+  reach_drop_reels: 6
+  reach_drop_ratio: 0.3
+  slow_mode_days: 5
+
+ai:
+  text_models: ["gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-flash-latest"]
+  embed_model: "gemini-embedding-001"
