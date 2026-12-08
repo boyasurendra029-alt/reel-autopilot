@@ -493,6 +493,41 @@
     "source": "buffer"
    },
    "age_hours": 1
+  },
+  {
+   "id": "20261208-1019A",
+   "reel": "A",
+   "topic": "Notification sound ki phone ethhi, em ledani telisaka vache chiraku.",
+   "title": "ఎవరూ చెప్పని **నిజం**: ఆ ఫోన్ మోత వెనుక ఉన్న మోసం",
+   "points": [
+    "ప్రతి నోటిఫికేషన్ కి ఫోన్ చూసే అలవాటు నీ విలువైన సమయాన్ని నిముషాల్లో మింగేస్తోంది.",
+    "ఏదో గొప్ప మెసేజ్ వస్తుందని ఆశపడి, ప్రతిసారీ నిరాశతో ఫోన్ పక్కన పడేయడం మానసిక బలహీనత.",
+    "ప్రతి ట్రిప్ కి ఉలిక్కిపడే నీ మనసు, నిన్ను ఒక యూజర్ లా మారుస్తోంది కానీ ఓనర్ లా కాదు.",
+    "అవసరం లేని అలర్ట్స్ కి రియాక్ట్ అయ్యే బదులు, నీ గోల్స్ మీద ఫోకస్ పెట్టడం నేర్చుకో.",
+    "ఫోన్ స్క్రీన్ లో లోకాన్ని వెతుక్కోవడం ఆపితేనే, నిజ జీవితంలో నువ్వు అనుకున్నది సాధించగలవు."
+   ],
+   "bridge": null,
+   "cta": null,
+   "caption": "ప్రతిసారీ నోటిఫికేషన్ కి కట్ అవుతున్న నీ బ్రైన్ ఫోకస్ ని గమనించుకో మిత్రమా. ఈ బాధ అందరికీ తెలిసినా ఎవరూ బయటపెట్టరు.\n\nసేవ్ చేయి, నీ ఫ్రెండ్ కి షేర్ చేయి!\n\n📤 మీ ఫ్రెండ్‌కి ఇది తప్పకుండా కావాలి — షేర్ చేయండి.\n\n#nextversiontelugu #telugureels #phoneaddiction #mindset #telugumotivations #lifehacks",
+   "labels": {
+    "topic_category": "phone addiction and time wasting",
+    "title_style": "secret / nobody tells you",
+    "layout": "statement",
+    "pose": "stressed",
+    "char_place": "top-left",
+    "char_size": "small",
+    "engage": "share"
+   },
+   "music": "silent",
+   "why": {
+    "why_topic": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_layout": "competitor-proven layout (testing)",
+    "why_engage": "testing (new idea)"
+   },
+   "made_on": "2026-12-08",
+   "folder": "posts/20261208-1019A",
+   "published": false
   }
  ],
  "playbook": [],
