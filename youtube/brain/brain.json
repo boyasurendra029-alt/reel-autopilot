@@ -98,7 +98,9 @@
    "music": "silent",
    "made_on": "2026-12-09",
    "folder": "youtube/posts/20261209-1621A",
-   "published": false
+   "published": true,
+   "buffer_id": "6b193323f36950704118f7f4",
+   "published_at": "2026-12-09T16:23:25.854266+05:30"
   }
  ],
  "playbook": [],
