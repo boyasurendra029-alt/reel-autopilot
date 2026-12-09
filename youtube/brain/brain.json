@@ -156,7 +156,9 @@
    "music": "silent",
    "made_on": "2026-12-09",
    "folder": "youtube/posts/20261209-1704A",
-   "published": false
+   "published": true,
+   "buffer_id": "6b193d0e3f34dee2e8978023",
+   "published_at": "2026-12-09T17:05:44.767858+05:30"
   }
  ],
  "playbook": [],
