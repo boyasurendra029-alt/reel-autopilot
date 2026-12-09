@@ -158,7 +158,63 @@
    "folder": "youtube/posts/20261209-1704A",
    "published": true,
    "buffer_id": "6b193d0e3f34dee2e8978023",
-   "published_at": "2026-12-09T17:05:44.767858+05:30"
+   "published_at": "2026-12-09T17:05:44.767858+05:30",
+   "video_id": "Xpnsoimwz7s",
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "reach": 0
+   },
+   "age_hours": 0
+  },
+  {
+   "id": "20261209-1708A",
+   "reel": "A",
+   "topic": "Ammayi nijamga love chestunda leda timepass chestunda ani kanipette 5 subtle psychological signs.",
+   "title": "అమ్మాయికి మీపై **నిజమైన ప్రేమ** ఉంటే ఇలా చేస్తుంది!",
+   "points": [
+    "ఆమె బిజీగా ఉన్నా కూడా మీ మెసేజ్‌కి వెంటనే రిప్లై ఇస్తుంది.",
+    "మీ చిన్న చిన్న ఇష్టాలు గుర్తుపెట్టుకుని మిమ్మల్ని సర్‌ప్రైజ్ చేస్తుంది.",
+    "తన పర్సనల్ విషయాలు, భయాలు మీతో ఎలాంటి దాపరికం లేకుండా పంచుకుంటుంది.",
+    "అవసరం ఉన్నప్పుడు మాత్రమే కాకుండా, రోజూ మీ యోగక్షేమాలు అడుగుతుంది.",
+    "మీ గ్రోత్ చూసి అసూయ పడకుండా నిజంగా సంతోషపడుతుంది."
+   ],
+   "yt_title": "5 Signs She Truly Loves You | Timepass or True Love? #shorts",
+   "description": "Ammayi nijamga love chestunda leda just timepass chestunda? Ee 5 psychological signs chusi telusukondi. Subscribe to @nextversion_telugu for more psychology shorts!\n\n#shorts #telugu #telugurelationshiptips #truelovesignstelugu #psychologytelugu",
+   "tags": [
+    "telugu relationship tips",
+    "true love signs telugu",
+    "psychology telugu",
+    "nextversion telugu",
+    "love vs timepass",
+    "telugu shorts",
+    "relationship psychology",
+    "dark psychology facts telugu",
+    "love psychology facts telugu",
+    "girls psychology facts telugu",
+    "human psychology facts telugu",
+    "telugu"
+   ],
+   "labels": {
+    "niche": "psychology",
+    "title_style": "number + curiosity (5 ... meeku teliyani)",
+    "photos": "2",
+    "hook_type": "curiosity",
+    "title_len": "medium (5-6 words)",
+    "has_number": "no",
+    "is_question": "no"
+   },
+   "why": {
+    "why_niche": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_title_len": "testing (new idea)",
+    "why_photos": "testing (new idea)"
+   },
+   "music": "silent",
+   "made_on": "2026-12-09",
+   "folder": "youtube/posts/20261209-1708A",
+   "published": false
   }
  ],
  "playbook": [],
@@ -167,6 +223,8 @@
  "used_photos": [
   "usNoeq3LzHPRI",
   "us43SxbLawFig",
-  "usA78L3bSyBdc"
+  "usA78L3bSyBdc",
+  "usT90gWliuCQQ",
+  "usTeusLYkOinM"
  ]
 }
