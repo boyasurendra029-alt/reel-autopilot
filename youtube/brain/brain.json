@@ -50,7 +50,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 24
+   "age_hours": 25
   },
   {
    "id": "20261209-1621A",
@@ -100,7 +100,63 @@
    "folder": "youtube/posts/20261209-1621A",
    "published": true,
    "buffer_id": "6b193323f36950704118f7f4",
-   "published_at": "2026-12-09T16:23:25.854266+05:30"
+   "published_at": "2026-12-09T16:23:25.854266+05:30",
+   "video_id": "AycnyuMqNhY",
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "reach": 0
+   },
+   "age_hours": 1
+  },
+  {
+   "id": "20261209-1704A",
+   "reel": "A",
+   "topic": "Money telugu movie lo Brahmanandam la end of the month lo zero balance ayinappudu follow avvalsina 4 emergency saving rules.",
+   "title": "నెల మధ్యలోనే **డబ్బులు** అయిపోతున్నాయా?",
+   "points": [
+    "నెల మధ్యలోనే ఖాళీ అవుతున్న అకౌంట్ చూసి టెన్షన్ పడడం ఈరోజే ఆపేయండి.",
+    "ఖర్చులన్నీ ఒక నోట్ బుక్ లో రాసుకుంటే ఎక్కడ పోతున్నాయో క్లియర్ గా తెలుస్తుంది.",
+    "బయట తిండి తగ్గించి ఇంటెవెంట్లు, చిన్న సేవింగ్స్ మీద ఫోకస్ పెట్టడం నేర్చుకోండి.",
+    "అత్యవసర సమయాల్లో వాడడానికి ఎంతో కొంత అమౌంట్ టచ్ చేయకుండా దాచుకోండి.",
+    "రేపటి భవిష్యత్తు బాగుండాలంటే నేటి ఈ చిన్న ఆర్థిక నియమాలు చాలా ముఖ్యం."
+   ],
+   "yt_title": "Brahmanandam Style Zero Balance? Money Rules in Telugu #shorts",
+   "description": "Salary vachina ventane khali aithe ela? Simple emergency saving rules in telugu. Don't forget to subscribe @nextversion_telugu.\n\n#shorts #telugu #salarysavingstelugu #brahmanandamcomedymemesmoney #teluguyouthfinance",
+   "tags": [
+    "salary savings telugu",
+    "brahmanandam comedy memes money",
+    "telugu youth finance",
+    "how to save money",
+    "money tips",
+    "nextversion telugu",
+    "money telugu songs",
+    "money telugu movie songs",
+    "money telugu movie comedy scenes",
+    "money telugu movies",
+    "telugu",
+    "telugu shorts"
+   ],
+   "labels": {
+    "niche": "money_growth",
+    "title_style": "hard truth",
+    "photos": "1",
+    "hook_type": "question",
+    "title_len": "short (3-4 words)",
+    "has_number": "no",
+    "is_question": "yes"
+   },
+   "why": {
+    "why_niche": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_title_len": "testing (new idea)",
+    "why_photos": "testing (new idea)"
+   },
+   "music": "silent",
+   "made_on": "2026-12-09",
+   "folder": "youtube/posts/20261209-1704A",
+   "published": false
   }
  ],
  "playbook": [],
@@ -108,6 +164,7 @@
  "last_report": "",
  "used_photos": [
   "usNoeq3LzHPRI",
-  "us43SxbLawFig"
+  "us43SxbLawFig",
+  "usA78L3bSyBdc"
  ]
 }
