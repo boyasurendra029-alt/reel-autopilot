@@ -1,6 +1,6 @@
 """THE MAKER (YouTube Shorts): topic -> 3 drafts -> judge -> hook power-up -> fact check -> photos -> 6s video.
 
-Layout 1080x1920 (white):  top 30% = 1 or 2 real photos | title (1-2 red words) + red line | points appear one by one
+Layout 1080x1920 (white):  top 32% = 1 or 2 real photos | title (1-2 red words) + red line | all points visible (one still picture)
 """
 import base64, difflib, html, json, random, re, shutil, subprocess
 from pathlib import Path
@@ -85,6 +85,8 @@ Telugu youth (18-35, AP & Telangana) would find useful or interesting: jobs, exa
 STRICTLY NO politics, elections, crime, deaths, accidents, disasters, religion, or celebrity gossip.
 Return JSON: {{"stories": [{{"topic": "short Tenglish line", "facts": ["5 short TRUE facts with exact numbers/dates from the news"],
 "source": "news site name"}}]}}""")
+    if isinstance(res, list):
+        res = {"stories": res}
     stories = [s for s in (res or {}).get("stories", []) if isinstance(s, dict) and s.get("facts")]
     return first_new(stories, brain)
 
@@ -122,7 +124,10 @@ Each Short = a bold title + {CFG['points'][plan['reel']]} short points people re
 Each topic = one short line in Tenglish. Best first.
 Do NOT repeat or rephrase these used topics: {old[-150:]}
 Return JSON: {{"topics": ["..."]}}""")
-        x = first_new([t.strip() for t in res.get("topics", []) if t.strip()], brain)
+        if isinstance(res, list):                       # Gemini sometimes returns a bare list
+            res = {"topics": [t for t in res if isinstance(t, str)] or
+                   [t.get("topic") or t.get("title", "") for t in res if isinstance(t, dict)]}
+        x = first_new([t.strip() for t in res.get("topics", []) if isinstance(t, str) and t.strip()], brain)
         if x:
             return x
         print(f"  topics too similar to old ones, asking again ({attempt + 1})")
@@ -239,7 +244,9 @@ def fact_check(c, plan):
 Points: {json.dumps(c['points'], ensure_ascii=False)}
 For each point say if it is TRUE. If false or misleading, give a corrected version in the same style and language (Telugu script).
 Return JSON: {{"results": [{{"true": true/false, "fix": "corrected point or empty"}}]}}""")
-    if not res or len(res.get("results", [])) != len(c["points"]):
+    if isinstance(res, list):
+        res = {"results": res}
+    if not isinstance(res, dict) or len(res.get("results", [])) != len(c["points"]):
         print("  fact check not available right now -> switching to a non-fact niche (no risk of wrong facts)")
         return ["__nocheck__"]
     bad = []
