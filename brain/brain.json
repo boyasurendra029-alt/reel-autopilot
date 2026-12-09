@@ -578,6 +578,41 @@
    "published": true,
    "buffer_id": "6b185d61e80204c959eb6b67",
    "published_at": "2026-12-09T01:11:31.998099+05:30"
+  },
+  {
+   "id": "20261209-0601A",
+   "reel": "A",
+   "topic": "Salary raagane bills kattesi, nelakharuku account lo chillara kuda migalani roju nerpina budget lesson.",
+   "title": "సాలరీ రోజు వచ్చే **బాధల** సంకేతాలు",
+   "points": [
+    "జీతం రాగానే బిల్స్ అన్నీ కట్టేసి, నెల చివరికి అకౌంట్ లో చిల్లర కూడా మిగలని పరిస్థితి.",
+    "డబ్బు సంపాదించడం వేరు, దాన్ని ఎలా మేనేజ్ చేయాలో తెలియకపోవడం అసలు సమస్య.",
+    "రేపటి కోసం దాచుకోకుండా, ప్రతీ నెల జీతం మీద మాత్రమే ఆధారపడటం ఒక మానసిక బానిసత్వం.",
+    "ఖర్చులను కంట్రోల్ చేయకపోతే, జీవితాంతం పనిచేస్తూనే ఉండాలి తప్ప ప్రయోజనం ఉండదు.",
+    "ఇప్పటికైనా బడ్జెట్ వేయడం నేర్చుకోకపోతే, నీ కష్టమంతా వేరేవాళ్ల జేబుల్లోకి వెళ్తుంది."
+   ],
+   "bridge": null,
+   "cta": null,
+   "caption": "ప్రతీ మధ్యతరగతి మనిషి ఎదుర్కొనే నిజం ఇది. ఈ పోస్ట్ ని సేవ్ చేసుకో, నీ ఫ్రెండ్ కి షేర్ చేయి.\n\n#nextversiontelugu #telugumoney #budgettips #financialfreedom #telugufacts #middleclasslife",
+   "labels": {
+    "topic_category": "20s life lessons",
+    "title_style": "N signs (… సంకేతాలు)",
+    "layout": "statement",
+    "pose": "stressed",
+    "char_place": "middle-left",
+    "char_size": "small",
+    "engage": "none"
+   },
+   "music": "silent",
+   "why": {
+    "why_topic": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_layout": "testing (new idea)",
+    "why_engage": "testing (new idea)"
+   },
+   "made_on": "2026-12-09",
+   "folder": "posts/20261209-0601A",
+   "published": false
   }
  ],
  "playbook": [],
