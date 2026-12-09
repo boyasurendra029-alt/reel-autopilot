@@ -335,24 +335,24 @@ def telegram_album(paths, caption=""):
 
 
 # ------------------------------------------------------------ Free real photos (Pixabay / Unsplash / Pexels)
-def _pixabay(q, key, n):
+def _pixabay(q, key, n, orient="portrait"):
     r = requests.get("https://pixabay.com/api/", params={"key": key, "q": q[:95], "image_type": "photo",
-                     "orientation": "vertical", "safesearch": "true", "per_page": n}, timeout=60)
+                     "orientation": "horizontal" if orient == "landscape" else "vertical", "safesearch": "true", "per_page": n}, timeout=60)
     r.raise_for_status()
     return [("pb" + str(h["id"]), h["largeImageURL"], h["webformatURL"], None) for h in r.json().get("hits", [])]
 
 
-def _unsplash(q, key, n):
+def _unsplash(q, key, n, orient="portrait"):
     r = requests.get("https://api.unsplash.com/search/photos", headers={"Authorization": f"Client-ID {key}"},
-                     params={"query": q, "orientation": "portrait", "per_page": n, "content_filter": "high"}, timeout=60)
+                     params={"query": q, "orientation": orient, "per_page": n, "content_filter": "high"}, timeout=60)
     r.raise_for_status()
     return [("us" + p["id"], p["urls"]["regular"] + "&w=1080", p["urls"]["small"], p["links"]["download_location"])
             for p in r.json().get("results", [])]
 
 
-def _pexels(q, key, n):
+def _pexels(q, key, n, orient="portrait"):
     r = requests.get("https://api.pexels.com/v1/search", headers={"Authorization": key},
-                     params={"query": q, "orientation": "portrait", "per_page": n}, timeout=60)
+                     params={"query": q, "orientation": orient, "per_page": n}, timeout=60)
     r.raise_for_status()
     return [("px" + str(p["id"]), p["src"]["large2x"], p["src"]["medium"], None) for p in r.json().get("photos", [])]
 
@@ -364,7 +364,7 @@ def photo_keys_ready():
     return any(os.environ.get(k, "").strip() for k, _ in SOURCES)
 
 
-def find_photos(query, used, k=4, n=20):
+def find_photos(query, used, k=4, n=20, orient="portrait"):
     """Search free photo sites (whichever keys you added). Returns up to k fresh options:
     [(photo_id, full_url, small_url, ping_url, key)]"""
     import random
@@ -374,7 +374,7 @@ def find_photos(query, used, k=4, n=20):
             if not key:
                 continue
             try:
-                fresh = [h for h in fn(q, key, n) if h[0] not in used]
+                fresh = [h for h in fn(q, key, n, orient) if h[0] not in used]
             except Exception as e:
                 print(f"  {env.split('_')[0].lower()} problem:", str(e)[:150])
                 continue

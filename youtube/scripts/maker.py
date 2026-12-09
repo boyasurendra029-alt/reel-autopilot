@@ -1,6 +1,6 @@
 """THE MAKER (YouTube Shorts): topic -> 3 drafts -> judge -> hook power-up -> fact check -> photos -> 6s video.
 
-Layout 1080x1920 (white):  top 32% = 1 or 2 real photos | title (1-2 red words) + red line | all points visible (one still picture)
+Layout 1080x1920 (white):  top 30% = 1 or 2 real photos | title (1-2 red words) + red line | points appear one by one
 """
 import base64, difflib, html, json, random, re, shutil, subprocess
 from pathlib import Path
@@ -85,8 +85,6 @@ Telugu youth (18-35, AP & Telangana) would find useful or interesting: jobs, exa
 STRICTLY NO politics, elections, crime, deaths, accidents, disasters, religion, or celebrity gossip.
 Return JSON: {{"stories": [{{"topic": "short Tenglish line", "facts": ["5 short TRUE facts with exact numbers/dates from the news"],
 "source": "news site name"}}]}}""")
-    if isinstance(res, list):
-        res = {"stories": res}
     stories = [s for s in (res or {}).get("stories", []) if isinstance(s, dict) and s.get("facts")]
     return first_new(stories, brain)
 
@@ -119,7 +117,7 @@ def pick_topic(brain, plan):
         res = gemini(f"""Give 15 fresh, highly viral YouTube Shorts topic ideas for a Telugu channel.
 Audience: {CFG['page']['audience']}.
 Niche: {CFG['niches'][plan['niche']]}.
-Each Short = a bold title + {CFG['points'][plan['reel']]} short points people read in 6 seconds and replay.
+Each Short = a bold title + {plan.get('n', 5)} short points people read in 6 seconds and replay.
 {extra}
 Each topic = one short line in Tenglish. Best first.
 Do NOT repeat or rephrase these used topics: {old[-150:]}
@@ -155,7 +153,9 @@ def search_demand(niche):
 
 # ================================================================== 2. WRITE + JUDGE + HOOK
 def write(brain, plan, topic, feedback=""):
-    reel, n = plan["reel"], CFG["points"][plan["reel"]]
+    reel, n = plan["reel"], plan.get("n", 5)
+    fmt = CFG["formats"].get(plan.get("format"), CFG["formats"]["list"])
+    recent = [p["title"].replace("**", "") for p in brain["posts"][-10:]]
     rules = "\n".join(f"- {r}" for r in brain.get("playbook", [])) or "- (no data yet, use proven viral style)"
     mr = brain.get("market_rules", [])
     if mr:
@@ -173,6 +173,12 @@ Language: {CFG['page']['language_style']}
 Niche: {CFG['niches'][plan['niche']]}
 Write {CFG['create']['drafts']} DIFFERENT drafts on the topic: "{topic}" {facts}
 Title style: {plan['title_style']}
+FORMAT of this Short ({plan.get('format', 'list')}): {fmt['how']}
+
+ORIGINALITY (YouTube rejects generic, repeated, template content - so this matters):
+- Give a real point of view and at least one SPECIFIC, concrete example from daily Telugu life (job, college, salary, family, phone habits). No textbook or motivational-poster lines.
+- Every point must say something a viewer can actually use or feel. Never pad.
+- Do not start two points with the same word. Do not reuse the structure of these recent titles: {recent}
 
 Rules:
 - title: in Telugu script, length {plan.get('title_len', 'max 8 words')}, very bold hook. Wrap 1-2 key words in **double stars** (shown in red).
@@ -272,7 +278,7 @@ def words(t):
 
 def check(c, plan, brain):
     pr = []
-    n = CFG["points"][plan["reel"]]
+    n = plan.get("n", 5)
     text = " ".join([c.get("title", ""), *c.get("points", []), c.get("yt_title", ""),
                      c.get("description", "")])
     for w in CFG["banned_words"]:
@@ -297,6 +303,15 @@ def check(c, plan, brain):
             pr.append(f"point must be in Telugu script: {p}")
     if not c.get("yt_title"):
         pr.append("yt_title missing")
+    starts = [p.split()[0] for p in pts if p.split()]
+    if len(starts) - len(set(starts)) >= 2:
+        pr.append("too many points start with the same word, vary the openings")
+    if brain:
+        head = " ".join(re.sub(r"\*\*", "", t).split()[:2])
+        for old in [p["title"] for p in brain["posts"][-8:]]:
+            if head and " ".join(re.sub(r"\*\*", "", old).split()[:2]) == head:
+                pr.append("title opens like a recent Short, change the first words")
+                break
     return pr
 
 
@@ -340,9 +355,9 @@ and real (not cheesy stock), with no text/watermark/logo. Return JSON: {{"best":
         return options[ok[0]]
 
 
-def get_photo(query, folder, name, brain, line):
+def get_photo(query, folder, name, brain, line, orient="portrait"):
     used = set(brain.setdefault("used_photos", []))
-    opts = find_photos(query or "thinking young man", used, k=4)
+    opts = find_photos(query or "thinking young man", used, k=4, orient=orient)
     pick = ai_pick(opts, line)
     if not pick:
         return None
@@ -376,16 +391,21 @@ def img_uri(p):
     return "data:image/jpeg;base64," + base64.b64encode(Path(p).read_bytes()).decode()
 
 
-def page_html(c, photos):
-    th = CFG["theme"]
+def page_html(c, photos, look="classic", accent=None):
+    th = dict(CFG["theme"])
+    if accent:
+        th["highlight"] = accent
     top = int(H * L["photo_area"])
     bottom = int(H * L["bottom_safe"])
     ph = [p for p in photos if p]
+    def cell(p, style):
+        u = img_uri(p)
+        return (f'<div class="pic" style="{style}"><div class="bg" style="background-image:url({u})"></div>'
+                f'<div class="fg" style="background-image:url({u})"></div></div>')
     if len(ph) >= 2:
-        pics = (f'<div class="pic" style="left:0;width:{W // 2 - 3}px;background-image:url({img_uri(ph[0])})"></div>'
-                f'<div class="pic" style="left:{W // 2 + 3}px;right:0;background-image:url({img_uri(ph[1])})"></div>')
+        pics = cell(ph[0], f"left:0;width:{W // 2 - 3}px") + cell(ph[1], f"left:{W // 2 + 3}px;right:0")
     elif ph:
-        pics = f'<div class="pic" style="left:0;right:0;background-image:url({img_uri(ph[0])})"></div>'
+        pics = cell(ph[0], "left:0;right:0")
     else:
         pics = '<div class="pic empty" style="left:0;right:0"></div>'
     pts = "".join(f'<li class="pt" data-i="{i}"><span class="n">{i + 1}.</span><span>{esc(p)}</span></li>'
@@ -396,7 +416,9 @@ def page_html(c, photos):
 *{{margin:0;padding:0;box-sizing:border-box}}
 html,body{{width:{W}px;height:{H}px;background:{th['background']};overflow:hidden}}
 body{{--s:1;color:{th['text']};font-family:NotoTe,sans-serif;position:relative}}
-.pic{{position:absolute;top:0;height:{top}px;background-size:cover;background-position:center;filter:contrast(1.04) saturate(1.05)}}
+.pic{{position:absolute;top:0;height:{top}px;overflow:hidden}}
+.pic .bg{{position:absolute;inset:-40px;background-size:cover;background-position:center;filter:blur(28px) brightness(.95)}}
+.pic .fg{{position:absolute;inset:0;background-size:contain;background-position:center top;background-repeat:no-repeat}}
 .pic.empty{{background:linear-gradient(135deg,#eee,#ddd)}}
 .fade{{position:absolute;left:0;right:0;top:{top - 70}px;height:70px;background:linear-gradient(rgba(255,255,255,0),{th['background']})}}
 #box{{position:absolute;left:64px;right:{L['right_safe']}px;top:{top + 40}px;bottom:{bottom}px;overflow:hidden;
@@ -408,9 +430,12 @@ ul{{list-style:none}}
 li{{display:flex;gap:18px;font-size:calc(var(--s)*48px);line-height:1.42;font-weight:600;margin-bottom:calc(var(--s)*26px)}}
 .n{{color:{th['highlight']};font-weight:800;min-width:calc(var(--s)*46px)}}
 .hide{{visibility:hidden}}
+body.cards li{{background:#F3F3F3;border-radius:26px;padding:18px 26px;margin-bottom:{22}px}}
+body.big_title h1{{font-size:calc(var(--s)*112px);line-height:1.45}}
+body.big_title li{{font-size:calc(var(--s)*44px)}}
 .handle{{position:absolute;left:0;right:{L['right_safe']}px;bottom:{bottom - 56}px;text-align:center;font-size:26px;
         color:{th['muted']};font-family:sans-serif;letter-spacing:1px}}
-</style></head><body>{pics}<div class="fade"></div>
+</style></head><body class="{look}">{pics}<div class="fade"></div>
 <div id="box"><h1>{red(c['title'])}</h1><div class="line"></div><ul>{pts}</ul></div>
 <div class="handle">{esc(CFG['page']['handle'])}</div></body></html>"""
 
@@ -420,16 +445,16 @@ FIT_JS = """async () => {
   const box = document.getElementById('box');
   const fits = () => box.scrollHeight <= box.clientHeight + 1;
   let s = 1;
-  while (!fits() && s > 0.6) { s -= 0.02; document.body.style.setProperty('--s', s); }
+  while (!fits() && s > 0.5) { s -= 0.02; document.body.style.setProperty('--s', s); }
   return {ok: fits(), scale: s};
 }"""
 
 
-def render_frames(c, photos, folder):
+def render_frames(c, photos, folder, look="classic", accent=None):
     """ONE still picture: photos on top, title, all points visible. (No animation.)"""
     from playwright.sync_api import sync_playwright
     page_file = folder / "page.html"
-    page_file.write_text(page_html(c, photos), encoding="utf-8")
+    page_file.write_text(page_html(c, photos, look, accent), encoding="utf-8")
     with sync_playwright() as p:
         b = p.chromium.launch()
         pg = b.new_page(viewport={"width": W, "height": H})
@@ -507,8 +532,9 @@ def make_short(brain, plan, content=None, photos=None):
 
     if photos is None:
         qs = (c.get("photos") or [topic])[: int(plan["photos"])]
-        photos = [get_photo(q, folder, str(i), brain, c["title"].replace("**", "")) for i, q in enumerate(qs)]
-    frames, fit = render_frames(c, photos, folder)
+        orient = "landscape" if len(qs) == 1 else "portrait"      # shape that fits the picture area -> no cut heads
+        photos = [get_photo(q, folder, str(i), brain, c["title"].replace("**", ""), orient) for i, q in enumerate(qs)]
+    frames, fit = render_frames(c, photos, folder, plan.get("look", "classic"), plan.get("accent"))
     music = make_video(frames, folder / "short.mp4")
     shutil.copy(frames[-1], folder / "cover.png")
     for f in list(folder.glob("f*.png")) + list(folder.glob("photo_*.jpg")):
@@ -516,7 +542,8 @@ def make_short(brain, plan, content=None, photos=None):
     if not fit["ok"]:
         print("  ⚠️ text very long, some may be cut")
 
-    labels = {"niche": plan["niche"], "title_style": plan["title_style"], "photos": plan["photos"],
+    labels = {"niche": plan["niche"], "format": plan.get("format", "list"), "look": plan.get("look", "classic"),
+              "accent": plan.get("accent", ""), "title_style": plan["title_style"], "photos": plan["photos"],
               "hook_type": c.get("hook_type") or "unknown"}
     t = c["title"].replace("**", "")
     labels.update(title_len=plan.get("title_len", "medium"), has_number="yes" if re.search(r"\d", t) else "no",

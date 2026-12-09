@@ -13,6 +13,7 @@ page:
 youtube:
   my_handle: ""             # mee YouTube channel handle (@ lekunda). Example: "nextversion_telugu"  (brain stats chadavadaniki)
   privacy: "public"
+  post_mode: "buffer"       # "buffer" = auto post | "telegram" = YOU approve: Short comes to Telegram, you upload (safest for monetization, first 2 weeks)
   category_id: "22"         # 22 = People & Blogs, 27 = Education
 
 # Competitor YouTube channels (handles, @ lekunda). Brain studies their viral Shorts: title formula, hook, points, picture style.
@@ -32,7 +33,30 @@ niches:
   news: "today's useful/interesting news for Telugu youth (jobs, tech, money, education). NO politics, crime, deaths, disasters"
   psychology: "human behaviour, relationships, life lessons, dark psychology awareness (ethical)"
 
-points: { A: 5, B: 5 }      # both Shorts = pure content (no selling on YouTube)
+# Every Short uses ONE of these formats (brain tests them; two Shorts in a row never use the same one).
+# Variety = protects you from YouTube's "repetitive / template" monetization rule.
+formats:
+  list:
+    points: [4, 5]
+    how: "A list of useful ideas. Each point = one clear idea plus a tiny real-life example (a situation Telugu youth face)."
+  myth_truth:
+    points: [3, 4]
+    how: "Each point = a common MYTH and the TRUTH, in one short line (example shape: 'అనుకుంటారు ... కానీ నిజం ...')."
+  question_answer:
+    points: [3, 4]
+    how: "The title asks ONE strong question. The points answer it step by step like a smart friend, ending with a clear answer."
+  mini_story:
+    points: [4, 5]
+    how: "A tiny story in short lines (situation -> problem -> turning point -> lesson). Make the lesson feel earned, not preachy."
+  do_dont:
+    points: [4, 6]
+    how: "Alternate DO and DON'T lines (start each with a clear 'చేయండి' / 'చేయకండి' style marker). Specific, not generic."
+  compare:
+    points: [4, 5]
+    how: "Compare two habits / people / choices (A vs B) line by line, ending with which one wins and why."
+look_variants: [classic, cards, big_title]      # points as plain list / soft cards / bigger title
+accents: ["#D11A1A", "#1565C0", "#2E7D32", "#E65100"]   # title highlight colour rotates (white background stays)
+daily_cap: 2                # max Shorts per day (set 1 = only the morning Short is made)
 video_seconds: 6            # one still picture for 6 seconds (no zoom, no moving text)
 
 title_styles:
@@ -44,7 +68,8 @@ title_styles:
 
 title_lengths: ["short (3-4 words)", "medium (5-6 words)", "long (7-8 words)"]
 
-banned_words: [digital marketing, freelancing, freelance, affiliate, course, guaranteed, guarantee, కోర్స్, గ్యారంటీ]
+banned_words: [digital marketing, freelancing, freelance, affiliate, course, guaranteed, guarantee, కోర్స్, గ్యారంటీ,
+               crypto, bitcoin, stock tips, betting, casino, loan app, cure, cures, treatment, diagnosis, miracle]
 
 # ---------------- LOOK ----------------
 theme:
@@ -54,8 +79,8 @@ theme:
   muted: "#8A8A8A"
 size: { width: 1080, height: 1920 }
 layout:
-  photo_area: 0.32          # top 32% = photos
-  bottom_safe: 0.22         # YouTube buttons/title area kept empty
+  photo_area: 0.36          # top 36% = photos (whole picture shown, nothing cut)
+  bottom_safe: 0.20         # YouTube buttons/title area kept empty
   right_safe: 140
 
 # ---------------- CREATE ----------------

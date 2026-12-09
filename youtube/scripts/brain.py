@@ -456,6 +456,13 @@ def plan(brain, reel):
     p["title_style"], p["why_title"] = choose(brain, "title_style", CFG["title_styles"], "hook_score")
     p["title_len"], p["why_title_len"] = choose(brain, "title_len", CFG["title_lengths"], "hook_score")
     p["photos"], p["why_photos"] = choose(brain, "photos", ["1", "2"], "hook_score")
+    fmts = list(CFG["formats"])
+    p["format"], p["why_format"] = choose(brain, "format", fmts, "viral_score", avoid=last.get("format"))
+    lo, hi = CFG["formats"][p["format"]]["points"]
+    p["n"] = random.randint(lo, hi)
+    p["look"], p["why_look"] = choose(brain, "look", CFG["look_variants"], "hook_score", avoid=last.get("look"))
+    accs = [a for a in CFG["accents"] if a != last.get("accent")] or CFG["accents"]
+    p["accent"] = random.choice(accs)
     p["market"] = brain.get("market", {}).get(p["niche"], [])
     p["requests"] = brain.get("requests", [])
     p["playbook"] = brain.get("playbook", [])
@@ -471,7 +478,7 @@ def short(p):
 
 def feature_table(brain):
     out = {}
-    for dim in ("niche", "title_style", "title_len", "photos", "has_number", "is_question", "hook_type"):
+    for dim in ("niche", "format", "look", "title_style", "title_len", "photos", "has_number", "is_question", "hook_type"):
         st = samples(brain, "viral_score", lambda p: p["labels"].get(dim))
         out[dim] = {k: f"{statistics.mean([v for v, _ in d]):.2f} ({len(d)})" for k, d in st.items()}
     return out
@@ -566,6 +573,8 @@ def report(brain, days, title):
                      f"({m(t, 'views'):,} views, {m(t, 'likes'):,} likes)")
     lines += ["\n🏆 WINNERS",
               f"Niche: {best_of(brain, 'niche', 'viral_score')}",
+              f"Format: {best_of(brain, 'format', 'viral_score')}",
+              f"Look: {best_of(brain, 'look', 'hook_score')}",
               f"Title style: {best_of(brain, 'title_style', 'hook_score')}",
               f"Title length: {best_of(brain, 'title_len', 'hook_score')}",
               f"Photos (1 or 2): {best_of(brain, 'photos', 'hook_score')}",

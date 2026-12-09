@@ -28,7 +28,7 @@ def publish(brain):
         print("Nothing to publish.")
         return None
     entry = todo[-1]
-    if not buffer_ready():
+    if CFG["youtube"].get("post_mode", "buffer") == "telegram" or not buffer_ready():
         return send_to_telegram(entry)
     time.sleep(random.randint(0, 3 * 60))
     last = None

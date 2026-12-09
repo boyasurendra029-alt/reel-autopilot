@@ -8,7 +8,7 @@ import shutil, sys
 from pathlib import Path
 from datetime import timedelta
 
-from common import POSTS, load_brain, now, save_brain, telegram
+from common import CFG, POSTS, load_brain, now, save_brain, telegram
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "insights" / "scripts"))
 import brain as B
 import maker
@@ -48,6 +48,10 @@ def main():
                 print("  control check skipped:", str(e)[:120])
         if cmd == "make":
             reel = sys.argv[2].upper()
+            today = now().strftime("%Y-%m-%d")
+            if sum(1 for p in brain["posts"] if p.get("made_on") == today) >= CFG.get("daily_cap", 2):
+                print("📅 Daily limit reached (config: daily_cap). Skipping.")
+                return
             B.think(brain)
             if reel == "A" and B.slow_mode(brain):
                 print("🐢 Slow mode: skipping the morning Short today.")
@@ -62,7 +66,8 @@ def main():
         elif cmd == "preview":
             reel = sys.argv[2].upper()
             c = dict(SAMPLE)
-            plan = {"reel": reel, "niche": "money_growth", "title_style": "test", "photos": sys.argv[3] if len(sys.argv) > 3 else "2"}
+            plan = {"reel": reel, "niche": "money_growth", "title_style": "test", "photos": sys.argv[3] if len(sys.argv) > 3 else "2",
+                    "look": __import__("os").environ.get("LOOK", "classic"), "accent": "#1565C0", "n": 5}
             photos = None
             if len(sys.argv) > 4:
                 from pathlib import Path

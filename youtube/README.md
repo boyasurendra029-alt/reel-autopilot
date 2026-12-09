@@ -19,6 +19,5 @@ Own brain, own content, own competitors. Goal: views, likes, subscribers. Nothin
 my_handle (your channel, no @) | competitors | niches | video_seconds | brain weights
 
 ## Numbers the brain can see
-- NO Google key at all (free mode): your Shorts' numbers come from Buffer insights; competitors are read from YouTube's free public feed (latest 15 videos, views + likes).
 - With only YT_API_KEY (free): views, likes, comments, subscribers. Subscribers per Short are ESTIMATED.
 - Extra (optional): YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN -> exact watch %, shares, subscribers per Short.
