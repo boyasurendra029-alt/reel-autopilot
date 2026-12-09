@@ -612,7 +612,9 @@
    },
    "made_on": "2026-12-09",
    "folder": "posts/20261209-0601A",
-   "published": false
+   "published": true,
+   "buffer_id": "6b18a197a02a31f15ad6308d",
+   "published_at": "2026-12-09T06:02:34.128962+05:30"
   }
  ],
  "playbook": [],
