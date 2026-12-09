@@ -45,12 +45,12 @@
    "published_at": "2026-12-08T16:15:01.190528+05:30",
    "video_id": "878g4U9zs0c",
    "metrics": {
-    "likes": 0,
+    "likes": 5.0,
     "comments": 0,
-    "views": 0,
-    "reach": 0
+    "views": 6683.0,
+    "reach": 6683.0
    },
-   "age_hours": 25
+   "age_hours": 26
   },
   {
    "id": "20261209-1621A",
@@ -105,10 +105,10 @@
    "metrics": {
     "likes": 0,
     "comments": 0,
-    "views": 0,
-    "reach": 0
+    "views": 78.0,
+    "reach": 78.0
    },
-   "age_hours": 1
+   "age_hours": 2
   },
   {
    "id": "20261209-1704A",
@@ -163,10 +163,10 @@
    "metrics": {
     "likes": 0,
     "comments": 0,
-    "views": 0,
-    "reach": 0
+    "views": 42.0,
+    "reach": 42.0
    },
-   "age_hours": 0
+   "age_hours": 1
   },
   {
    "id": "20261209-1708A",
@@ -216,7 +216,67 @@
    "folder": "youtube/posts/20261209-1708A",
    "published": true,
    "buffer_id": "6b193e2d3f34dee2e8981dce",
-   "published_at": "2026-12-09T17:10:32.094260+05:30"
+   "published_at": "2026-12-09T17:10:32.094260+05:30",
+   "video_id": "XFraiDGckMg",
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "views": 20.0,
+    "reach": 20.0
+   },
+   "age_hours": 1
+  },
+  {
+   "id": "20261209-1832A",
+   "reel": "A",
+   "topic": "Money telugu movie dialogue 'Dabbu unte lokam daasoham' nijame kaani, 20s lo zero balance nunchi 1 Lakh save cheyadaniki 4 practical steps.",
+   "title": "జీతం రాగానే ఆ **తప్పు** చేస్తున్నారా?",
+   "points": [
+    "జీతం రాగానే స్విగ్గీ, జొమాటో ఆర్డర్లు కాకుండా ముందు 20% దాచండి.",
+    "అనవసర OTT సబ్‌స్క్రిప్షన్లు క్యాన్సిల్ చేసి రోజు ఖర్చులు తగ్గించుకోండి.",
+    "బయట టీ, సిగరెట్, ఐస్‌క్రీమ్ చిల్లర ఖర్చులు నోట్‌ప్యాడ్‌లో రాసి కంట్రోల్ చేయండి.",
+    "వారాంతంలో ఫ్రెండ్స్‌తో పబ్‌లు, పార్టీలు కాకుండా తక్కువ బడ్జెట్ ప్లాన్స్ వేయండి."
+   ],
+   "yt_title": "20s Lo 1 Lakh Save Cheయడం ఎలా? 4 Simple Steps! #shorts",
+   "description": "Zero balance nunchi 1 Lakh save cheyadam kashtam kadu. Ee 4 steps daily life lo follow aithe easy ga save chestaru. Subscribe for more finance tips!\n\n#shorts #telugu #moneysavingtips #telugumoneytips #howtosavemoney",
+   "tags": [
+    "money saving tips",
+    "telugu money tips",
+    "how to save money",
+    "telugu self improvement",
+    "youth savings",
+    "nextversion telugu",
+    "money telugu songs",
+    "money telugu movie songs",
+    "money telugu movie comedy scenes",
+    "money telugu movies",
+    "telugu",
+    "telugu shorts"
+   ],
+   "labels": {
+    "niche": "money_growth",
+    "format": "list",
+    "look": "cards",
+    "accent": "#D11A1A",
+    "title_style": "number + curiosity (5 ... meeku teliyani)",
+    "photos": "2",
+    "hook_type": "question",
+    "title_len": "short (3-4 words)",
+    "has_number": "no",
+    "is_question": "yes"
+   },
+   "why": {
+    "why_niche": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_title_len": "testing (new idea)",
+    "why_photos": "testing (new idea)",
+    "why_format": "testing (new idea)",
+    "why_look": "testing (new idea)"
+   },
+   "music": "silent",
+   "made_on": "2026-12-09",
+   "folder": "youtube/posts/20261209-1832A",
+   "published": false
   }
  ],
  "playbook": [],
@@ -227,6 +287,8 @@
   "us43SxbLawFig",
   "usA78L3bSyBdc",
   "usT90gWliuCQQ",
-  "usTeusLYkOinM"
+  "usTeusLYkOinM",
+  "usswIN9v5uS5Y",
+  "usRel6bBC6AuA"
  ]
 }
