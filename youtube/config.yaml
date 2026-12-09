@@ -56,7 +56,7 @@ formats:
     how: "Compare two habits / people / choices (A vs B) line by line, ending with which one wins and why."
 look_variants: [classic, cards, big_title]      # points as plain list / soft cards / bigger title
 accents: ["#D11A1A", "#1565C0", "#2E7D32", "#E65100"]   # title highlight colour rotates (white background stays)
-daily_cap: 2                # max Shorts per day (set 1 = only the morning Short is made)
+daily_cap: 4                # max Shorts per day (set 1 = only the morning Short is made)
 video_seconds: 6            # one still picture for 6 seconds (no zoom, no moving text)
 
 title_styles:
