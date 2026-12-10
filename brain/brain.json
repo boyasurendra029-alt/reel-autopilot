@@ -652,6 +652,41 @@
    "published": true,
    "buffer_id": "6b19d8cbffb6fd582ebff38e",
    "published_at": "2026-12-10T04:10:21.810555+05:30"
+  },
+  {
+   "id": "20261210-1023A",
+   "reel": "A",
+   "topic": "Mana phone screen time 7 hours chusukuni, evariki chupinchalekapoye aa siggu.",
+   "title": "ఫోన్ లో **ఏడు గంటలు** బూడిద",
+   "points": [
+    "ప్రతి రోజూ ఏడు గంటలు రీల్స్ చూస్తూ గడిపితే, జీవితంలో ఏడు అడుగులు కూడా ముందుకు వెళ్ళలేవు.",
+    "సాలరీ డే రోజు అకౌంట్ చూసుకుని ఏడ్చే బదులు, ఈ స్క్రీన్ టైమ్ ని ఎందుకు తగ్గించలేకపోతున్నావ్?",
+    "పక్కవాడు నీకంటే ముందుకెళ్తుంటే చూసి కుళ్ళుకోవడం ఆపి, నీ ఫోన్ వాడకాన్ని కంట్రోల్ చేసుకో.",
+    "ఎవరికీ చూపించలేని ఈ స్క్రీన్ టైమ్ రిపోర్ట్ే నీ నిర్లక్ష్యానికి అసలైన నిదర్శనం.",
+    "ఇప్పటికైనా మారకపోతే, నీకు నువ్వే మోసం చేసుకుంటున్నట్ట లెక్క."
+   ],
+   "bridge": null,
+   "cta": null,
+   "caption": "రోజూ గంటల తరబడి ఫోన్ లో టైమ్ వేస్ట్ చేస్తున్నావా? ఈ నిజం నీకు తగిలితే వెంటనే షేర్ చెయ్. #telugureels #nextversion #phonetime #telugumotivations #life_quotes #teluguthoughts\n\n🔖 సేవ్ చేసుకోండి — రేపు మళ్ళీ కావాలి.",
+   "labels": {
+    "topic_category": "phone addiction and time wasting",
+    "title_style": "mistakes list",
+    "layout": "statement",
+    "pose": "stressed",
+    "char_place": "top-right",
+    "char_size": "small",
+    "engage": "save"
+   },
+   "music": "silent",
+   "why": {
+    "why_topic": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_layout": "competitor-proven layout (testing)",
+    "why_engage": "testing (new idea)"
+   },
+   "made_on": "2026-12-10",
+   "folder": "posts/20261210-1023A",
+   "published": false
   }
  ],
  "playbook": [],
