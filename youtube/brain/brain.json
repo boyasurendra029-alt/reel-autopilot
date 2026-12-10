@@ -391,7 +391,9 @@
    "music": "silent",
    "made_on": "2026-12-10",
    "folder": "youtube/posts/20261210-0856B",
-   "published": false
+   "published": true,
+   "buffer_id": "6b1a1ca1eaf8fcd7aca0f5d8",
+   "published_at": "2026-12-10T08:59:38.547761+05:30"
   }
  ],
  "playbook": [],
