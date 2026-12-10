@@ -45,12 +45,18 @@
    "published_at": "2026-12-08T16:15:01.190528+05:30",
    "video_id": "878g4U9zs0c",
    "metrics": {
-    "likes": 5.0,
+    "likes": 7.0,
     "comments": 0,
-    "views": 6683.0,
-    "reach": 6683.0
+    "views": 12680.0,
+    "reach": 12680.0
    },
-   "age_hours": 41
+   "age_hours": 61,
+   "powers": {
+    "reach": 1.0,
+    "value": 1.0
+   },
+   "viral_score": 1.0,
+   "hook_score": 1.0
   },
   {
    "id": "20261209-1621A",
@@ -103,12 +109,12 @@
    "published_at": "2026-12-09T16:23:25.854266+05:30",
    "video_id": "AycnyuMqNhY",
    "metrics": {
-    "likes": 0,
+    "likes": 18.0,
     "comments": 0,
-    "views": 78.0,
-    "reach": 78.0
+    "views": 10970.0,
+    "reach": 10970.0
    },
-   "age_hours": 17
+   "age_hours": 36
   },
   {
    "id": "20261209-1704A",
@@ -161,12 +167,12 @@
    "published_at": "2026-12-09T17:05:44.767858+05:30",
    "video_id": "Xpnsoimwz7s",
    "metrics": {
-    "likes": 0,
+    "likes": 2.0,
     "comments": 0,
-    "views": 42.0,
-    "reach": 42.0
+    "views": 3694.0,
+    "reach": 3694.0
    },
-   "age_hours": 16
+   "age_hours": 36
   },
   {
    "id": "20261209-1708A",
@@ -219,12 +225,12 @@
    "published_at": "2026-12-09T17:10:32.094260+05:30",
    "video_id": "XFraiDGckMg",
    "metrics": {
-    "likes": 0,
-    "comments": 0,
-    "views": 20.0,
-    "reach": 20.0
+    "likes": 11.0,
+    "comments": 1.0,
+    "views": 4400.0,
+    "reach": 4400.0
    },
-   "age_hours": 16
+   "age_hours": 36
   },
   {
    "id": "20261209-1832A",
@@ -335,10 +341,11 @@
    "metrics": {
     "likes": 0,
     "comments": 0,
-    "views": 0,
-    "reach": 0
+    "views": 414.0,
+    "reach": 414.0
    },
-   "age_hours": 6
+   "age_hours": 26,
+   "video_id": "BSkVGe-2a8g"
   },
   {
    "id": "20261210-0856B",
@@ -393,11 +400,74 @@
    "folder": "youtube/posts/20261210-0856B",
    "published": true,
    "buffer_id": "6b1a1ca1eaf8fcd7aca0f5d8",
-   "published_at": "2026-12-10T08:59:38.547761+05:30"
+   "published_at": "2026-12-10T08:59:38.547761+05:30",
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "reach": 0
+   },
+   "age_hours": 20
+  },
+  {
+   "id": "20261211-0449A",
+   "reel": "A",
+   "topic": "Dark psychology facts telugu: Evaranna ninnu manipulate chestunnarani gurthu patte 4 psychological red flags.",
+   "title": "నీ **కాన్ఫిడెన్స్** చంపేస్తున్న సైకోలు వీళ్ళే!",
+   "points": [
+    "ఆఫీస్ లో నీ ఐడియాస్ తీసుకుని వాళ్ళవిగా ప్రొజెక్ట్ చేసుకుంటున్నారా?",
+    "ఏ తప్పు చేయకపోయినా నీవల్లే అన్నీ ఆగిపోయాయని పదే పదే నమ్మిస్తారు.",
+    "నీ సీక్రెట్స్ అన్నీ లాగేసుకుని పబ్లిక్ లో నీకెതിരെ వాడుకుంటారు.",
+    "నువ్వు హెల్ప్ అడిగితే మాత్రం ఏదో ఒక సాకు చెప్పి తప్పించుకుంటారు.",
+    "వీళ్ళ నుంచి దూరం కాకపోతే నీ కాన్ఫిడెన్స్ పూర్తిగా కరిగిపోతుంది."
+   ],
+   "yt_title": "Evaranna ninnu manipulate chestunnarani gurthu patte signs | Telugu Shorts #shorts",
+   "description": "Office లో లేదా ఫ్రెండ్స్ లో నిన్ను ఎవరు వాడుకుంటున్నారో ఇలా కనిపెట్టు! Don't forget to subscribe @nextversion_telugu for more life lessons.\n\n#shorts #telugu #darkpsychologytelugu #manipulationsignstelugu #toxicpeopletelugu",
+   "tags": [
+    "dark psychology telugu",
+    "manipulation signs telugu",
+    "toxic people telugu",
+    "life lessons telugu",
+    "human behavior telugu",
+    "nextversion telugu",
+    "dark psychology facts telugu",
+    "love psychology facts telugu",
+    "girls psychology facts telugu",
+    "human psychology facts telugu",
+    "telugu",
+    "telugu shorts"
+   ],
+   "labels": {
+    "niche": "psychology",
+    "format": "mini_story",
+    "look": "classic",
+    "accent": "#2E7D32",
+    "title_style": "hard truth",
+    "photos": "2",
+    "hook_type": "truth",
+    "title_len": "short (3-4 words)",
+    "has_number": "no",
+    "is_question": "no"
+   },
+   "why": {
+    "why_niche": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_title_len": "testing (new idea)",
+    "why_photos": "testing (new idea)",
+    "why_format": "testing (new idea)",
+    "why_look": "testing (new idea)"
+   },
+   "music": "silent",
+   "made_on": "2026-12-11",
+   "folder": "youtube/posts/20261211-0449A",
+   "published": false
   }
  ],
  "playbook": [],
- "baseline": {},
+ "baseline": {
+  "reach": 12680.0,
+  "value": 0.552
+ },
  "last_report": "",
  "used_photos": [
   "usNoeq3LzHPRI",
@@ -409,6 +479,12 @@
   "usRel6bBC6AuA",
   "usZ0B1b8Xl4Jw",
   "usrUWDg89Y1Ls",
-  "us9SyDYToXxYM"
+  "us9SyDYToXxYM",
+  "uspmh59E-UdjU",
+  "usJti4qmngvZQ"
+ ],
+ "active_powers": [
+  "reach",
+  "value"
  ]
 }
