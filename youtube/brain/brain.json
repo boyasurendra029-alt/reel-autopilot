@@ -50,7 +50,7 @@
     "views": 6683.0,
     "reach": 6683.0
    },
-   "age_hours": 35
+   "age_hours": 41
   },
   {
    "id": "20261209-1621A",
@@ -108,7 +108,7 @@
     "views": 78.0,
     "reach": 78.0
    },
-   "age_hours": 11
+   "age_hours": 17
   },
   {
    "id": "20261209-1704A",
@@ -166,7 +166,7 @@
     "views": 42.0,
     "reach": 42.0
    },
-   "age_hours": 10
+   "age_hours": 16
   },
   {
    "id": "20261209-1708A",
@@ -224,7 +224,7 @@
     "views": 20.0,
     "reach": 20.0
    },
-   "age_hours": 10
+   "age_hours": 16
   },
   {
    "id": "20261209-1832A",
@@ -331,7 +331,67 @@
    "folder": "youtube/posts/20261210-0301A",
    "published": true,
    "buffer_id": "6b19c95274b9be563c30c79b",
-   "published_at": "2026-12-10T03:04:11.374470+05:30"
+   "published_at": "2026-12-10T03:04:11.374470+05:30",
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "reach": 0
+   },
+   "age_hours": 6
+  },
+  {
+   "id": "20261210-0856B",
+   "reel": "B",
+   "topic": "Money telugu movie comedy scene la month-end lo zero balance unnapudu, jar app lo daily 10 rupees save chese 4 smart habits.",
+   "title": "ఈ **తప్పులు** చేస్తే నీ దగ్గర రూపాయి కూడా మిగகாదు!",
+   "points": [
+    "చేయండి: ప్రతిరోజూ జస్ట్ పది రూపాయలు డిజిటల్ గోల్డ్ లో ఇన్వెస్ట్ చేసే అలవాటు చేసుకోండి",
+    "చేయకండి: అర్ధరాత్రి ఆన్లైన్ సేల్స్ చూసి అవసరం లేని గ్యాడ్జెట్స్ కార్డ్ స్వాప్ చేసి కొనకండి",
+    "అలవాటు చేసుకోండి: బయట ఫుడ్ తినే ఖర్చు తగ్గించి ఆ మనీని మీ సేవింగ్స్ పిగ్గీ బ్యాంక్ కి ఇవ్వండి",
+    "మానుకోండి: ఫ్యూచర్ గురించి ఆలోచించకుండా కేవలం వీకెండ్ పార్టీల కోసం ఉన్నదంతా ఖర్చు పెట్టకండి",
+    "గుర్తుపెట్టుకోండి: చిన్న పొదుపే రేపు ఉదయం నీకు ఇబ్బంది వచ్చినప్పుడు ధైర్యాన్ని ఇస్తుంది"
+   ],
+   "yt_title": "Why you face zero balance every month end - Telugu #shorts",
+   "description": "Youth ki money saving tips in Telugu. Daily small savings enduku mukhyamo chudandi.\n\nSubscribe @nextversion_telugu.\n\n#shorts #telugu #nextversiontelugu #moneytipsforyouth #telugumoneyshorts",
+   "tags": [
+    "nextversion telugu",
+    "money tips for youth",
+    "telugu money shorts",
+    "save money daily",
+    "financial tips telugu",
+    "budgeting for students",
+    "money telugu songs",
+    "money telugu movie songs",
+    "money telugu movie comedy scenes",
+    "money telugu movies",
+    "telugu",
+    "telugu shorts"
+   ],
+   "labels": {
+    "niche": "money_growth",
+    "format": "do_dont",
+    "look": "big_title",
+    "accent": "#1565C0",
+    "title_style": "hard truth",
+    "photos": "2",
+    "hook_type": "truth",
+    "title_len": "short (3-4 words)",
+    "has_number": "no",
+    "is_question": "no"
+   },
+   "why": {
+    "why_niche": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_title_len": "testing (new idea)",
+    "why_photos": "testing (new idea)",
+    "why_format": "testing (new idea)",
+    "why_look": "testing (new idea)"
+   },
+   "music": "silent",
+   "made_on": "2026-12-10",
+   "folder": "youtube/posts/20261210-0856B",
+   "published": false
   }
  ],
  "playbook": [],
@@ -345,6 +405,8 @@
   "usTeusLYkOinM",
   "usswIN9v5uS5Y",
   "usRel6bBC6AuA",
-  "usZ0B1b8Xl4Jw"
+  "usZ0B1b8Xl4Jw",
+  "usrUWDg89Y1Ls",
+  "us9SyDYToXxYM"
  ]
 }
