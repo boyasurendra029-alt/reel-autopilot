@@ -673,7 +673,15 @@
     "source": "buffer"
    },
    "age_hours": 83,
-   "reach_24h": 642
+   "reach_24h": 642,
+   "powers": {
+    "reach": 1.14,
+    "spread": 0.67,
+    "value": 0.67,
+    "follow": 1.31,
+    "sales": 0.0
+   },
+   "viral_score": 0.874
   },
   {
    "id": "20261207-1936A",
@@ -758,7 +766,15 @@
     "source": "buffer"
    },
    "age_hours": 74,
-   "reach_24h": 550
+   "reach_24h": 550,
+   "powers": {
+    "reach": 2.16,
+    "spread": 3.17,
+    "value": 1.72,
+    "follow": 0.69,
+    "sales": 0.0
+   },
+   "viral_score": 2.185
   },
   {
    "id": "20261208-1002A",
@@ -833,7 +849,15 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 59
+   "age_hours": 59,
+   "powers": {
+    "reach": 0.86,
+    "spread": 1.33,
+    "value": 1.33,
+    "follow": 1.74,
+    "sales": 0.0
+   },
+   "viral_score": 1.231
   },
   {
    "id": "20261208-2020A",
@@ -919,7 +943,15 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 49
+   "age_hours": 49,
+   "powers": {
+    "reach": 0.59,
+    "spread": 0.0,
+    "value": 0.65,
+    "follow": 0.0,
+    "sales": 0.0
+   },
+   "viral_score": 0.371
   },
   {
    "id": "20261209-0653A",
@@ -1167,10 +1199,83 @@
     "source": "public (Apify)"
    },
    "age_hours": 10
+  },
+  {
+   "id": "20261211-1314A",
+   "reel": "A",
+   "topic": "2026 lo migilina konni rojullo, roju morning energy lekunda lethunna vallakosam ee 4 habits",
+   "title": "Rey, **2026** kooda alaage waste chesthava?",
+   "slides_text": [
+    "Rey, **2026** kooda alaage waste chesthava?",
+    "ACTION • MINDSET • FOCUS • ENERGY",
+    "Nee time valaki ivvadam aapi, nee future kosam invest cheyyi.",
+    "Overthinking ni **action** tho kottu",
+    "Alochinchadam ekkuva aithe pani start cheyi",
+    "Perfectionism ni pakkana pettu",
+    "Small step aina parvaledu move avvu",
+    "action cures all mental blocks",
+    "Distant **goals** ni break cheyi",
+    "Pedda targets chusi bhayapadaku",
+    "Ee roju em cheyalo daani meeda focus cheyi",
+    "Consistent small efforts win the game",
+    "focus only on today execution",
+    "Energy **drainers** ni cut cheyi",
+    "Ninnu lagettese negative thoughts odhileyi",
+    "Unnecessary digital noise ni tagginchu",
+    "Mental peace ni first priority ga పెట్టు",
+    "protect your peace at all costs",
+    "Daily **momentum** build cheyi",
+    "Motivation kosam wait cheyyaku",
+    "Discipline unte automatic ga pani avthadi",
+    "Every day koncham better avvu",
+    "momentum beats motivation everyday"
+   ],
+   "bridge": null,
+   "cta": null,
+   "caption": "Ee year end avvaka mundhu ee mindset marchuko. Save chesi daachu ko.\n\n📤 Nee friend ki idi kachitanga kavali — share cheyyi.\n\n#teluguposts #nextversiontelugu #mindsetshift #goalsetting #teluguinspiration",
+   "labels": {
+    "format": "list",
+    "layout": "list-classic",
+    "topic_category": "daily habits that fix your mood and energy",
+    "title_style": "if-then habits (stress ga unte -> walk ki vellu)",
+    "hook_type": "pain",
+    "engage": "share"
+   },
+   "slides": [
+    "slide01.jpg",
+    "slide02.jpg",
+    "slide03.jpg",
+    "slide04.jpg",
+    "slide05.jpg",
+    "slide06.jpg"
+   ],
+   "why": {
+    "why_topic": "testing (new idea)",
+    "why_format": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_layout": "competitor-proven layout (testing)",
+    "why_engage": "testing (new idea)"
+   },
+   "made_on": "2026-12-11",
+   "folder": "carousel/posts/20261211-1314A",
+   "published": false
   }
  ],
- "playbook": [],
- "baseline": {},
+ "playbook": [
+  "HOOK: Use pain and curiosity-driven titles addressing mental resets, overthinking, and daily habits to maximize reach and shares.",
+  "CONTENT: Adopt the 'pairs' format layout for mental habit topics to increase viral potential through relatable problem-solution pairings.",
+  "CONTENT: Structure money mindset and practical saving topics using clean list formats with actionable numeric steps to drive higher follower conversion.",
+  "CONTENT: Focus core topics around daily mood energy fixes and phone addiction management as they capture audience attention effectively.",
+  "CONTENT: Keep the hook straightforward by addressing immediate emotional traps or negative mental loops directly in Telugu.",
+  "AVOID: Avoid using complex, disconnected layouts that lower reach and drop engagement metrics to near zero.",
+  "AVOID: Avoid low-impact formatting choices on time-wasting topics that fail to generate meaningful shares or saves."
+ ],
+ "baseline": {
+  "reach": 708.0,
+  "spread": 3.707,
+  "value": 14.829,
+  "follow": 0.945
+ },
  "last_report": "2026-12-06",
  "used_photos": [
   "uswF8I7NEN7Sg",
@@ -1317,7 +1422,13 @@
   "usCJosmXhkLfE",
   "usQvaS6SX_Bgw",
   "us0ABOLMFuvGs",
-  "usAMZcvf1lntk"
+  "usAMZcvf1lntk",
+  "ustb80bnH4pLE",
+  "usNurL9ecRcIE",
+  "usJLygJyPIPWY",
+  "usPHSaxM3KQsU",
+  "usHcTm6GHqiXA",
+  "usocweOoIgPy4"
  ],
  "market_rules": [
   "FORMAT BLUEPRINT (words + structure only): hook=Direct identity challenge pointing to essential lessons every man/person must learn; points=3-4 short, hard-hitting directional sentences per slide; flow=Hook cover -> actionable mindset shift -> deeper philosophical truth -> strong closing principle; why=Gritty imagery combined with authoritative cultural wisdom stops the thumb instantly.; REBUILD: write your own Telugu version",
@@ -1345,5 +1456,12 @@
   "list-classic",
   "list-bottom",
   "list-center"
- ]
+ ],
+ "winner_formulas": [
+  "title = number + mental reset/control action; slides = pain point hook, action solution, followed by benefit breakdown pairs",
+  "title = nobody tells you / hidden truth about money; slides = conceptual framework, practical rules, followed by automatic saving steps",
+  "title = relatable hard truth on time waste; slides = situational scroll habit, immediate physical correction, and clarity resolution"
+ ],
+ "insight": "Data shows that pain-driven emotional hooks paired with actionable habit fixes (like phone distance rules) achieve the highest viral spread. Meanwhile, structural list formats targeted at practical financial steps excel at driving new follower conversions.",
+ "learned_on": "2026-12-11"
 }
