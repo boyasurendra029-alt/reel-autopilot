@@ -50,7 +50,7 @@
     "views": 12680.0,
     "reach": 12680.0
    },
-   "age_hours": 61,
+   "age_hours": 66,
    "powers": {
     "reach": 1.0,
     "value": 1.0
@@ -114,7 +114,7 @@
     "views": 10970.0,
     "reach": 10970.0
    },
-   "age_hours": 36
+   "age_hours": 42
   },
   {
    "id": "20261209-1704A",
@@ -172,7 +172,7 @@
     "views": 3694.0,
     "reach": 3694.0
    },
-   "age_hours": 36
+   "age_hours": 41
   },
   {
    "id": "20261209-1708A",
@@ -230,7 +230,7 @@
     "views": 4400.0,
     "reach": 4400.0
    },
-   "age_hours": 36
+   "age_hours": 41
   },
   {
    "id": "20261209-1832A",
@@ -344,7 +344,7 @@
     "views": 414.0,
     "reach": 414.0
    },
-   "age_hours": 26,
+   "age_hours": 31,
    "video_id": "BSkVGe-2a8g"
   },
   {
@@ -407,7 +407,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 20
+   "age_hours": 25
   },
   {
    "id": "20261211-0449A",
@@ -462,7 +462,67 @@
    "folder": "youtube/posts/20261211-0449A",
    "published": true,
    "buffer_id": "6b1b3468573182298183b2f8",
-   "published_at": "2026-12-11T04:53:22.719356+05:30"
+   "published_at": "2026-12-11T04:53:22.719356+05:30",
+   "video_id": "o8Um1J1sJF0",
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "reach": 0
+   },
+   "age_hours": 5
+  },
+  {
+   "id": "20261211-1022A",
+   "reel": "A",
+   "topic": "Husband wife relationship tips telugu: Bharya mata vinamante cheyalsina 4 smart steps.",
+   "title": "భార్యను ఇలా చూసుకుంటే మీలాంటి **మొగుడు** ఉండడు!",
+   "points": [
+    "ఆఫీస్ పనిలో ఉన్నప్పుడు ఫోన్ లో చిరాకు పడకండి",
+    "ఆవిడ చెప్పే చిన్న చిన్న విషయాలు ఓపికగా వినండి",
+    "ఇంట్లో అందరి ముందు భార్యను తక్కువ చేసి మాట్లాడకండి",
+    "బయటకు వెళ్ళినప్పుడు ఆవిడ ఇష్టమైనది కూడా అడగండి",
+    "కోపంగా ఉన్నప్పుడు ఎదురు చెప్పకుండా కాసేపు సైలెంట్ గా ఉండండి"
+   ],
+   "yt_title": "భార్య మాట వినే భర్తలు చేసే పొరపాట్లు | Husband Wife Tips Telugu #shorts",
+   "description": "భార్యతో సంతోషంగా ఉండాలంటే ఈ చిన్న తప్పులు చేయకండి. మరిన్ని రిలేషన్షిప్ టిప్స్ కోసం మన ఛానెల్ ని ఫాలో అవ్వండి.\n\n#shorts #telugu #telugushorts #husbandwifetips #relationshipgoals",
+   "tags": [
+    "telugu shorts",
+    "husband wife tips",
+    "relationship goals",
+    "family bonding",
+    "telugu relationship tips",
+    "marriage advice",
+    "husband wife relationship tips telugu",
+    "భార్య మాట వినాలంటే ఏం చేయాలి",
+    "భార్య మాట భర్త వినాలంటే ఏం చేయాలి",
+    "marriage first night tips telugu",
+    "telugu"
+   ],
+   "labels": {
+    "niche": "relationships",
+    "format": "do_dont",
+    "look": "torn_yellow",
+    "accent": "#1565C0",
+    "title_style": "hard truth",
+    "photos": "1",
+    "hook_type": "truth",
+    "title_len": "medium (6-8 words)",
+    "has_number": "no",
+    "is_question": "no"
+   },
+   "why": {
+    "why_niche": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_title_len": "testing (new idea)",
+    "why_photos": "testing (new idea)",
+    "why_format": "testing (new idea)",
+    "why_look": "testing (new idea)"
+   },
+   "music": "silent",
+   "made_on": "2026-12-11",
+   "folder": "youtube/posts/20261211-1022A",
+   "published": false
   }
  ],
  "playbook": [],
@@ -483,7 +543,8 @@
   "usrUWDg89Y1Ls",
   "us9SyDYToXxYM",
   "uspmh59E-UdjU",
-  "usJti4qmngvZQ"
+  "usJti4qmngvZQ",
+  "us10wiineWd_s"
  ],
  "active_powers": [
   "reach",
