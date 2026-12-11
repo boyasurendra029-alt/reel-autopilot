@@ -192,8 +192,8 @@ Rules:
 - title: in Telugu script, length {plan.get('title_len', 'max 8 words')}, very bold hook (a promise or curiosity from real life). Wrap 1-2 key words in **double stars** (shown in red).
 - points: exactly {n}. Each {wlo}-{whi} words (SHORT lines), Telugu script, one clear idea, easy to read fast. No numbering inside the text. Pure value, nothing to sell.
 - photos: {plan['photos']} English photo search phrase(s) for real stock photos that match the title (people, objects, places).
-- yt_title: YouTube title, Tenglish or English+Telugu mix, max 70 characters, curiosity, no clickbait lies.
-- description: 2-3 short lines (Tenglish) + ask to subscribe. tags: 6-10 search tags (English/Tenglish).
+- yt_title: YouTube title in TELUGU SCRIPT, general spoken Telugu (simple English words allowed, written in Telugu script), max 60 characters, curiosity, no clickbait lies. No hashtags.
+- description: 2-3 short lines in TELUGU SCRIPT (general spoken Telugu), then one line asking to share and subscribe in Telugu. Do not name any other channel. tags: 6-10 search tags (mix of Telugu-script and English).
 - Safety: no rupee amounts as promises, no "earn X per day", no "100%", no guarantees, no get-rich-quick.
   Never use: {CFG['banned_words']}
 Lessons from this channel's real results (follow them):
@@ -315,6 +315,10 @@ def check(c, plan, brain):
             pr.append(f"point must be in Telugu script: {p}")
     if not c.get("yt_title"):
         pr.append("yt_title missing")
+    elif len(TE.findall(c["yt_title"])) < 5:
+        pr.append("yt_title must be in Telugu script (general spoken Telugu)")
+    if brain is not None and len(TE.findall(c.get("description", ""))) < 20:
+        pr.append("description must be in Telugu script")
     starts = [p.split()[0] for p in pts if p.split()]
     if len(starts) - len(set(starts)) >= 2:
         pr.append("too many points start with the same word, vary the openings")
@@ -328,15 +332,17 @@ def check(c, plan, brain):
 
 
 def finish_meta(c, plan):
-    """YouTube title / description / tags (clean, max 5 hashtags, + real search words people use)."""
-    t = re.sub(r"#\w+", "", c.get("yt_title") or c["title"].replace("**", "")).strip()[:85]
+    """YouTube title / description / tags in Telugu (clean, max 5 hashtags, + real search words people use)."""
+    t = re.sub(r"#\S+", "", c.get("yt_title") or c["title"].replace("**", "")).strip()
+    t = re.sub(r"\s+", " ", t)[:80]
     c["yt_title"] = f"{t} #shorts"
-    desc = re.sub(r"#\w+", "", c.get("description", "")).strip()
-    tags = [re.sub(r"[^\w\s]", "", x).strip() for x in c.get("tags", []) if x.strip()][:10]
+    desc = re.sub(r"#\S+", "", c.get("description", "")).strip()
+    strip = lambda x: re.sub(r"[#,.!?\"'*:;()\[\]{}|<>]", "", x).strip()
+    tags = [strip(x) for x in c.get("tags", []) if x.strip()][:10]
     tags += [x for x in plan.get("searches", [])[:4] if x not in tags]
-    hashtags = " ".join(["#shorts", "#telugu"] + ["#" + x.replace(" ", "") for x in tags[:3]])
+    hashtags = " ".join(["#shorts", "#telugu"] + ["#" + x.replace(" ", "") for x in tags[:3] if x])
     c["description"] = f"{desc}\n\n{hashtags}"
-    c["tags"] = list(dict.fromkeys(tags + ["telugu", "telugu shorts"]))
+    c["tags"] = list(dict.fromkeys(tags + ["telugu", "telugu shorts", "తెలుగు"]))
     return c
 
 
