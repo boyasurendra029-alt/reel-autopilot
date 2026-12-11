@@ -21,3 +21,16 @@ my_handle (your channel, no @) | competitors | niches | video_seconds | brain we
 ## Numbers the brain can see
 - With only YT_API_KEY (free): views, likes, comments, subscribers. Subscribers per Short are ESTIMATED.
 - Extra (optional): YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN -> exact watch %, shares, subscribers per Short.
+
+## Proven formula (from your own top Shorts: 7.2M / 4M / 1.6M views)
+- Niches: daily_life, business_ideas, beliefs_traits, health_habits, hidden_secrets, psychology
+- Formats: must_know, business_numbers, signs_beliefs, problems_if, self_challenge, secrets_99, do_dont
+- Look "torn": photo on top, torn-paper edge, yellow title bar, 5-8 SHORT numbered lines, "Follow అవ్వండి" at the end. "classic" is kept as a control test.
+- Edit `seed_rules` and `winners` in config.yaml to teach the brain more of your winners.
+
+## Competitor formula (channels at 5-13M views, same look)
+- Added formats: compare_numbers, habit_list, traits_list, couple_tips; niche: relationships
+- Added looks: torn_dark (maroon page) and torn_yellow (yellow page) - same torn-paper style, more variety
+- Picture ends with: "ఉపయోగపడిందా? Share చేయండి + Follow అవ్వండి"
+- Never copied: sexual/adult topics, disease cures, real people's names/photos, income promises
+- Add competitor channels: Telegram /ytadd handle1 handle2   (or config.yaml -> competitors)

@@ -23,13 +23,10 @@ def cleanup():
 
 
 SAMPLE = {
-    "topic": "sample", "title": "మీ **జీవితాన్ని** మార్చే 5 అలవాట్లు",
-    "points": ["పొద్దున్నే లేచి ఫోన్ కాకుండా పది నిమిషాలు ఎండలో నడవండి.",
-               "రోజుకి ఒక్క పేజీ అయినా పుస్తకం చదవడం అలవాటు చేసుకోండి.",
-               "మీ జీతంలో కనీసం పది శాతం ముందే సేవ్ చేయండి.",
-               "రాత్రి పడుకునే ముందు రేపటి మూడు పనులు రాసుకోండి.",
-               "నెగటివ్ మాటలు మాట్లాడే వాళ్ళకి దూరంగా ఉండండి."],
-    "yt_title": "Life maarche 5 alavatlu", "description": "Subscribe for daily Telugu value.", "tags": ["telugu"],
+    "topic": "sample", "title": "పెట్రోల్ బంక్ కి వెళ్లే ప్రతివారూ ఇది **తప్పక** తెలుసుకోవాలి!",
+    "points": ["ఉచిత తాగునీరు", "ఉచిత మరుగుదొడ్డి సదుపాయం", "ఎమర్జెన్సీ ఫోన్ సదుపాయం", "టైర్ గాలి ఉచితం",
+               "ఫస్ట్ ఎయిడ్ బాక్స్ తప్పనిసరి", "ఇంధన నాణ్యత పరీక్షించే ఫిల్టర్ పేపర్", "ఫిర్యాదు కోసం నంబర్ బోర్డు"],
+    "yt_title": "Petrol bunk lo free services", "description": "Subscribe for daily Telugu value.", "tags": ["telugu"],
 }
 
 
@@ -43,6 +40,7 @@ def main():
                 control.sync()
                 if control.paused():
                     print("⏸ Paused from Telegram (/pause). Nothing done.")
+                    telegram("ℹ️ YouTube autopilot did nothing: it is PAUSED. Send /resume in Telegram.")
                     return
             except Exception as e:
                 print("  control check skipped:", str(e)[:120])
@@ -51,10 +49,12 @@ def main():
             today = now().strftime("%Y-%m-%d")
             if sum(1 for p in brain["posts"] if p.get("made_on") == today) >= CFG.get("daily_cap", 2):
                 print("📅 Daily limit reached (config: daily_cap). Skipping.")
+                telegram(f"ℹ️ YouTube Short {reel} skipped: daily limit ({CFG.get('daily_cap', 2)}) already reached today.")
                 return
             B.think(brain)
             if reel == "A" and B.slow_mode(brain):
                 print("🐢 Slow mode: skipping the morning Short today.")
+                telegram("ℹ️ YouTube Short A skipped today: slow mode is ON (views dropped).")
                 save_brain(brain)
                 return
             plan = B.plan(brain, reel)
@@ -66,8 +66,8 @@ def main():
         elif cmd == "preview":
             reel = sys.argv[2].upper()
             c = dict(SAMPLE)
-            plan = {"reel": reel, "niche": "money_growth", "title_style": "test", "photos": sys.argv[3] if len(sys.argv) > 3 else "2",
-                    "look": __import__("os").environ.get("LOOK", "classic"), "accent": "#1565C0", "n": 5}
+            plan = {"reel": reel, "niche": "daily_life", "format": "must_know", "title_style": "test", "photos": sys.argv[3] if len(sys.argv) > 3 else "2",
+                    "look": __import__("os").environ.get("LOOK", "torn"), "accent": "#D11A1A", "n": 7}
             photos = None
             if len(sys.argv) > 4:
                 from pathlib import Path

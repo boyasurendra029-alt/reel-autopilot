@@ -132,9 +132,14 @@ Return JSON: {{"topics": ["..."]}}""")
     raise RuntimeError("Could not find a brand-new topic")
 
 
-SEEDS = {"money_growth": ["money telugu", "telugu motivation", "how to save money telugu", "self improvement telugu"],
-         "facts": ["facts in telugu", "telugu facts", "amazing facts telugu", "unknown facts telugu"],
-         "news": ["telugu news today", "latest news telugu"],
+FACT_NICHES = ("daily_life", "health_habits", "hidden_secrets")      # these get a Google-Search fact check
+
+SEEDS = {"daily_life": ["telugu useful information", "meeku teliyani vishayalu", "free services india telugu", "telugu tips"],
+         "business_ideas": ["business ideas telugu", "small business telugu", "low investment business telugu", "village business ideas telugu"],
+         "beliefs_traits": ["telugu beliefs", "adrushtam signs telugu", "vastu telugu", "pedda lu cheppina matalu"],
+         "health_habits": ["health tips telugu", "daily habits telugu", "sleep tips telugu", "exercise challenge telugu"],
+         "relationships": ["husband wife tips telugu", "marriage tips telugu", "family relationship telugu"],
+         "hidden_secrets": ["facts in telugu", "telugu facts", "amazing facts telugu", "unknown facts telugu"],
          "psychology": ["psychology facts telugu", "telugu life lessons", "relationship telugu", "human psychology telugu"]}
 
 
@@ -154,9 +159,12 @@ def search_demand(niche):
 # ================================================================== 2. WRITE + JUDGE + HOOK
 def write(brain, plan, topic, feedback=""):
     reel, n = plan["reel"], plan.get("n", 5)
-    fmt = CFG["formats"].get(plan.get("format"), CFG["formats"]["list"])
+    fmt = CFG["formats"].get(plan.get("format"), CFG["formats"]["must_know"])
+    wlo, whi = fmt.get("words", [3, 10])
     recent = [p["title"].replace("**", "") for p in brain["posts"][-10:]]
-    rules = "\n".join(f"- {r}" for r in brain.get("playbook", [])) or "- (no data yet, use proven viral style)"
+    rules = "PROVEN on this channel (own top Shorts, millions of views) - ALWAYS follow:\n" + "\n".join(f"- {r}" for r in CFG.get("seed_rules", []))
+    rules += "\nTop Shorts of this channel (copy the STYLE of title, never the words):\n" + "\n".join(f"- {w}" for w in CFG.get("winners", []))
+    rules += "\nLearned from recent results:\n" + ("\n".join(f"- {r}" for r in brain.get("playbook", [])) or "- (no data yet)")
     mr = brain.get("market_rules", [])
     if mr:
         rules += "\nFormulas that are going viral on competitor Shorts (copy the STRUCTURE, never their words):\n" + "\n".join(f"- {r}" for r in mr[:8])
@@ -165,7 +173,7 @@ def write(brain, plan, topic, feedback=""):
     if plan.get("news"):
         facts = (f"\nUSE ONLY THESE REAL FACTS (from {plan['news'].get('source', 'news')}); do not add anything not here:\n"
                  + "\n".join(f"- {f}" for f in plan["news"]["facts"]))
-    elif plan["niche"] == "facts":
+    elif plan["niche"] in FACT_NICHES:
         facts = "\nOnly well-known, 100% TRUE, checkable facts. No made-up numbers. If unsure, leave it out."
     prompt = f"""You write viral Telugu YouTube Shorts (text on screen, no voice). Channel {CFG['page']['handle']}.
 Audience: {CFG['page']['audience']}
@@ -181,8 +189,8 @@ ORIGINALITY (YouTube rejects generic, repeated, template content - so this matte
 - Do not start two points with the same word. Do not reuse the structure of these recent titles: {recent}
 
 Rules:
-- title: in Telugu script, length {plan.get('title_len', 'max 8 words')}, very bold hook. Wrap 1-2 key words in **double stars** (shown in red).
-- points: exactly {n}. Each 6-14 words, Telugu script, one clear idea, easy to read fast. No numbering inside the text. Pure value, nothing to sell.
+- title: in Telugu script, length {plan.get('title_len', 'max 8 words')}, very bold hook (a promise or curiosity from real life). Wrap 1-2 key words in **double stars** (shown in red).
+- points: exactly {n}. Each {wlo}-{whi} words (SHORT lines), Telugu script, one clear idea, easy to read fast. No numbering inside the text. Pure value, nothing to sell.
 - photos: {plan['photos']} English photo search phrase(s) for real stock photos that match the title (people, objects, places).
 - yt_title: YouTube title, Tenglish or English+Telugu mix, max 70 characters, curiosity, no clickbait lies.
 - description: 2-3 short lines (Tenglish) + ask to subscribe. tags: 6-10 search tags (English/Tenglish).
@@ -244,7 +252,7 @@ Return JSON: {{"titles": ["..."], "best": index in titles or -1 if current is be
 
 def fact_check(c, plan):
     """facts + news: every point checked with Google Search. Wrong points are fixed or the draft is rejected."""
-    if plan["niche"] not in ("facts", "news") or not CFG["create"].get("fact_check", True):
+    if plan["niche"] not in FACT_NICHES or not CFG["create"].get("fact_check", True):
         return []
     res = gemini_search(f"""Fact-check these Telugu points using Google Search. Title: {c['title']}
 Points: {json.dumps(c['points'], ensure_ascii=False)}
@@ -284,22 +292,26 @@ def check(c, plan, brain):
     for w in CFG["banned_words"]:
         if w.lower() in text.lower():
             pr.append(f"banned word used: {w}")
-    for rx in SCAM:
+    biz = plan.get("format") == "business_numbers"
+    if biz and not re.search(r"అంచనా|approx|estimate", text, re.I):
+        pr.append("money figures must be marked as estimate (అంచనా)")
+    for rx in (SCAM[1:] if biz else SCAM):          # business ideas may show rupee costs, never promises
         m = re.search(rx, text, re.I)
         if m:
             pr.append(f"scam-looking words '{m.group(0)}'")
     t = c.get("title", "")
-    if not t or words(t) > 10 or "**" not in t:
-        pr.append("title must be max 8 words with 1-2 **red** words")
+    if not t or words(t) > 13 or "**" not in t:
+        pr.append("title must be max 12 words with 1-2 **red** words")
     if len(TE.findall(t)) < 4:
         pr.append("title must be in Telugu script")
     pts = c.get("points", [])
     if len(pts) != n:
         pr.append(f"need exactly {n} points, got {len(pts)}")
+    wlo, whi = CFG["formats"].get(plan.get("format"), {}).get("words", [3, 10])
     for p in pts:
-        if not 4 <= words(p) <= 17:
-            pr.append(f"point must be 6-14 words: {p}")
-        if len(TE.findall(p)) < 4:
+        if not wlo <= words(p) <= whi + 3:
+            pr.append(f"point must be {wlo}-{whi} words: {p}")
+        if len(TE.findall(p)) < 3:
             pr.append(f"point must be in Telugu script: {p}")
     if not c.get("yt_title"):
         pr.append("yt_title missing")
@@ -410,6 +422,11 @@ def page_html(c, photos, look="classic", accent=None):
         pics = '<div class="pic empty" style="left:0;right:0"></div>'
     pts = "".join(f'<li class="pt" data-i="{i}"><span class="n">{i + 1}.</span><span>{esc(p)}</span></li>'
                   for i, p in enumerate(c["points"]))
+    rnd = random.Random(7)
+    edge_pts = ["0% 100%", f"0% {rnd.randint(25, 55)}%"] + [f"{x}% {rnd.randint(8, 62)}%" for x in range(2, 100, 2)] + \
+               [f"100% {rnd.randint(25, 55)}%", "100% 100%"]
+    poly = ",".join(edge_pts)
+    cta = esc(CFG.get("cta_line", "Follow అవ్వండి"))
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{{font-family:Rama;src:url({font_uri('Ramabhadra.ttf')})}}
 @font-face{{font-family:NotoTe;src:url({font_uri('NotoSansTelugu.ttf')});font-weight:100 900}}
@@ -430,13 +447,31 @@ ul{{list-style:none}}
 li{{display:flex;gap:18px;font-size:calc(var(--s)*48px);line-height:1.42;font-weight:600;margin-bottom:calc(var(--s)*26px)}}
 .n{{color:{th['highlight']};font-weight:800;min-width:calc(var(--s)*46px)}}
 .hide{{visibility:hidden}}
+
+.edge,.cta{{display:none}}
+body.torn .fade,body.torn_big .fade,body.torn_dark .fade,body.torn_yellow .fade{{display:none}}
+body.torn .edge,body.torn_big .edge,body.torn_dark .edge,body.torn_yellow .edge{{display:block;position:absolute;left:0;right:0;top:{top - 34}px;height:72px;filter:drop-shadow(0 -3px 3px rgba(0,0,0,.30))}}
+.edge div{{width:100%;height:100%;background:{th['background']};clip-path:polygon({poly})}}
+body.torn h1,body.torn_big h1,body.torn_dark h1,body.torn_yellow h1{{background:#FFD84D;border-radius:12px;padding:6px 22px;font-size:calc(var(--s)*72px);line-height:1.5}}
+body.torn_big h1{{font-size:calc(var(--s)*90px)}}
+body.torn .line,body.torn_big .line,body.torn_dark .line,body.torn_yellow .line{{display:none}}
+body.torn ul,body.torn_big ul,body.torn_dark ul,body.torn_yellow ul{{margin-top:calc(var(--s)*24px)}}
+body.torn li,body.torn_dark li,body.torn_yellow li{{font-size:calc(var(--s)*46px);line-height:1.3;margin-bottom:calc(var(--s)*14px);font-weight:700}}
+body.torn_big li{{font-size:calc(var(--s)*54px);line-height:1.3;margin-bottom:calc(var(--s)*20px);font-weight:700}}
+body.torn .cta,body.torn_big .cta,body.torn_dark .cta,body.torn_yellow .cta{{display:block;margin-top:auto;padding-top:8px;text-align:center;font-size:calc(var(--s)*34px);font-weight:800;color:{th['highlight']}}}
+body.torn_dark{{background:#6B0F1A;color:#fff}}
+body.torn_dark .edge div{{background:#6B0F1A}}
+body.torn_dark li{{color:#fff}} body.torn_dark h1{{color:#111}} body.torn_dark .n,body.torn_dark .cta{{color:#FFD84D}} body.torn_dark .handle{{color:#E8C8CC}}
+body.torn_yellow{{background:#FFE23B}}
+body.torn_yellow .edge div{{background:#FFE23B}}
+body.torn_yellow h1{{background:#fff}} body.torn_yellow .handle{{color:#6b5b00}}
 body.cards li{{background:#F3F3F3;border-radius:26px;padding:18px 26px;margin-bottom:{22}px}}
 body.big_title h1{{font-size:calc(var(--s)*112px);line-height:1.45}}
 body.big_title li{{font-size:calc(var(--s)*44px)}}
 .handle{{position:absolute;left:0;right:{L['right_safe']}px;bottom:{bottom - 56}px;text-align:center;font-size:26px;
         color:{th['muted']};font-family:sans-serif;letter-spacing:1px}}
-</style></head><body class="{look}">{pics}<div class="fade"></div>
-<div id="box"><h1>{red(c['title'])}</h1><div class="line"></div><ul>{pts}</ul></div>
+</style></head><body class="{look}">{pics}<div class="fade"></div><div class="edge"><div></div></div>
+<div id="box"><h1>{red(c['title'])}</h1><div class="line"></div><ul>{pts}</ul><div class="cta">{cta}</div></div>
 <div class="handle">{esc(CFG['page']['handle'])}</div></body></html>"""
 
 
@@ -515,13 +550,14 @@ def make_short(brain, plan, content=None, photos=None):
             break
         if c:
             break
-        if good and not content and plan["niche"] in ("facts", "news") and not c:
+        if good and not content and plan["niche"] in FACT_NICHES and not c:
             import common
             if common.SEARCH_DOWN:
-                plan["niche"] = "psychology"
+                plan["niche"] = "beliefs_traits"
+                plan["format"] = "signs_beliefs"
                 plan.pop("news", None)
                 topic = pick_topic(brain, plan)
-                print(f"  🔁 new niche: psychology | topic: {topic}")
+                print(f"  🔁 new niche: beliefs_traits | topic: {topic}")
                 feedback = ""
                 continue
         feedback = "; ".join(dict.fromkeys(problems))[:1500]

@@ -5,7 +5,7 @@ from pathlib import Path
 from common import CFG, REPO, now, telegram, yt_ready
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "insights" / "scripts"))
-from buffer_api import buffer_ready, youtube_short  # noqa: E402
+from buffer_api import buffer_ready, post_info, youtube_short  # noqa: E402
 
 
 def testing_line(entry):
@@ -22,10 +22,32 @@ def hosts(entry):
             f"https://raw.githubusercontent.com/{repo}/{sha}/{f}"]
 
 
+def wait_result(pid, minutes=4):
+    """Ask Buffer what happened to the post: ('sent'|'failed'|'pending', error text, link)."""
+    last = None
+    for _ in range(minutes * 4):
+        try:
+            info = post_info(pid) or {}
+        except Exception as e:
+            print("  could not read Buffer status:", str(e)[:120])
+            time.sleep(15)
+            continue
+        st = str(info.get("status", "")).lower()
+        err = (info.get("error") or {}).get("message") if isinstance(info.get("error"), dict) else info.get("error")
+        last = (st, err, info.get("externalLink"))
+        if err or st in ("error", "failed"):
+            return "failed", err or st, None
+        if st == "sent" or info.get("externalLink") or info.get("sentAt"):
+            return "sent", None, info.get("externalLink")
+        time.sleep(15)
+    return "pending", None, None
+
+
 def publish(brain):
     todo = [p for p in brain["posts"] if not p["published"] and not p.get("failed")]
     if not todo:
         print("Nothing to publish.")
+        telegram("ℹ️ YouTube: nothing was made to publish (the make step skipped or failed). Open GitHub → Actions → open the run → 'Brain thinks + makes the Short'.")
         return None
     entry = todo[-1]
     if CFG["youtube"].get("post_mode", "buffer") == "telegram" or not buffer_ready():
@@ -44,9 +66,17 @@ def publish(brain):
             telegram("⚠️ No YouTube channel is connected in Buffer (Buffer → Channels → add YouTube). Sending this Short here.")
             return send_to_telegram(entry)
         entry.update(published=True, buffer_id=pid, published_at=now().isoformat())
-        telegram(f"✅ YouTube Short {entry['reel']} sent to Buffer → posting now\n{entry['yt_title']}\n{testing_line(entry)}",
-                 photo=REPO / entry["folder"] / "cover.png")
-        print(f"🚀 Sent Short {entry['reel']} to Buffer: {pid}")
+        state, err, link = wait_result(pid)
+        print(f"🚀 Sent Short {entry['reel']} to Buffer: {pid} -> {state} {err or ''}")
+        if state == "failed":
+            entry["buffer_error"] = err
+            telegram(f"⚠️ Buffer accepted the Short but YouTube posting FAILED.\nBuffer says: {err}\n"
+                     "Sending the video here so you can upload it by hand.")
+            entry.update(published=False, manual=True)
+            return send_to_telegram(entry)
+        note = {"sent": "✅ LIVE on YouTube" + (f"\n{link}" if link else ""),
+                "pending": "⏳ Buffer is still posting it (check Buffer → Publish in a few minutes)"}[state]
+        telegram(f"{note}\nShort {entry['reel']}: {entry['yt_title']}\n{testing_line(entry)}", photo=REPO / entry["folder"] / "cover.png")
         return entry
     telegram(f"⚠️ Buffer could not post this Short ({str(last)[:200]}). Sending it here so you can post by hand.")
     return send_to_telegram(entry)

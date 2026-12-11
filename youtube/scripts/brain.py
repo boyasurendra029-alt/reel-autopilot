@@ -299,7 +299,8 @@ Return JSON: {{"rules": ["max 8 short actionable rules, start with TITLE:/HOOK:/
              + "\n\nFormula learned:\n- " + "\n- ".join(rules[:4]))
 
 
-MARKET_Q = {"money_growth": "money telugu", "facts": "facts telugu", "news": "telugu news", "psychology": "psychology telugu"}
+MARKET_Q = {"daily_life": "telugu useful information", "business_ideas": "business ideas telugu", "beliefs_traits": "telugu beliefs shorts",
+            "health_habits": "health tips telugu", "hidden_secrets": "telugu facts secrets", "psychology": "psychology telugu", "relationships": "husband wife telugu"}
 
 
 def market_radar(brain):
@@ -456,7 +457,7 @@ def plan(brain, reel):
     p["title_style"], p["why_title"] = choose(brain, "title_style", CFG["title_styles"], "hook_score")
     p["title_len"], p["why_title_len"] = choose(brain, "title_len", CFG["title_lengths"], "hook_score")
     p["photos"], p["why_photos"] = choose(brain, "photos", ["1", "2"], "hook_score")
-    fmts = list(CFG["formats"])
+    fmts = [f for f, v in CFG["formats"].items() if p["niche"] in v.get("niches", NICHES)] or list(CFG["formats"])
     p["format"], p["why_format"] = choose(brain, "format", fmts, "viral_score", avoid=last.get("format"))
     lo, hi = CFG["formats"][p["format"]]["points"]
     p["n"] = random.randint(lo, hi)
@@ -495,7 +496,7 @@ def learn(brain):
     prompt = f"""You are the world's best YouTube Shorts growth analyst for a Telugu channel.
 Each Short has 5 powers vs the channel's normal level (1.0 = normal): hook (% of video watched - most important on YouTube),
 reach (views), spread (shares), value (likes), follow (subscribers gained).
-Find what CAUSES success and failure: niche (money_growth/facts/news/psychology), title words and length, title style,
+Find what CAUSES success and failure: niche (daily_life/business_ideas/beliefs_traits/health_habits/hidden_secrets/psychology), title words and length, title style,
 point style, 1 or 2 photos, numbers/questions in titles. Also compare with what goes viral on other Telugu channels. Only claim patterns the data supports. Recent Shorts matter more.
 
 TOP: {[short(p) for p in by_v[:6]]}
