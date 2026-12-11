@@ -433,6 +433,7 @@ def page_html(c, photos, look="classic", accent=None):
                [f"100% {rnd.randint(25, 55)}%", "100% 100%"]
     poly = ",".join(edge_pts)
     cta = esc(CFG.get("cta_line", "Follow అవ్వండి"))
+    handle_html = f'<div class="handle">{esc(CFG["page"]["handle"])}</div>' if CFG.get("show_handle", False) else ""
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{{font-family:Rama;src:url({font_uri('Ramabhadra.ttf')})}}
 @font-face{{font-family:NotoTe;src:url({font_uri('NotoSansTelugu.ttf')});font-weight:100 900}}
@@ -478,7 +479,7 @@ body.big_title li{{font-size:calc(var(--s)*44px)}}
         color:{th['muted']};font-family:sans-serif;letter-spacing:1px}}
 </style></head><body class="{look}">{pics}<div class="fade"></div><div class="edge"><div></div></div>
 <div id="box"><h1>{red(c['title'])}</h1><div class="line"></div><ul>{pts}</ul><div class="cta">{cta}</div></div>
-<div class="handle">{esc(CFG['page']['handle'])}</div></body></html>"""
+{handle_html}</body></html>"""
 
 
 FIT_JS = """async () => {
