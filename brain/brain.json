@@ -442,7 +442,15 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 67
+   "age_hours": 67,
+   "powers": {
+    "reach": 1.0,
+    "spread": 1.0,
+    "value": 1.0,
+    "follow": 0.0,
+    "sales": 0.0
+   },
+   "viral_score": 0.8
   },
   {
    "id": "20261208-0849A",
@@ -492,7 +500,15 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 60
+   "age_hours": 60,
+   "powers": {
+    "reach": 0.55,
+    "spread": 0.61,
+    "value": 0.73,
+    "follow": 0.0,
+    "sales": 0.0
+   },
+   "viral_score": 0.493
   },
   {
    "id": "20261208-1019A",
@@ -544,7 +560,15 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 59
+   "age_hours": 59,
+   "powers": {
+    "reach": 1.52,
+    "spread": 2.08,
+    "value": 2.17,
+    "follow": 0.0,
+    "sales": 0.0
+   },
+   "viral_score": 1.515
   },
   {
    "id": "20261209-0110A",
@@ -750,10 +774,50 @@
     "source": "public (Apify)"
    },
    "age_hours": 11
+  },
+  {
+   "id": "20261211-0558A",
+   "reel": "A",
+   "topic": "Na kante chinnolla ki pelli aipotunte, nenu inka mom daddy chetilo debbalu tine rojulu.",
+   "title": "ఇంకా పెళ్లి కాకపోవడానికి అసలు **నిజం** ఇదే",
+   "points": [
+    "మనకంటే చిన్నవాళ్ళకి పెళ్లి అయిపోతుంటే, మనం ఇంకా ఇంట్లో తిట్లు తింటూ కాలం గడపడం బాధాకరం.",
+    "సొంతంగా సంపాదించే ధైర్యం లేకపోతే, జీవితంలో ప్రతి నిర్ణయానికి ఇంట్లోనే ఆధారపడాల్సి వస్తుంది.",
+    "రోజులు గడిచిపోతున్నాయి, కానీ మన లైఫ్ మాత్రం ఒక్క అడుగు కూడా ముందుకు పడట్లేదు.",
+    "ఇతరుల సంతోషాన్ని చూసి కుంగిపోవడం మానేసి, నీ లైఫ్ మార్చుకునే పని ఈరోజే మొదలుపెట్టు.",
+    "ఎప్పుడూ వేరే వాళ్ళ మీద డిపెండ్ అవ్వడం ఆపి, నీకంటూ ఒక ఆర్థిక భద్రత తెచ్చుకో."
+   ],
+   "bridge": null,
+   "cta": null,
+   "caption": "ప్రతి మిడిల్ క్లాస్ కుర్రాడికి ఉండే బాధ ఇదే. లైఫ్ లో సెటిల్ అవ్వాలనిపిస్తే ఈ రీల్ ని సేవ్ చేసుకొని షేర్ చేయండి.\n\n#telugureels #nextversiontelugu #middleclasslife #telugumotivations #lifequotes #moneygoals",
+   "labels": {
+    "topic_category": "20s life lessons",
+    "title_style": "shock truth",
+    "layout": "classic",
+    "pose": "sad",
+    "char_place": "middle-left",
+    "char_size": "small",
+    "engage": "none"
+   },
+   "music": "silent",
+   "why": {
+    "why_topic": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_layout": "testing (new idea)",
+    "why_engage": "testing (new idea)"
+   },
+   "made_on": "2026-12-11",
+   "folder": "posts/20261211-0558A",
+   "published": false
   }
  ],
  "playbook": [],
- "baseline": {},
+ "baseline": {
+  "reach": 2855,
+  "spread": 2.102,
+  "value": 3.503,
+  "follow": 0.0
+ },
  "last_report": "2026-12-06",
  "market_rules": [
   "FORMAT BLUEPRINT (words + structure only): hook=Direct identity challenge pointing to essential lessons every man/person must learn; points=3-4 short, hard-hitting directional sentences per slide; flow=Hook cover -> actionable mindset shift -> deeper philosophical truth -> strong closing principle; why=Gritty imagery combined with authoritative cultural wisdom stops the thumb instantly.; REBUILD: write your own Telugu version",
