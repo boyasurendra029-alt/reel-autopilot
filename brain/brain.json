@@ -431,18 +431,18 @@
    "ig_code": "DgqVqzvB5Lp",
    "ig_url": "https://www.instagram.com/reel/DgqVqzvB5Lp/",
    "metrics": {
-    "reach": 2855,
-    "views": 6246,
-    "likes": 24,
+    "reach": 2912,
+    "views": 6396,
+    "likes": 25,
     "comments": 0,
     "shares": 6,
-    "saved": 10,
+    "saved": 11,
     "follows": 0,
-    "avg_watch_sec": 7.4,
+    "avg_watch_sec": 7.42,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 67,
+   "age_hours": 92,
    "powers": {
     "reach": 1.0,
     "spread": 1.0,
@@ -489,18 +489,18 @@
    "ig_code": "DgrBjkdSqG_",
    "ig_url": "https://www.instagram.com/reel/DgrBjkdSqG_/",
    "metrics": {
-    "reach": 1565,
-    "views": 3084,
-    "likes": 24,
+    "reach": 1664,
+    "views": 3274,
+    "likes": 25,
     "comments": 0,
-    "shares": 2,
-    "saved": 4,
+    "shares": 3,
+    "saved": 6,
     "follows": 0,
-    "avg_watch_sec": 6.38,
+    "avg_watch_sec": 6.42,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 60,
+   "age_hours": 86,
    "powers": {
     "reach": 0.55,
     "spread": 0.61,
@@ -549,18 +549,18 @@
    "ig_code": "DgrL3EUxu2G",
    "ig_url": "https://www.instagram.com/reel/DgrL3EUxu2G/",
    "metrics": {
-    "reach": 4340,
-    "views": 9928,
-    "likes": 52,
+    "reach": 4588,
+    "views": 10474,
+    "likes": 55,
     "comments": 0,
-    "shares": 19,
-    "saved": 33,
+    "shares": 20,
+    "saved": 34,
     "follows": 0,
-    "avg_watch_sec": 8.83,
+    "avg_watch_sec": 8.96,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 59,
+   "age_hours": 84,
    "powers": {
     "reach": 1.52,
     "spread": 2.08,
@@ -609,18 +609,18 @@
    "ig_code": "Dgsx11EqL6f",
    "ig_url": "https://www.instagram.com/reel/Dgsx11EqL6f/",
    "metrics": {
-    "reach": 2689,
-    "views": 4873,
-    "likes": 59,
+    "reach": 2959,
+    "views": 5317,
+    "likes": 62,
     "comments": 0,
-    "shares": 26,
-    "saved": 33,
+    "shares": 28,
+    "saved": 38,
     "follows": 0,
-    "avg_watch_sec": 6.46,
+    "avg_watch_sec": 6.62,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 44
+   "age_hours": 69
   },
   {
    "id": "20261209-0601A",
@@ -661,18 +661,18 @@
    "ig_code": "DgtTLD0uady",
    "ig_url": "https://www.instagram.com/reel/DgtTLD0uady/",
    "metrics": {
-    "reach": 1668,
-    "views": 3247,
+    "reach": 1900,
+    "views": 3631,
     "likes": 13,
     "comments": 0,
     "shares": 5,
-    "saved": 9,
+    "saved": 10,
     "follows": 0,
-    "avg_watch_sec": 6.14,
+    "avg_watch_sec": 6.16,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 39,
+   "age_hours": 64,
    "reach_24h": 1668
   },
   {
@@ -714,18 +714,18 @@
    "ig_code": "DgvrNXshmEh",
    "ig_url": "https://www.instagram.com/reel/DgvrNXshmEh/",
    "metrics": {
-    "reach": 2557,
-    "views": 6758,
-    "likes": 79,
+    "reach": 5389,
+    "views": 13413,
+    "likes": 153,
     "comments": 0,
-    "shares": 12,
-    "saved": 48,
+    "shares": 39,
+    "saved": 107,
     "follows": 0,
-    "avg_watch_sec": 11.02,
+    "avg_watch_sec": 10.67,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 17
+   "age_hours": 42
   },
   {
    "id": "20261210-1023A",
@@ -766,14 +766,19 @@
    "ig_code": "DgwV2gThtRU",
    "ig_url": "https://www.instagram.com/reel/DgwV2gThtRU/",
    "metrics": {
-    "reach": 2253,
-    "views": 2253,
-    "likes": 9,
+    "reach": 1345,
+    "views": 2536,
+    "likes": 11,
     "comments": 0,
+    "shares": 1,
+    "saved": 5,
+    "follows": 0,
+    "avg_watch_sec": 6.52,
     "keyword_comments": 0,
-    "source": "public (Apify)"
+    "source": "buffer"
    },
-   "age_hours": 11
+   "age_hours": 36,
+   "reach_24h": 1345
   },
   {
    "id": "20261211-0558A",
@@ -810,7 +815,22 @@
    "folder": "posts/20261211-0558A",
    "published": true,
    "buffer_id": "6b1b43c1530e41ba4fe56d69",
-   "published_at": "2026-12-11T05:58:59.509152+05:30"
+   "published_at": "2026-12-11T05:59:45.812000+05:30",
+   "ig_code": "DgycVAjB5-G",
+   "ig_url": "https://www.instagram.com/reel/DgycVAjB5-G/",
+   "metrics": {
+    "reach": 1744,
+    "views": 4705,
+    "likes": 21,
+    "comments": 0,
+    "shares": 11,
+    "saved": 6,
+    "follows": 0,
+    "avg_watch_sec": 10.13,
+    "keyword_comments": 0,
+    "source": "buffer"
+   },
+   "age_hours": 16
   },
   {
    "id": "20261211-1226A",
@@ -847,7 +867,18 @@
    "folder": "posts/20261211-1226A",
    "published": true,
    "buffer_id": "6b1b9ebfd26164b7b9f00ad2",
-   "published_at": "2026-12-11T12:27:14.215137+05:30"
+   "published_at": "2026-12-11T12:27:37.292000+05:30",
+   "ig_code": "DgzIwh8KXIw",
+   "ig_url": "https://www.instagram.com/reel/DgzIwh8KXIw/",
+   "metrics": {
+    "reach": 1710,
+    "views": 1710,
+    "likes": 10,
+    "comments": 0,
+    "keyword_comments": 0,
+    "source": "public (Apify)"
+   },
+   "age_hours": 10
   }
  ],
  "playbook": [],
@@ -859,29 +890,26 @@
  },
  "last_report": "2026-12-06",
  "market_rules": [
-  "FORMAT BLUEPRINT (words + structure only): hook=Direct identity challenge pointing to essential lessons every man/person must learn; points=3-4 short, hard-hitting directional sentences per slide; flow=Hook cover -> actionable mindset shift -> deeper philosophical truth -> strong closing principle; why=Gritty imagery combined with authoritative cultural wisdom stops the thumb instantly.; REBUILD: write your own Telugu version",
-  "FORMAT BLUEPRINT (words + structure only): hook=Challenging a common mental trap (Overthinking vs. Deep thinking); points=Numbered points (1, 2) followed by 4 ultra-short bullet items; flow=Minimalist hook -> observation phase -> questioning phase -> clarity resolution; why=Sleek, distraction-free minimalist design makes complex mental shifts feel digestible and profound.; REBUILD: write your own Telugu version",
-  "FORMAT BLUEPRINT (words + structure only): hook=Quoting timeless philosophical frameworks ('Gita Saramsam'); points=Deep situational truths broken down into impactful two-line maxims; flow=Illuminated header -> situational reality -> emotional detachment -> self-respect rule; why=Leans heavily on cultural authority and emotional resonance, driving massive saves and shares.; REBUILD: write your own Telugu version",
-  "FORMAT BLUEPRINT (words + structure only): hook=Time-urgency countdown calling out procrastination and wasted months; points=Paragraph-style continuous narrative broken into sharp line-breaks; flow=Visual timeline indicator -> brutal reality check -> reflective questioning -> future regret warning; why=Fears of wasted time and looking back with regret trigger high emotional urgency and introspection.; REBUILD: write your own Telugu version",
-  "PROVEN FORMULA (apply to my content): PATTERN: Boldly call out a negative mental loop (e.g., Overthinking) -> FOR ME: Overthinking kaadhu, Money-thinking cheyi.",
-  "PROVEN FORMULA (apply to my content): PATTERN: Time-shaming hook about the next 6 months -> FOR ME: Next 6 months lo kuda same financial excuses chepthava?",
-  "PROVEN FORMULA (apply to my content): PATTERN: Ancient wisdom or philosophical principle re-applied to modern life -> FOR ME: ఆర్థిక సూత్రాలు: డబ్బు విలువ తెలియకపోతే ఏమవుతుంది?",
-  "PROVEN FORMULA (apply to my content): PATTERN: Shift from a weak driver (Motivation) to a strong driver (Momentum) -> FOR ME: Nee account ki motivation kaadhu, consistent savings avasaram.",
-  "PROVEN FORMULA (apply to my content): PATTERN: Direct identity challenge (Every young person must know...) -> FOR ME: ప్రతి మధ్యతరగతి యువకుడు డబ్బు గురించి తెలుసుకోవాల్సిన నిజం.",
-  "PROVEN FORMULA (apply to my content): PATTERN: Direct warning against seeking approval/validation -> FOR ME: ఎక్కడ విలువ లేదో, అక్కడ డబ్బు కోసం ఆరాటపడకు.",
-  "COMPETITOR LESSON: Use punchy Telugu statements that challenge daily habits or financial excuses.",
-  "COMPETITOR LESSON: Ensure text is centrally aligned or clearly visible without clutter.",
-  "COMPETITOR LESSON: Focus entirely on psychological triggers like regret, time-wasting, or financial independence.",
-  "COMPETITOR LESSON: Never mention external courses, programs, or specific income-generating skills.",
-  "HOT TOPIC idea (adapt in your own way): Overcoming financial paralysis and the trap of endless overthinking.",
-  "HOT TOPIC idea (adapt in your own way): The true cost of wasting the next 6 months on excuses.",
-  "HOT TOPIC idea (adapt in your own way): Ancient wisdom applied to modern money and life discipline.",
-  "HOT TOPIC idea (adapt in your own way): Why temporary motivation fails without daily action momentum.",
-  "HOT TOPIC idea (adapt in your own way): Building financial self-respect and breaking free from dependent mindsets.",
-  "HOT TOPIC idea (adapt in your own way): The unspoken truths about wealth-building and personal accountability."
+  "FORMAT BLUEPRINT (words + structure only): hook=Audience identifier + mandatory lesson ('Prathi purushudu nerchukovalsina vishayalu'); points=1 action statement per slide (e.g., 'Fight cheyadam nerchukondi', 'Pusthakalu chadavandi'); flow=Cover: Epic conflict graphic + masculine hook -> Slide 2: Action rule 1 -> Slide 3: Action rule 2 -> Slide 4: Action rule 3; why=Taps into the masculine urge for respect, strength, and duty, compelling an instant swipe.; REBUILD: write your own Telugu version",
+  "FORMAT BLUEPRINT (words + structure only): hook=Paradox / Contrast formula: '[Problem] kaadhu, [Solution] cheyi'; points=Numbered steps (1, 2) on subsequent slides with 4 short bullet points each; flow=Slide 1: Crisp contrast statement + emoticon -> Slide 2: Step 1 (Observe) with short bullets -> Slide 3: Step 2 (Question) with reflective questions; why=Extreme minimalism stops the feed scroll because it cuts out visual noise and promises fast clarity.; REBUILD: write your own Telugu version",
+  "FORMAT BLUEPRINT (words + structure only): hook=Revered authority anchor ('Geeta Saramsam') followed by hard-hitting harsh life truth; points=Single deep multi-line life philosophy per slide framed by golden filigree dividers; flow=Slide 1: Harsh truth about self-respect and utility -> Slide 2: Re-emphasis of boundary-setting -> Slide 3: Core summary on self-respect; why=Uses traditional authority and emotional relatability around fake relationships to drive massive shares and saves.; REBUILD: write your own Telugu version",
+  "FORMAT BLUEPRINT (words + structure only): hook=Calendar progression timeline creating immediate FOMO ('JUL ◄ IKKADIKI VACHESAM'); points=Single harsh prose reflection confronting time wastage and excuses; flow=Slide 1: 12 months list with arrow pointing to current month -> Slide 2: Deep confrontational message about wasting 6 months -> Slide 3: Call to commit to the next 6 months; why=A graphic visual calendar makes the passing of time visceral, triggering instant guilt and urgency to change.; REBUILD: write your own Telugu version",
+  "PROVEN FORMULA (apply to my content): PATTERN: '[Common belief] kaadhu, [Real solution] avasaram/cheyi' -> FOR ME: 'Saving kaadhu, Multiple income streams build cheyadam nerchuko.'",
+  "PROVEN FORMULA (apply to my content): PATTERN: Visual Time Marker (Calendar/Months passed) -> FOR ME: 'Year lo half aypoindi. Mee bank balance inka zero lo ne undha? Reality check.'",
+  "PROVEN FORMULA (apply to my content): PATTERN: Audience Identity Hook ('Prathi Purushudu / Prathi Student...') -> FOR ME: '25 ఏళ్ళు దాటిన ప్రతి ఒక్కరూ త్వరగా తెలుసుకోవాల్సిన చేదు నిజాలు.'",
+  "PROVEN FORMULA (apply to my content): PATTERN: Authority / Ancient Wisdom Frame ('Geeta Saramsam / Chanakya Niti') -> FOR ME: 'చాణక్య నీతి: డబ్బు లేని వాడికి సమాజంలో గౌరవం దక్కదు. Focus on building assets.'",
+  "PROVEN FORMULA (apply to my content): PATTERN: Minimal Terminal Typography with direct self-talk questions -> FOR ME: 'Next 6 months lo nee future version ki em samadhanam chepthaav? Start today.'",
+  "COMPETITOR LESSON: Hook with a bold contrast or counter-intuitive truth in the first second (e.g. 'Motivation kaadhu, Discipline').",
+  "COMPETITOR LESSON: Keep on-screen text under 15 words so it can be consumed effortlessly in a 5-second loop.",
+  "COMPETITOR LESSON: Use curiosity gaps that promise psychological clarity or financial awakening without ever naming courses.",
+  "COMPETITOR LESSON: Frame the text as direct personal confrontation ('Nuvvu' / 'Nee brain') to evoke urgency.",
+  "HOT TOPIC idea (adapt in your own way): Overthinking vs Deep Thinking: Mental shift to stop stalling and start earning",
+  "HOT TOPIC idea (adapt in your own way): Why motivation fails you every month, but small daily momentum builds wealth",
+  "HOT TOPIC idea (adapt in your own way): 6 months reality check: Mid-year calendar breakdown to trigger action",
+  "HOT TOPIC idea (adapt in your own way): Respect vs Value: The psychology of why people only value you when you have resources",
+  "HOT TOPIC idea (adapt in your own way): Silent masculine discipline: Habits that separate builders from dreamers",
+  "HOT TOPIC idea (adapt in your own way): Subhashitam / Ancient Indian principles adapted for modern financial independence"
  ],
- "market_date": "2026-12-08",
- "layout_hint": [
-  "statement"
- ]
+ "market_date": "2026-12-11",
+ "layout_hint": []
 }

@@ -661,18 +661,18 @@
    "ig_code": "DgonT1XEXJh",
    "ig_url": "https://www.instagram.com/p/DgonT1XEXJh/",
    "metrics": {
-    "reach": 809,
-    "views": 2011,
-    "likes": 10,
+    "reach": 857,
+    "views": 2098,
+    "likes": 12,
     "comments": 0,
-    "shares": 2,
+    "shares": 3,
     "saved": 8,
     "follows": 1,
     "avg_watch_sec": 0,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 83,
+   "age_hours": 108,
    "reach_24h": 642,
    "powers": {
     "reach": 1.14,
@@ -754,18 +754,18 @@
    "ig_code": "DgpnJDwFnvN",
    "ig_url": "https://www.instagram.com/p/DgpnJDwFnvN/",
    "metrics": {
-    "reach": 1531,
-    "views": 3238,
-    "likes": 21,
+    "reach": 1700,
+    "views": 3571,
+    "likes": 23,
     "comments": 0,
-    "shares": 18,
-    "saved": 39,
+    "shares": 21,
+    "saved": 46,
     "follows": 1,
     "avg_watch_sec": 0,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 74,
+   "age_hours": 99,
    "reach_24h": 550,
    "powers": {
     "reach": 2.16,
@@ -838,18 +838,18 @@
    "ig_code": "DgrKCiPlZps",
    "ig_url": "https://www.instagram.com/p/DgrKCiPlZps/",
    "metrics": {
-    "reach": 607,
-    "views": 1393,
-    "likes": 5,
+    "reach": 657,
+    "views": 1538,
+    "likes": 6,
     "comments": 0,
     "shares": 3,
-    "saved": 12,
+    "saved": 14,
     "follows": 1,
     "avg_watch_sec": 0,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 59,
+   "age_hours": 84,
    "powers": {
     "reach": 0.86,
     "spread": 1.33,
@@ -932,8 +932,8 @@
    "ig_code": "DgsRcqzIPzZ",
    "ig_url": "https://www.instagram.com/p/DgsRcqzIPzZ/",
    "metrics": {
-    "reach": 415,
-    "views": 1073,
+    "reach": 459,
+    "views": 1192,
     "likes": 5,
     "comments": 0,
     "shares": 0,
@@ -943,7 +943,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 49,
+   "age_hours": 74,
    "powers": {
     "reach": 0.59,
     "spread": 0.0,
@@ -1026,18 +1026,18 @@
    "ig_code": "DgtZN7biS2o",
    "ig_url": "https://www.instagram.com/p/DgtZN7biS2o/",
    "metrics": {
-    "reach": 1193,
-    "views": 2652,
-    "likes": 19,
+    "reach": 1737,
+    "views": 3662,
+    "likes": 23,
     "comments": 0,
-    "shares": 11,
-    "saved": 28,
+    "shares": 17,
+    "saved": 46,
     "follows": 0,
     "avg_watch_sec": 0,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 38,
+   "age_hours": 63,
    "reach_24h": 1193
   },
   {
@@ -1113,18 +1113,18 @@
    "ig_code": "DgvGteeFNc4",
    "ig_url": "https://www.instagram.com/p/DgvGteeFNc4/",
    "metrics": {
-    "reach": 355,
-    "views": 789,
-    "likes": 3,
+    "reach": 797,
+    "views": 1749,
+    "likes": 12,
     "comments": 0,
-    "shares": 5,
-    "saved": 14,
-    "follows": 0,
+    "shares": 10,
+    "saved": 19,
+    "follows": 1,
     "avg_watch_sec": 0,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 22,
+   "age_hours": 48,
    "reach_24h": 355
   },
   {
@@ -1191,14 +1191,19 @@
    "ig_code": "Dgwcz2wEZjq",
    "ig_url": "https://www.instagram.com/p/Dgwcz2wEZjq/",
    "metrics": {
-    "reach": 4,
-    "views": 0,
-    "likes": 4,
+    "reach": 314,
+    "views": 829,
+    "likes": 5,
     "comments": 0,
+    "shares": 2,
+    "saved": 6,
+    "follows": 0,
+    "avg_watch_sec": 0,
     "keyword_comments": 0,
-    "source": "public (Apify)"
+    "source": "buffer"
    },
-   "age_hours": 10
+   "age_hours": 35,
+   "reach_24h": 314
   },
   {
    "id": "20261211-1314A",
@@ -1260,7 +1265,18 @@
    "folder": "carousel/posts/20261211-1314A",
    "published": true,
    "buffer_id": "6b1baa21661563a3c28fb541",
-   "published_at": "2026-12-11T13:15:48.061222+05:30"
+   "published_at": "2026-12-11T13:16:13.935000+05:30",
+   "ig_code": "DgzOWulEXEX",
+   "ig_url": "https://www.instagram.com/p/DgzOWulEXEX/",
+   "metrics": {
+    "reach": 5,
+    "views": 0,
+    "likes": 5,
+    "comments": 0,
+    "keyword_comments": 0,
+    "source": "public (Apify)"
+   },
+   "age_hours": 9
   }
  ],
  "playbook": [
@@ -1433,31 +1449,30 @@
   "usocweOoIgPy4"
  ],
  "market_rules": [
-  "FORMAT BLUEPRINT (words + structure only): hook=Direct identity challenge pointing to essential lessons every man/person must learn; points=3-4 short, hard-hitting directional sentences per slide; flow=Hook cover -> actionable mindset shift -> deeper philosophical truth -> strong closing principle; why=Gritty imagery combined with authoritative cultural wisdom stops the thumb instantly.; REBUILD: write your own Telugu version",
-  "FORMAT BLUEPRINT (words + structure only): hook=Challenging a common mental trap (Overthinking vs. Deep thinking); points=Numbered points (1, 2) followed by 4 ultra-short bullet items; flow=Minimalist hook -> observation phase -> questioning phase -> clarity resolution; why=Sleek, distraction-free minimalist design makes complex mental shifts feel digestible and profound.; REBUILD: write your own Telugu version",
-  "FORMAT BLUEPRINT (words + structure only): hook=Quoting timeless philosophical frameworks ('Gita Saramsam'); points=Deep situational truths broken down into impactful two-line maxims; flow=Illuminated header -> situational reality -> emotional detachment -> self-respect rule; why=Leans heavily on cultural authority and emotional resonance, driving massive saves and shares.; REBUILD: write your own Telugu version",
-  "FORMAT BLUEPRINT (words + structure only): hook=Time-urgency countdown calling out procrastination and wasted months; points=Paragraph-style continuous narrative broken into sharp line-breaks; flow=Visual timeline indicator -> brutal reality check -> reflective questioning -> future regret warning; why=Fears of wasted time and looking back with regret trigger high emotional urgency and introspection.; REBUILD: write your own Telugu version",
-  "PROVEN FORMULA (apply to my content): PATTERN: Boldly call out a negative mental loop (e.g., Overthinking) -> FOR ME: Overthinking kaadhu, Money-thinking cheyi.",
-  "PROVEN FORMULA (apply to my content): PATTERN: Time-shaming hook about the next 6 months -> FOR ME: Next 6 months lo kuda same financial excuses chepthava?",
-  "PROVEN FORMULA (apply to my content): PATTERN: Ancient wisdom or philosophical principle re-applied to modern life -> FOR ME: ఆర్థిక సూత్రాలు: డబ్బు విలువ తెలియకపోతే ఏమవుతుంది?",
-  "PROVEN FORMULA (apply to my content): PATTERN: Shift from a weak driver (Motivation) to a strong driver (Momentum) -> FOR ME: Nee account ki motivation kaadhu, consistent savings avasaram.",
-  "PROVEN FORMULA (apply to my content): PATTERN: Direct identity challenge (Every young person must know...) -> FOR ME: ప్రతి మధ్యతరగతి యువకుడు డబ్బు గురించి తెలుసుకోవాల్సిన నిజం.",
-  "PROVEN FORMULA (apply to my content): PATTERN: Direct warning against seeking approval/validation -> FOR ME: ఎక్కడ విలువ లేదో, అక్కడ డబ్బు కోసం ఆరాటపడకు.",
-  "COMPETITOR LESSON: Keep the hook bold and provocative to force the viewer to swipe immediately.",
-  "COMPETITOR LESSON: Limit each content slide to 3-4 short, punchy bullet points with clear numbering.",
-  "COMPETITOR LESSON: End with a powerful psychological closing statement instead of a generic call-to-action.",
-  "HOT TOPIC idea (adapt in your own way): Overcoming financial paralysis and the trap of endless overthinking.",
-  "HOT TOPIC idea (adapt in your own way): The true cost of wasting the next 6 months on excuses.",
-  "HOT TOPIC idea (adapt in your own way): Ancient wisdom applied to modern money and life discipline.",
-  "HOT TOPIC idea (adapt in your own way): Why temporary motivation fails without daily action momentum.",
-  "HOT TOPIC idea (adapt in your own way): Building financial self-respect and breaking free from dependent mindsets.",
-  "HOT TOPIC idea (adapt in your own way): The unspoken truths about wealth-building and personal accountability."
+  "FORMAT BLUEPRINT (words + structure only): hook=Audience identifier + mandatory lesson ('Prathi purushudu nerchukovalsina vishayalu'); points=1 action statement per slide (e.g., 'Fight cheyadam nerchukondi', 'Pusthakalu chadavandi'); flow=Cover: Epic conflict graphic + masculine hook -> Slide 2: Action rule 1 -> Slide 3: Action rule 2 -> Slide 4: Action rule 3; why=Taps into the masculine urge for respect, strength, and duty, compelling an instant swipe.; REBUILD: write your own Telugu version",
+  "FORMAT BLUEPRINT (words + structure only): hook=Paradox / Contrast formula: '[Problem] kaadhu, [Solution] cheyi'; points=Numbered steps (1, 2) on subsequent slides with 4 short bullet points each; flow=Slide 1: Crisp contrast statement + emoticon -> Slide 2: Step 1 (Observe) with short bullets -> Slide 3: Step 2 (Question) with reflective questions; why=Extreme minimalism stops the feed scroll because it cuts out visual noise and promises fast clarity.; REBUILD: write your own Telugu version",
+  "FORMAT BLUEPRINT (words + structure only): hook=Revered authority anchor ('Geeta Saramsam') followed by hard-hitting harsh life truth; points=Single deep multi-line life philosophy per slide framed by golden filigree dividers; flow=Slide 1: Harsh truth about self-respect and utility -> Slide 2: Re-emphasis of boundary-setting -> Slide 3: Core summary on self-respect; why=Uses traditional authority and emotional relatability around fake relationships to drive massive shares and saves.; REBUILD: write your own Telugu version",
+  "FORMAT BLUEPRINT (words + structure only): hook=Calendar progression timeline creating immediate FOMO ('JUL ◄ IKKADIKI VACHESAM'); points=Single harsh prose reflection confronting time wastage and excuses; flow=Slide 1: 12 months list with arrow pointing to current month -> Slide 2: Deep confrontational message about wasting 6 months -> Slide 3: Call to commit to the next 6 months; why=A graphic visual calendar makes the passing of time visceral, triggering instant guilt and urgency to change.; REBUILD: write your own Telugu version",
+  "PROVEN FORMULA (apply to my content): PATTERN: '[Common belief] kaadhu, [Real solution] avasaram/cheyi' -> FOR ME: 'Saving kaadhu, Multiple income streams build cheyadam nerchuko.'",
+  "PROVEN FORMULA (apply to my content): PATTERN: Visual Time Marker (Calendar/Months passed) -> FOR ME: 'Year lo half aypoindi. Mee bank balance inka zero lo ne undha? Reality check.'",
+  "PROVEN FORMULA (apply to my content): PATTERN: Audience Identity Hook ('Prathi Purushudu / Prathi Student...') -> FOR ME: '25 ఏళ్ళు దాటిన ప్రతి ఒక్కరూ త్వరగా తెలుసుకోవాల్సిన చేదు నిజాలు.'",
+  "PROVEN FORMULA (apply to my content): PATTERN: Authority / Ancient Wisdom Frame ('Geeta Saramsam / Chanakya Niti') -> FOR ME: 'చాణక్య నీతి: డబ్బు లేని వాడికి సమాజంలో గౌరవం దక్కదు. Focus on building assets.'",
+  "PROVEN FORMULA (apply to my content): PATTERN: Minimal Terminal Typography with direct self-talk questions -> FOR ME: 'Next 6 months lo nee future version ki em samadhanam chepthaav? Start today.'",
+  "COMPETITOR LESSON: Use binary contrast hooks on the cover: 'X kaadhu, Y cheyi' (Not X, do Y) to trigger instant validation.",
+  "COMPETITOR LESSON: Keep body slides to 3-4 bullet points maximum, written in ultra-short lines (under 5 words per line).",
+  "COMPETITOR LESSON: Every slide should deliver one clear standalone truth rather than long explanations.",
+  "HOT TOPIC idea (adapt in your own way): Overthinking vs Deep Thinking: Mental shift to stop stalling and start earning",
+  "HOT TOPIC idea (adapt in your own way): Why motivation fails you every month, but small daily momentum builds wealth",
+  "HOT TOPIC idea (adapt in your own way): 6 months reality check: Mid-year calendar breakdown to trigger action",
+  "HOT TOPIC idea (adapt in your own way): Respect vs Value: The psychology of why people only value you when you have resources",
+  "HOT TOPIC idea (adapt in your own way): Silent masculine discipline: Habits that separate builders from dreamers",
+  "HOT TOPIC idea (adapt in your own way): Subhashitam / Ancient Indian principles adapted for modern financial independence"
  ],
- "market_date": "2026-12-08",
+ "market_date": "2026-12-11",
  "layout_hint": [
-  "list-classic",
+  "list-center",
   "list-bottom",
-  "list-center"
+  "list-classic"
  ],
  "winner_formulas": [
   "title = number + mental reset/control action; slides = pain point hook, action solution, followed by benefit breakdown pairs",
