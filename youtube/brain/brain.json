@@ -522,7 +522,9 @@
    "music": "silent",
    "made_on": "2026-12-11",
    "folder": "youtube/posts/20261211-1022A",
-   "published": false
+   "published": true,
+   "buffer_id": "6b1b81c6661563a3c28457b8",
+   "published_at": "2026-12-11T10:23:28.257569+05:30"
   }
  ],
  "playbook": [],
