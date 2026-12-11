@@ -47,16 +47,16 @@
    "metrics": {
     "likes": 7.0,
     "comments": 0,
-    "views": 12680.0,
-    "reach": 12680.0
+    "views": 12807.0,
+    "reach": 12807.0
    },
-   "age_hours": 66,
+   "age_hours": 85,
    "powers": {
-    "reach": 1.0,
-    "value": 1.0
+    "reach": 1.82,
+    "value": 0.42
    },
-   "viral_score": 1.0,
-   "hook_score": 1.0
+   "viral_score": 1.281,
+   "hook_score": 1.119
   },
   {
    "id": "20261209-1621A",
@@ -109,12 +109,18 @@
    "published_at": "2026-12-09T16:23:25.854266+05:30",
    "video_id": "AycnyuMqNhY",
    "metrics": {
-    "likes": 18.0,
+    "likes": 22.0,
     "comments": 0,
-    "views": 10970.0,
-    "reach": 10970.0
+    "views": 16571.0,
+    "reach": 16571.0
    },
-   "age_hours": 42
+   "age_hours": 61,
+   "powers": {
+    "reach": 2.36,
+    "value": 1.01
+   },
+   "viral_score": 1.839,
+   "hook_score": 1.684
   },
   {
    "id": "20261209-1704A",
@@ -167,12 +173,18 @@
    "published_at": "2026-12-09T17:05:44.767858+05:30",
    "video_id": "Xpnsoimwz7s",
    "metrics": {
-    "likes": 2.0,
+    "likes": 4.0,
     "comments": 0,
-    "views": 3694.0,
-    "reach": 3694.0
+    "views": 5153.0,
+    "reach": 5153.0
    },
-   "age_hours": 41
+   "age_hours": 60,
+   "powers": {
+    "reach": 0.73,
+    "value": 0.59
+   },
+   "viral_score": 0.678,
+   "hook_score": 0.662
   },
   {
    "id": "20261209-1708A",
@@ -225,12 +237,18 @@
    "published_at": "2026-12-09T17:10:32.094260+05:30",
    "video_id": "XFraiDGckMg",
    "metrics": {
-    "likes": 11.0,
+    "likes": 15.0,
     "comments": 1.0,
-    "views": 4400.0,
-    "reach": 4400.0
+    "views": 7034.0,
+    "reach": 7034.0
    },
-   "age_hours": 41
+   "age_hours": 60,
+   "powers": {
+    "reach": 1.0,
+    "value": 1.63
+   },
+   "viral_score": 1.241,
+   "hook_score": 1.313
   },
   {
    "id": "20261209-1832A",
@@ -339,13 +357,19 @@
    "buffer_id": "6b19c95274b9be563c30c79b",
    "published_at": "2026-12-10T03:04:11.374470+05:30",
    "metrics": {
-    "likes": 0,
+    "likes": 2.0,
     "comments": 0,
-    "views": 414.0,
-    "reach": 414.0
+    "views": 1525.0,
+    "reach": 1525.0
    },
-   "age_hours": 31,
-   "video_id": "BSkVGe-2a8g"
+   "age_hours": 50,
+   "video_id": "BSkVGe-2a8g",
+   "powers": {
+    "reach": 0.22,
+    "value": 1.0
+   },
+   "viral_score": 0.518,
+   "hook_score": 0.608
   },
   {
    "id": "20261210-0856B",
@@ -407,7 +431,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 25
+   "age_hours": 44
   },
   {
    "id": "20261211-0449A",
@@ -465,12 +489,12 @@
    "published_at": "2026-12-11T04:53:22.719356+05:30",
    "video_id": "o8Um1J1sJF0",
    "metrics": {
-    "likes": 0,
+    "likes": 3.0,
     "comments": 0,
-    "views": 0,
-    "reach": 0
+    "views": 2515.0,
+    "reach": 2515.0
    },
-   "age_hours": 5
+   "age_hours": 24
   },
   {
    "id": "20261211-1022A",
@@ -524,13 +548,86 @@
    "folder": "youtube/posts/20261211-1022A",
    "published": true,
    "buffer_id": "6b1b81c6661563a3c28457b8",
-   "published_at": "2026-12-11T10:23:28.257569+05:30"
+   "published_at": "2026-12-11T10:23:28.257569+05:30",
+   "video_id": "BkcZUIKXiHQ",
+   "metrics": {
+    "likes": 27.0,
+    "comments": 0,
+    "views": 7885.0,
+    "reach": 7885.0
+   },
+   "age_hours": 19
+  },
+  {
+   "id": "20261212-0520A",
+   "reel": "A",
+   "topic": "December year end ki appulu teeralante em cheyali ani alochinche AP youth kosam elders cheppe 4 lucky money habits.",
+   "title": "జీతం రాగానే ఈ **3 తప్పులు** అసలు చేయకండి",
+   "points": [
+    "జీతం రాగానే మొదటి ప్రాధాన్యత సేవింగ్స్ కే ఇవ్వండి",
+    "అవసరం లేని ఆన్‌లైన్ షాపింగ్ వెంటనే ఆపేయండి",
+    "క్రెడిట్ కార్డ్ వాడకం వీలైనంత వరకు తగ్గించండి",
+    "ప్రతి రోజు ఖర్చులను ఒక నోట్ బుక్ లో రాయండి",
+    "అప్పులు తీర్చే ప్రణాళిక ముందే సిద్ధం చేసుకోండి",
+    "ఈ క్రమశిక్షణ ఉంటే ఆర్థిక ఇబ్బందులు తొలగిపోతాయి",
+    "కొత్త సంవత్సరం అప్పుల్లేకుండా మొదలు పెట్టండి"
+   ],
+   "yt_title": "ఖర్చులు తగ్기 అప్పులు తీరాలంటే ఈ నియమం పాటించండి #shorts",
+   "description": "సంవత్సరాంతంలో అప్పుల బాధ నుండి బయటపడటానికి మన పెద్దలు ఆచరించే మంచి పద్ధతులు. ఈ వీడియో అందరికీ షేర్ చేయండి.\n\nమరిన్ని మంచి విషయాల కోసం సబ్స్క్రైబ్ చేసుకోండి.\n\n#shorts #telugu #budgetplanningtelugu #savingmoneytelugu #financialdiscipline",
+   "tags": [
+    "budget planning telugu",
+    "saving money telugu",
+    "financial discipline",
+    "telugu shorts",
+    "money management",
+    "nextversion telugu",
+    "telugu podcast",
+    "telugu one originals",
+    "telugu channel",
+    "think telugu podcast",
+    "telugu",
+    "తెలుగు"
+   ],
+   "labels": {
+    "niche": "beliefs_traits",
+    "format": "signs_beliefs",
+    "look": "torn_dark",
+    "accent": "#2E7D32",
+    "title_style": "benefit + number (₹ / నెలకి / 7 ఉచిత)",
+    "photos": "2",
+    "hook_type": "shock",
+    "title_len": "long (9-12 words)",
+    "has_number": "yes",
+    "is_question": "no"
+   },
+   "why": {
+    "why_niche": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_title_len": "testing (new idea)",
+    "why_photos": "testing (new idea)",
+    "why_format": "testing (new idea)",
+    "why_look": "testing (new idea)"
+   },
+   "music": "calm4.mp3",
+   "made_on": "2026-12-12",
+   "folder": "youtube/posts/20261212-0520A",
+   "published": false
   }
  ],
- "playbook": [],
+ "playbook": [
+  "NICHE: Focus heavily on psychology-based content as it averages the highest viral score of 1.20 compared to money growth.",
+  "HOOK: Use 'truth' or 'curiosity' hook types rather than questions, since non-question hooks perform significantly better (1.45 vs 0.60).",
+  "CONTENT: Include explicit numbers in titles when possible, as numeric titles achieved the highest single performance (1.84 viral score).",
+  "AVOID: Avoid using question-based titles and question-answer formats as they correlate with the lowest average viral scores (0.60 and 0.52).",
+  "NICHE: Keep money growth topics targeted and punchy, avoiding lengthy explanations to prevent lower value generation.",
+  "HOOK: Ensure short (3-4 words) or long (7-8 words) title lengths are used, as both outperform medium-length titles in current data.",
+  "CONTENT: Utilize 2 photos for higher value and engagement generation (1.63 value score) when the niche allows.",
+  "AVOID: Do not use the classic format or question-answer structures which yielded weak 0.52 viral averages.",
+  "HOOK: Start titles with shocking facts or 'nobody tells you' phrasing to maximize initial reach (1.84 and 1.28 viral scores)."
+ ],
  "baseline": {
-  "reach": 12680.0,
-  "value": 0.552
+  "reach": 7034.0,
+  "value": 1.311
  },
  "last_report": "",
  "used_photos": [
@@ -546,10 +643,19 @@
   "us9SyDYToXxYM",
   "uspmh59E-UdjU",
   "usJti4qmngvZQ",
-  "us10wiineWd_s"
+  "us10wiineWd_s",
+  "us_rkniCPkjoY",
+  "us5f1RsK-pyZQ"
  ],
  "active_powers": [
   "reach",
   "value"
- ]
+ ],
+ "winner_formulas": [
+  "Number + Psychology Niche + Short Title + Truth Hook + 1 Photo",
+  "Shock Fact + Long Title + Truth Hook + 1 Photo",
+  "Curiosity Hook + Medium Title + 2 Photos + Psychology Niche"
+ ],
+ "insight": "Data indicates that psychology topics combined with non-question, truth-based hooks and explicit numbers drive the highest reach and viral success on Telugu shorts. Titles that are either very short (3-4 words) or long (7-8 words) outperform medium-length alternatives.",
+ "learned_on": "2026-12-12"
 }
