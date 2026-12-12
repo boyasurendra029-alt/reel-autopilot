@@ -675,13 +675,13 @@
    "age_hours": 108,
    "reach_24h": 642,
    "powers": {
-    "reach": 1.14,
-    "spread": 0.67,
-    "value": 0.67,
-    "follow": 1.31,
+    "reach": 1.04,
+    "spread": 0.49,
+    "value": 0.41,
+    "follow": 1.33,
     "sales": 0.0
    },
-   "viral_score": 0.874
+   "viral_score": 0.714
   },
   {
    "id": "20261207-1936A",
@@ -768,13 +768,13 @@
    "age_hours": 99,
    "reach_24h": 550,
    "powers": {
-    "reach": 2.16,
-    "spread": 3.17,
-    "value": 1.72,
-    "follow": 0.69,
+    "reach": 2.06,
+    "spread": 1.72,
+    "value": 1.2,
+    "follow": 0.67,
     "sales": 0.0
    },
-   "viral_score": 2.185
+   "viral_score": 1.56
   },
   {
    "id": "20261208-1002A",
@@ -851,13 +851,13 @@
    },
    "age_hours": 84,
    "powers": {
-    "reach": 0.86,
-    "spread": 1.33,
-    "value": 1.33,
-    "follow": 1.74,
+    "reach": 0.79,
+    "spread": 0.64,
+    "value": 0.94,
+    "follow": 1.73,
     "sales": 0.0
    },
-   "viral_score": 1.231
+   "viral_score": 0.886
   },
   {
    "id": "20261208-2020A",
@@ -945,13 +945,13 @@
    },
    "age_hours": 74,
    "powers": {
-    "reach": 0.59,
+    "reach": 0.56,
     "spread": 0.0,
-    "value": 0.65,
+    "value": 0.39,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.371
+   "viral_score": 0.282
   },
   {
    "id": "20261209-0653A",
@@ -1038,7 +1038,15 @@
     "source": "buffer"
    },
    "age_hours": 63,
-   "reach_24h": 1193
+   "reach_24h": 1193,
+   "powers": {
+    "reach": 2.1,
+    "spread": 1.36,
+    "value": 1.17,
+    "follow": 0.0,
+    "sales": 0.0
+   },
+   "viral_score": 1.391
   },
   {
    "id": "20261209-2245A",
@@ -1125,7 +1133,15 @@
     "source": "buffer"
    },
    "age_hours": 48,
-   "reach_24h": 355
+   "reach_24h": 355,
+   "powers": {
+    "reach": 0.96,
+    "spread": 1.75,
+    "value": 1.06,
+    "follow": 1.43,
+    "sales": 0.0
+   },
+   "viral_score": 1.273
   },
   {
    "id": "20261210-1122A",
@@ -1277,22 +1293,92 @@
     "source": "public (Apify)"
    },
    "age_hours": 9
+  },
+  {
+   "id": "20261212-1317A",
+   "reel": "A",
+   "topic": "4 morning control habits: Lechina first 30 minutes lo brain fog eliminate chese simple steps.",
+   "title": "4 morning triggers: Morning mood ela control cheyali?",
+   "slides_text": [
+    "4 morning triggers: Morning mood ela control cheyali?",
+    "alarm mogagane overthinking, ",
+    "phone dooram pettu.",
+    "Fragmented sleep tho vache **grogginess** undadhu",
+    "Brain ki direct **commitment signal** velthadhi",
+    "Time waste stress **completely reduce** avthadhi",
+    "Self trust and **willpower strong** avthadhi",
+    "Day motham **proactive mindset** maintain avthadhi",
+    "social media thochisthe,",
+    "glass water sip cheyyi.",
+    "Cheap dopamine trap nunchi **mind safe**",
+    "Metabolism restart ayyi **energy boost** vasthadhi",
+    "Brain cells ki **instant fuel** dhorukuthadhi",
+    "Tired feeling fast ga **flush out** avthadhi",
+    "Phone addiction loop **easily break** avthadhi",
+    "day gurinchi tension vasthe,",
+    "top three tasks raayi.",
+    "Cluttered thoughts motham **paper meedhaki** vasthayi",
+    "Overthinking trap nunchi **clarity gain** avthadhi",
+    "Day priorities **crystal clear** ga thelusthayi",
+    "Unnecessary mental stress **instantly cut** avthadhi",
+    "Work execution **super fast** start avthadhi",
+    "lechi silent ga kurchunte,",
+    "fast pace walk cheyyi.",
+    "Heart rate balance ayyi **blood pump** avthadhi",
+    "Lazy muscles lo **active energy** generate avthadhi",
+    "Morning brain fog **minutes lo** pothadhi",
+    "Creative ideas and **solutions trigger** avthayi",
+    "Focus state **automatic activate** avthadhi"
+   ],
+   "bridge": null,
+   "cta": null,
+   "caption": "Alarm kottagane snooze cheyyadam kaadhu, mindset ni alert cheyyi.\nSmall morning steps give massive long-term clarity.\nPost ni save cheskondi, mee close friend ki share cheyyandi.\n\n📤 Nee friend ki idi kachitanga kavali — share cheyyi.\n\n#telugufocus #nextversiontelugu #morninghabits #disciplineovermotivation #clarity",
+   "labels": {
+    "format": "pairs",
+    "layout": "pairs-split",
+    "topic_category": "focus, productivity and morning routine",
+    "title_style": "number + control (4 M's ela control cheyali?)",
+    "hook_type": "pain",
+    "engage": "share"
+   },
+   "slides": [
+    "slide01.jpg",
+    "slide02.jpg",
+    "slide03.jpg",
+    "slide04.jpg",
+    "slide05.jpg",
+    "slide06.jpg",
+    "slide07.jpg",
+    "slide08.jpg",
+    "slide09.jpg"
+   ],
+   "why": {
+    "why_topic": "testing (new idea)",
+    "why_format": "proven winner",
+    "why_title": "testing (new idea)",
+    "why_layout": "testing (new idea)",
+    "why_engage": "testing (new idea)"
+   },
+   "made_on": "2026-12-12",
+   "folder": "carousel/posts/20261212-1317A",
+   "published": false
   }
  ],
  "playbook": [
-  "HOOK: Use pain and curiosity-driven titles addressing mental resets, overthinking, and daily habits to maximize reach and shares.",
-  "CONTENT: Adopt the 'pairs' format layout for mental habit topics to increase viral potential through relatable problem-solution pairings.",
-  "CONTENT: Structure money mindset and practical saving topics using clean list formats with actionable numeric steps to drive higher follower conversion.",
-  "CONTENT: Focus core topics around daily mood energy fixes and phone addiction management as they capture audience attention effectively.",
-  "CONTENT: Keep the hook straightforward by addressing immediate emotional traps or negative mental loops directly in Telugu.",
-  "AVOID: Avoid using complex, disconnected layouts that lower reach and drop engagement metrics to near zero.",
+  "HOOK: Use pain and curiosity-driven hooks addressing overthinking, emotional stress, and daily mental resets to maximize reach.",
+  "CONTENT: Adopt the 'pairs' format layout for mental habit and self-control topics to boost viral performance.",
+  "CONTENT: Structure money mindset and practical saving topics using clean list formats with actionable numeric steps to drive follower growth.",
+  "CONTENT: Focus core topics around daily mood energy fixes, lifestyle changes, and phone addiction management.",
+  "CONTENT: Frame topics around relatable emotional traps and immediate mental loops directly in Telugu.",
+  "SALES: Focus engagement triggers on high-impact calls-to-action like saves and shares for maximum viral momentum.",
+  "AVOID: Avoid using complex or disconnected layouts that lower reach and drop engagement metrics to near zero.",
   "AVOID: Avoid low-impact formatting choices on time-wasting topics that fail to generate meaningful shares or saves."
  ],
  "baseline": {
-  "reach": 708.0,
-  "spread": 3.707,
-  "value": 14.829,
-  "follow": 0.945
+  "reach": 827.0,
+  "spread": 7.177,
+  "value": 22.574,
+  "follow": 0.878
  },
  "last_report": "2026-12-06",
  "used_photos": [
@@ -1446,7 +1532,20 @@
   "usJLygJyPIPWY",
   "usPHSaxM3KQsU",
   "usHcTm6GHqiXA",
-  "usocweOoIgPy4"
+  "usocweOoIgPy4",
+  "usEh4mdTd8jrY",
+  "us_9PGe4xgRZQ",
+  "uszjuJ3SM47Cw",
+  "usbzlHMrwftrg",
+  "uscQyz17Gbqu4",
+  "us35YkonDwBiA",
+  "usgH4eWHdXwbE",
+  "usVEZU2aCrnDM",
+  "usK9YAQX4R2K4",
+  "us3Xz0I-BisfA",
+  "us3Uvq2xxdlDg",
+  "usG8rv5dpt4Po",
+  "us--4wlp3Js4Q"
  ],
  "market_rules": [
   "FORMAT BLUEPRINT (words + structure only): hook=Audience identifier + mandatory lesson ('Prathi purushudu nerchukovalsina vishayalu'); points=1 action statement per slide (e.g., 'Fight cheyadam nerchukondi', 'Pusthakalu chadavandi'); flow=Cover: Epic conflict graphic + masculine hook -> Slide 2: Action rule 1 -> Slide 3: Action rule 2 -> Slide 4: Action rule 3; why=Taps into the masculine urge for respect, strength, and duty, compelling an instant swipe.; REBUILD: write your own Telugu version",
@@ -1475,10 +1574,10 @@
   "list-classic"
  ],
  "winner_formulas": [
-  "title = number + mental reset/control action; slides = pain point hook, action solution, followed by benefit breakdown pairs",
-  "title = nobody tells you / hidden truth about money; slides = conceptual framework, practical rules, followed by automatic saving steps",
-  "title = relatable hard truth on time waste; slides = situational scroll habit, immediate physical correction, and clarity resolution"
+  "title = number + control; points = problem statement then psychological benefit",
+  "title = hard truth or better version statement; points = trigger situation then actionable habit",
+  "title = nobody tells you truth; points = sequential rules for money or life growth"
  ],
- "insight": "Data shows that pain-driven emotional hooks paired with actionable habit fixes (like phone distance rules) achieve the highest viral spread. Meanwhile, structural list formats targeted at practical financial steps excel at driving new follower conversions.",
- "learned_on": "2026-12-11"
+ "insight": "The data shows that pain-driven hooks paired with the 'pairs' format drive the highest reach and viral spread for mental habit topics. Meanwhile, list formats are more effective for structured financial topics, capturing solid follower growth despite lower baseline reach.",
+ "learned_on": "2026-12-12"
 }
