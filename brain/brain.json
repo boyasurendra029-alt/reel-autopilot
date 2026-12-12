@@ -445,12 +445,12 @@
    "age_hours": 115,
    "powers": {
     "reach": 1.0,
-    "spread": 0.78,
-    "value": 0.72,
+    "spread": 0.8,
+    "value": 0.8,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.678
+   "viral_score": 0.699
   },
   {
    "id": "20261208-0849A",
@@ -502,13 +502,13 @@
    },
    "age_hours": 109,
    "powers": {
-    "reach": 0.57,
-    "spread": 0.69,
-    "value": 0.69,
+    "reach": 0.59,
+    "spread": 0.68,
+    "value": 0.68,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.514
+   "viral_score": 0.515
   },
   {
    "id": "20261208-1019A",
@@ -562,13 +562,13 @@
    },
    "age_hours": 107,
    "powers": {
-    "reach": 1.58,
-    "spread": 1.66,
-    "value": 1.41,
+    "reach": 1.57,
+    "spread": 1.69,
+    "value": 1.48,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.251
+   "viral_score": 1.274
   },
   {
    "id": "20261209-0110A",
@@ -622,13 +622,13 @@
    },
    "age_hours": 92,
    "powers": {
-    "reach": 1.02,
-    "spread": 3.6,
-    "value": 2.44,
+    "reach": 1.05,
+    "spread": 3.92,
+    "value": 2.59,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.872
+   "viral_score": 2.009
   },
   {
    "id": "20261209-0601A",
@@ -683,13 +683,13 @@
    "age_hours": 87,
    "reach_24h": 1668,
    "powers": {
-    "reach": 0.65,
+    "reach": 0.66,
     "spread": 1.0,
     "value": 1.0,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.696
+   "viral_score": 0.699
   },
   {
    "id": "20261210-0409A",
@@ -741,7 +741,15 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 65
+   "age_hours": 65,
+   "powers": {
+    "reach": 1.95,
+    "spread": 2.94,
+    "value": 4.17,
+    "follow": 0.0,
+    "sales": 0.0
+   },
+   "viral_score": 2.298
   },
   {
    "id": "20261210-1023A",
@@ -794,7 +802,15 @@
     "source": "buffer"
    },
    "age_hours": 59,
-   "reach_24h": 1345
+   "reach_24h": 1345,
+   "powers": {
+    "reach": 0.53,
+    "spread": 0.5,
+    "value": 0.62,
+    "follow": 0.0,
+    "sales": 0.0
+   },
+   "viral_score": 0.434
   },
   {
    "id": "20261211-0558A",
@@ -1001,24 +1017,58 @@
     "source": "public (Apify)"
    },
    "age_hours": 9
+  },
+  {
+   "id": "20261213-0446A",
+   "reel": "A",
+   "topic": "Evvaru pilavakapoyina self-respect kosam anni functions ki velladam manese aa maturity.",
+   "title": "పిలవని చోటుకు వెళ్లడం **ఆపేసే** సమయం వచ్చింది",
+   "points": [
+    "ఎవరు పిలవకపోయినా సెల్ఫ్ రెస్పెక్ట్ వదిలేసి ప్రతీ ఫంక్షన్ కి వెళ్ళడం వెంటనే ఆపేయాలి.",
+    "మన విలువ ఎక్కడ ఉండదో అక్కడ అడుగుపెట్టకపోవడమే నిజమైన ఆత్మగౌరవం అని గుర్తించుకోవాలి.",
+    "ఎవరి కోసం మన టైమ్ వేస్ట్ చేసుకోకుండా మన ఎదుగుదల మీద మాత్రమే ఫోకస్ పెట్టాలి.",
+    "కొన్ని బంధాలు దూరమైనా పర్వాలేదు కానీ మన సెల్ఫ్ రెస్పెక్ట్ ఎప్పుడూ కాపాడుకోవాలి.",
+    "సమాజం ఏమనుకుంటుంది అనే దానికంటే మన మనశాంతే మనకు అన్నింటికంటే ముఖ్యం."
+   ],
+   "bridge": null,
+   "cta": null,
+   "caption": "సెల్ఫ్ రెస్పెక్ట్ ఇంపార్టెంట్ అనుకునేవాళ్ళు ఈ రీల్ ని కచ్చితంగా షేర్ చేయండి. సేవ్ చేసుకోండి.\n\n📤 మీ ఫ్రెండ్‌కి ఇది తప్పకుండా కావాలి — షేర్ చేయండి.\n\n#telugureels #selfrespect #telugumotivations #mindsetshift #lifequotes #nextversiontelugu",
+   "labels": {
+    "topic_category": "success psychology",
+    "title_style": "question",
+    "layout": "classic",
+    "pose": "serious",
+    "char_place": "top-right",
+    "char_size": "medium",
+    "engage": "share"
+   },
+   "music": "silent",
+   "why": {
+    "why_topic": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_layout": "testing (new idea)",
+    "why_engage": "testing (new idea)"
+   },
+   "made_on": "2026-12-13",
+   "folder": "posts/20261213-0446A",
+   "published": false
   }
  ],
  "playbook": [
-  "HOOK: Use emotional pain, societal pressure, and curiosity-driven hooks like 'సమాజం ఏమనుకుంటుందో' to maximize spread and value.",
-  "CONTENT: Frame topics around relatable struggles such as societal judgment and phone addiction to capture high share rates.",
-  "CONTENT: Keep layouts clean with statement-based formats to maintain strong readability for 5-second Telugu reels.",
-  "CONTENT: Address harsh life truths and personal growth directly to trigger high engagement and saves.",
-  "SALES: Focus engagement triggers on high-impact calls-to-action like saves and shares for maximum viral momentum.",
-  "AVOID: Avoid generic, low-impact titles that fail to provoke emotional or psychological tension in the viewer.",
-  "AVOID: Avoid overly complex point structures that slow down readability during fast 5-second video loops."
+  "HOOK: Use high-tension psychological triggers, societal pressure, and emotional pain points like 'సమాజం ఏమనుకుంటుందో' to drive massive shares and saves.",
+  "CONTENT: Focus core topics on success psychology, societal pressure, and phone addiction using clean, fast-reading Telugu text statements for 5-second loops.",
+  "CONTENT: Keep point structures direct and punchy to maintain maximum readability during fast-paced visual loops.",
+  "SALES: Drive high-impact interaction by pairing strong emotional lessons with clear save or share engagement prompts.",
+  "AVOID: Avoid generic, low-impact titles that fail to provoke immediate emotional tension or curiosity in the viewer.",
+  "AVOID: Avoid overly long or complex point text that slows down comprehension within the 5-second limit."
  ],
  "baseline": {
-  "reach": 2912,
-  "spread": 2.632,
-  "value": 5.263,
+  "reach": 2988,
+  "spread": 2.519,
+  "value": 5.038,
   "follow": 0.0
  },
- "last_report": "2026-12-06",
+ "last_report": "2026-12-13",
  "market_rules": [
   "FORMAT BLUEPRINT (words + structure only): hook=Audience identifier + mandatory lesson ('Prathi purushudu nerchukovalsina vishayalu'); points=1 action statement per slide (e.g., 'Fight cheyadam nerchukondi', 'Pusthakalu chadavandi'); flow=Cover: Epic conflict graphic + masculine hook -> Slide 2: Action rule 1 -> Slide 3: Action rule 2 -> Slide 4: Action rule 3; why=Taps into the masculine urge for respect, strength, and duty, compelling an instant swipe.; REBUILD: write your own Telugu version",
   "FORMAT BLUEPRINT (words + structure only): hook=Paradox / Contrast formula: '[Problem] kaadhu, [Solution] cheyi'; points=Numbered steps (1, 2) on subsequent slides with 4 short bullet points each; flow=Slide 1: Crisp contrast statement + emoticon -> Slide 2: Step 1 (Observe) with short bullets -> Slide 3: Step 2 (Question) with reflective questions; why=Extreme minimalism stops the feed scroll because it cuts out visual noise and promises fast clarity.; REBUILD: write your own Telugu version",
@@ -1043,10 +1093,10 @@
  "market_date": "2026-12-11",
  "layout_hint": [],
  "winner_formulas": [
-  "title = societal fear or harsh truth + striking consequence; points = problem breakdown followed by a liberating mindset shift",
-  "title = secret or hidden trap + modern lifestyle issue; points = behavioral observation followed by a direct wake-up call",
-  "title = emotional question or warning signs; points = daily struggle symptom followed by a long-term consequence warning"
+  "title = emotional pain or mistake warning + bold keyword; points = direct confrontation of a harsh life truth or bad habit across 5 fast steps",
+  "title = societal pressure paradox; points = breakdown of external judgments followed by a personal empowerment statement",
+  "title = secret or hidden trap revelation; points = exposure of daily time-wasting loops leading to an immediate call for self-correction"
  ],
- "insight": "Data shows that reels addressing deep societal pressure and phone addiction achieve the highest viral spread and saves. Titles tackling emotional fears and psychological traps outperform generic financial topics by driving significantly more shares.",
- "learned_on": "2026-12-12"
+ "insight": "Reels that tap into heavy societal pressure, personal mistakes, and psychological stress achieve the highest spread and save values. Keeping titles emotionally gripping and text points concise guarantees strong performance on fast 5-second loops.",
+ "learned_on": "2026-12-13"
 }
