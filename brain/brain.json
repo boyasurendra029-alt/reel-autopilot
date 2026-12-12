@@ -445,12 +445,12 @@
    "age_hours": 92,
    "powers": {
     "reach": 1.0,
-    "spread": 1.0,
-    "value": 1.0,
+    "spread": 0.78,
+    "value": 0.72,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.8
+   "viral_score": 0.678
   },
   {
    "id": "20261208-0849A",
@@ -502,13 +502,13 @@
    },
    "age_hours": 86,
    "powers": {
-    "reach": 0.55,
-    "spread": 0.61,
-    "value": 0.73,
+    "reach": 0.57,
+    "spread": 0.69,
+    "value": 0.69,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.493
+   "viral_score": 0.514
   },
   {
    "id": "20261208-1019A",
@@ -562,13 +562,13 @@
    },
    "age_hours": 84,
    "powers": {
-    "reach": 1.52,
-    "spread": 2.08,
-    "value": 2.17,
+    "reach": 1.58,
+    "spread": 1.66,
+    "value": 1.41,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.515
+   "viral_score": 1.251
   },
   {
    "id": "20261209-0110A",
@@ -620,7 +620,15 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 69
+   "age_hours": 69,
+   "powers": {
+    "reach": 1.02,
+    "spread": 3.6,
+    "value": 2.44,
+    "follow": 0.0,
+    "sales": 0.0
+   },
+   "viral_score": 1.872
   },
   {
    "id": "20261209-0601A",
@@ -673,7 +681,15 @@
     "source": "buffer"
    },
    "age_hours": 64,
-   "reach_24h": 1668
+   "reach_24h": 1668,
+   "powers": {
+    "reach": 0.65,
+    "spread": 1.0,
+    "value": 1.0,
+    "follow": 0.0,
+    "sales": 0.0
+   },
+   "viral_score": 0.696
   },
   {
    "id": "20261210-0409A",
@@ -879,13 +895,56 @@
     "source": "public (Apify)"
    },
    "age_hours": 10
+  },
+  {
+   "id": "20261212-0611A",
+   "reel": "A",
+   "topic": "Evado na gurinchi tappuga matladadu ani telisina tarvata, silent ga success ayyi vallaki evvaro chupinchali anukune aa fire.",
+   "title": "ఎవడో నీ **గూర్చి** తప్పుగా మాట్లాడితే...",
+   "points": [
+    "మాటలతో బదులు ఇవ్వడం ఆపేసి, నీ సక్సెస్ తోనే వాళ్ళ నోర్లు మూయಿಸు.",
+    "నిన్ను తక్కువ చేసిన వాళ్ళే రేపు నీ విజయం చూసి ఆశ్చర్యపోవాలి.",
+    "కోపం వచ్చినప్పుడు అరవడం కాదు, సైలెంట్ గా నీ పని నువ్వు చేసుకుంటూ పో.",
+    "ఎవరు ఏమనుకున్నా నీ గోల్స్ మీద ఫోకస్ పెట్టి ముందుకు వెళ్ళిపో.",
+    "నిన్ను నువ్వు నిరూపించుకోవడానికి ఎవరికీ వివరణ ఇవ్వాల్సిన అవసరం లేదు."
+   ],
+   "bridge": null,
+   "cta": null,
+   "caption": "నిన్ను తక్కువ చేసిన వాళ్ళకి నీ సక్సెస్ తోనే ఆన్సర్ ఇవ్వు. ఈ రీల్ నచ్చితే మీ ఫ్రెండ్స్ కి షేర్ చేయండి.\n\n📤 మీ ఫ్రెండ్‌కి ఇది తప్పకుండా కావాలి — షేర్ చేయండి.\n\n#telugureels #motivation #successmindset #telugumotivation #nextversiontelugu #inspirational",
+   "labels": {
+    "topic_category": "success psychology",
+    "title_style": "shock truth",
+    "layout": "classic",
+    "pose": "serious",
+    "char_place": "middle-left",
+    "char_size": "medium",
+    "engage": "share"
+   },
+   "music": "silent",
+   "why": {
+    "why_topic": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_layout": "testing (new idea)",
+    "why_engage": "testing (new idea)"
+   },
+   "made_on": "2026-12-12",
+   "folder": "posts/20261212-0611A",
+   "published": false
   }
  ],
- "playbook": [],
+ "playbook": [
+  "HOOK: Use emotional pain, societal pressure, and curiosity-driven hooks like 'సమాజం ఏమనుకుంటుందో' to maximize spread and value.",
+  "CONTENT: Frame topics around relatable struggles such as societal judgment and phone addiction to capture high share rates.",
+  "CONTENT: Keep layouts clean with statement-based formats to maintain strong readability for 5-second Telugu reels.",
+  "CONTENT: Address harsh life truths and personal growth directly to trigger high engagement and saves.",
+  "SALES: Focus engagement triggers on high-impact calls-to-action like saves and shares for maximum viral momentum.",
+  "AVOID: Avoid generic, low-impact titles that fail to provoke emotional or psychological tension in the viewer.",
+  "AVOID: Avoid overly complex point structures that slow down readability during fast 5-second video loops."
+ ],
  "baseline": {
-  "reach": 2855,
-  "spread": 2.102,
-  "value": 3.503,
+  "reach": 2912,
+  "spread": 2.632,
+  "value": 5.263,
   "follow": 0.0
  },
  "last_report": "2026-12-06",
@@ -911,5 +970,12 @@
   "HOT TOPIC idea (adapt in your own way): Subhashitam / Ancient Indian principles adapted for modern financial independence"
  ],
  "market_date": "2026-12-11",
- "layout_hint": []
+ "layout_hint": [],
+ "winner_formulas": [
+  "title = societal fear or harsh truth + striking consequence; points = problem breakdown followed by a liberating mindset shift",
+  "title = secret or hidden trap + modern lifestyle issue; points = behavioral observation followed by a direct wake-up call",
+  "title = emotional question or warning signs; points = daily struggle symptom followed by a long-term consequence warning"
+ ],
+ "insight": "Data shows that reels addressing deep societal pressure and phone addiction achieve the highest viral spread and saves. Titles tackling emotional fears and psychological traps outperform generic financial topics by driving significantly more shares.",
+ "learned_on": "2026-12-12"
 }
