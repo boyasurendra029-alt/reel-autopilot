@@ -50,13 +50,13 @@
     "views": 12807.0,
     "reach": 12807.0
    },
-   "age_hours": 85,
+   "age_hours": 91,
    "powers": {
-    "reach": 1.82,
-    "value": 0.42
+    "reach": 2.1,
+    "value": 0.52
    },
-   "viral_score": 1.281,
-   "hook_score": 1.119
+   "viral_score": 1.495,
+   "hook_score": 1.313
   },
   {
    "id": "20261209-1621A",
@@ -114,13 +114,13 @@
     "views": 16571.0,
     "reach": 16571.0
    },
-   "age_hours": 61,
+   "age_hours": 67,
    "powers": {
-    "reach": 2.36,
-    "value": 1.01
+    "reach": 2.72,
+    "value": 1.27
    },
-   "viral_score": 1.839,
-   "hook_score": 1.684
+   "viral_score": 2.163,
+   "hook_score": 1.996
   },
   {
    "id": "20261209-1704A",
@@ -178,13 +178,13 @@
     "views": 5153.0,
     "reach": 5153.0
    },
-   "age_hours": 60,
+   "age_hours": 66,
    "powers": {
-    "reach": 0.73,
-    "value": 0.59
+    "reach": 0.85,
+    "value": 0.74
    },
-   "viral_score": 0.678,
-   "hook_score": 0.662
+   "viral_score": 0.806,
+   "hook_score": 0.795
   },
   {
    "id": "20261209-1708A",
@@ -242,13 +242,13 @@
     "views": 7034.0,
     "reach": 7034.0
    },
-   "age_hours": 60,
+   "age_hours": 66,
    "powers": {
-    "reach": 1.0,
-    "value": 1.63
+    "reach": 1.15,
+    "value": 2.04
    },
-   "viral_score": 1.241,
-   "hook_score": 1.313
+   "viral_score": 1.496,
+   "hook_score": 1.599
   },
   {
    "id": "20261209-1832A",
@@ -362,14 +362,14 @@
     "views": 1525.0,
     "reach": 1525.0
    },
-   "age_hours": 50,
+   "age_hours": 56,
    "video_id": "BSkVGe-2a8g",
    "powers": {
-    "reach": 0.22,
-    "value": 1.0
+    "reach": 0.25,
+    "value": 1.26
    },
-   "viral_score": 0.518,
-   "hook_score": 0.608
+   "viral_score": 0.637,
+   "hook_score": 0.753
   },
   {
    "id": "20261210-0856B",
@@ -431,7 +431,13 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 44
+   "age_hours": 51,
+   "powers": {
+    "reach": 0.0,
+    "value": 0.0
+   },
+   "viral_score": 0.0,
+   "hook_score": 0.0
   },
   {
    "id": "20261211-0449A",
@@ -494,7 +500,7 @@
     "views": 2515.0,
     "reach": 2515.0
    },
-   "age_hours": 24
+   "age_hours": 31
   },
   {
    "id": "20261211-1022A",
@@ -556,7 +562,7 @@
     "views": 7885.0,
     "reach": 7885.0
    },
-   "age_hours": 19
+   "age_hours": 25
   },
   {
    "id": "20261212-0520A",
@@ -613,7 +619,71 @@
    "folder": "youtube/posts/20261212-0520A",
    "published": true,
    "buffer_id": "6b1c8d1e6424bceeb2e86b1e",
-   "published_at": "2026-12-12T05:24:08.396200+05:30"
+   "published_at": "2026-12-12T05:24:08.396200+05:30",
+   "video_id": "Wyy2WtraZjQ",
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "reach": 0
+   },
+   "age_hours": 6
+  },
+  {
+   "id": "20261212-1130B",
+   "reel": "B",
+   "topic": "Number + Psychology Niche + Short Title + Truth Hook + 1 Photo: 1 business ideas telugu 2026 lo intlo nunchi start chesi monthly 50k sampadinchocchu - Cost: 10k, Time: 3 hours daily, Profit: 40k, Steps: product select cheyandi, social media lo post cheyandi, orders pack cheyandi, courier pampandi.",
+   "title": "ఎవరూ చెప్పని సీక్రెట్: 4 గంటల్లో **₹45,000 సంపాదన**",
+   "points": [
+    "కస్టమ్ కప్ కేక్స్ తయారీ బిజినెస్",
+    "ప్రారంభ పెట్టుబడి పదిహేను వేలు అంచనా",
+    "రోజుకు నాలుగు గంటలు పని చేయాలి",
+    "నెలవారీ లాభం నలభై ఐదు వేలు అంచనా",
+    "సోషల్ మీడియాలో ఫోటోలు పోస్ట్ చేయాలి",
+    "పుట్టినరోజు వేడుకలకు ఆర్డర్లు తీసుకోవాలి",
+    "సకాలంలో కస్టమర్లకు డెలివరీ అందించాలి"
+   ],
+   "yt_title": "తక్కువ పెట్టుబడితో ఇంట్లోనే చేసే బిజినెస్ #shorts",
+   "description": "తక్కువ పెట్టుబడితో మంచి లాభాలు వచ్చే వ్యాపార మార్గం. అందరితో షేర్ చేయండి మరియు సబ్స్క్రైబ్ చేయండి.\n\n#shorts #telugu #businessideastelugu #homemadefoods #incomeideas",
+   "tags": [
+    "business ideas telugu",
+    "home made foods",
+    "income ideas",
+    "telugu vlogs",
+    "business updates",
+    "startup ideas",
+    "business ideas telugu 2026",
+    "business ideas telugu latest",
+    "business ideas telugu for women",
+    "business ideas telugu village",
+    "telugu",
+    "telugu shorts",
+    "తెలుగు"
+   ],
+   "labels": {
+    "niche": "business_ideas",
+    "format": "business_numbers",
+    "look": "torn_yellow",
+    "accent": "#1565C0",
+    "title_style": "problems after / if you...",
+    "photos": "1",
+    "hook_type": "number",
+    "title_len": "long (9-12 words)",
+    "has_number": "yes",
+    "is_question": "no"
+   },
+   "why": {
+    "why_niche": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_title_len": "testing (new idea)",
+    "why_photos": "proven winner",
+    "why_format": "testing (new idea)",
+    "why_look": "testing (new idea)"
+   },
+   "music": "calm5.mp3",
+   "made_on": "2026-12-12",
+   "folder": "youtube/posts/20261212-1130B",
+   "published": false
   }
  ],
  "playbook": [
@@ -628,8 +698,8 @@
   "HOOK: Start titles with shocking facts or 'nobody tells you' phrasing to maximize initial reach (1.84 and 1.28 viral scores)."
  ],
  "baseline": {
-  "reach": 7034.0,
-  "value": 1.311
+  "reach": 6093.5,
+  "value": 1.044
  },
  "last_report": "",
  "used_photos": [
@@ -647,7 +717,8 @@
   "usJti4qmngvZQ",
   "us10wiineWd_s",
   "us_rkniCPkjoY",
-  "us5f1RsK-pyZQ"
+  "us5f1RsK-pyZQ",
+  "us5wZWe1FAdRU"
  ],
  "active_powers": [
   "reach",
