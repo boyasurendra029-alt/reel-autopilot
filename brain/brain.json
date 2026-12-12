@@ -932,6 +932,41 @@
    "published": true,
    "buffer_id": "6b1c987b669944ad5fa737d9",
    "published_at": "2026-12-12T06:12:45.815687+05:30"
+  },
+  {
+   "id": "20261212-1224A",
+   "reel": "A",
+   "topic": "Ma friends andariki promotions ochinappudu, nenu inka ade desk daggara kurchuni unnanu kada ani vache badha.",
+   "title": "ఫ్రెండ్స్ కి ప్రమోషన్స్, నీకు మాత్రం **అదే డెస్క్**.",
+   "points": [
+    "పది మందిలో నీ విలువ పెరగాలంటే కేవలం కష్టపడటం సరిపోదు, నీకంటూ ఒక ప్రత్యేకమైన దారి ఉండాలి.",
+    "రోజులు గడిచిపోతున్నాయి కానీ నీ జీవితం మాత్రం ఒక్క అడుగు కూడా ముందుకు పడట్లేదనే నిజం ఎప్పుడైనా గమనించావా?",
+    "ఇతరుల సక్సెస్ చూసి కుమిలిపోవడం మానేసి, నీ ఆర్థిక పరిస్థితిని మార్చుకోవడానికి అసలు సిసలైన ప్రణాళిక వేయి.",
+    "సమాజంలో నీకు గౌరవం రావాలంటే మాటలు కాదు, నీ బ్యాంక్ బ్యాలెన్స్ మరియు నీ శక్తి సామర్థ్యాలే మాట్లాడాలి.",
+    "ఇప్పటివరకు నీ సమయం అంతా వేరేవాళ్ళ కలల కోసం ఖర్చుపెట్టావు, ఇకనైనా నీ సొంత భవిష్యత్తు కోసం ఆలోచించు."
+   ],
+   "bridge": null,
+   "cta": null,
+   "caption": "ఇలాంటి బాధ ప్రతీ మధ్యతరగతి యువతకి అనుభవమే. ఈ రీల్ ని మీ ఫ్రెండ్స్ కి షేర్ చేయండి.\n\n➕ రోజుకో 'నెక్స్ట్ వెర్షన్' కోసం @nextversion_telugu ని ఫాలో అవ్వండి.\n\n#NextVersionTelugu #TeluguReels #LifeTruths #MotivationTelugu #CareerGrowth #TeluguYouth",
+   "labels": {
+    "topic_category": "fear of future and staying stuck",
+    "title_style": "rich vs poor comparison",
+    "layout": "classic",
+    "pose": "sad",
+    "char_place": "middle-right",
+    "char_size": "small",
+    "engage": "follow"
+   },
+   "music": "silent",
+   "why": {
+    "why_topic": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_layout": "testing (new idea)",
+    "why_engage": "testing (new idea)"
+   },
+   "made_on": "2026-12-12",
+   "folder": "posts/20261212-1224A",
+   "published": false
   }
  ],
  "playbook": [
