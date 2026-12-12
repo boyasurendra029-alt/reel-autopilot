@@ -661,9 +661,9 @@
    "ig_code": "DgonT1XEXJh",
    "ig_url": "https://www.instagram.com/p/DgonT1XEXJh/",
    "metrics": {
-    "reach": 857,
-    "views": 2098,
-    "likes": 12,
+    "reach": 895,
+    "views": 2170,
+    "likes": 13,
     "comments": 0,
     "shares": 3,
     "saved": 8,
@@ -672,7 +672,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 108,
+   "age_hours": 131,
    "reach_24h": 642,
    "powers": {
     "reach": 1.04,
@@ -754,18 +754,18 @@
    "ig_code": "DgpnJDwFnvN",
    "ig_url": "https://www.instagram.com/p/DgpnJDwFnvN/",
    "metrics": {
-    "reach": 1700,
-    "views": 3571,
-    "likes": 23,
+    "reach": 1910,
+    "views": 3905,
+    "likes": 27,
     "comments": 0,
-    "shares": 21,
-    "saved": 46,
-    "follows": 1,
+    "shares": 28,
+    "saved": 55,
+    "follows": 2,
     "avg_watch_sec": 0,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 99,
+   "age_hours": 122,
    "reach_24h": 550,
    "powers": {
     "reach": 2.06,
@@ -838,8 +838,8 @@
    "ig_code": "DgrKCiPlZps",
    "ig_url": "https://www.instagram.com/p/DgrKCiPlZps/",
    "metrics": {
-    "reach": 657,
-    "views": 1538,
+    "reach": 683,
+    "views": 1600,
     "likes": 6,
     "comments": 0,
     "shares": 3,
@@ -849,7 +849,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 84,
+   "age_hours": 107,
    "powers": {
     "reach": 0.79,
     "spread": 0.64,
@@ -932,9 +932,9 @@
    "ig_code": "DgsRcqzIPzZ",
    "ig_url": "https://www.instagram.com/p/DgsRcqzIPzZ/",
    "metrics": {
-    "reach": 459,
-    "views": 1192,
-    "likes": 5,
+    "reach": 484,
+    "views": 1263,
+    "likes": 6,
     "comments": 0,
     "shares": 0,
     "saved": 4,
@@ -943,7 +943,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 74,
+   "age_hours": 97,
    "powers": {
     "reach": 0.56,
     "spread": 0.0,
@@ -1026,18 +1026,18 @@
    "ig_code": "DgtZN7biS2o",
    "ig_url": "https://www.instagram.com/p/DgtZN7biS2o/",
    "metrics": {
-    "reach": 1737,
-    "views": 3662,
-    "likes": 23,
+    "reach": 1895,
+    "views": 3973,
+    "likes": 28,
     "comments": 0,
     "shares": 17,
-    "saved": 46,
-    "follows": 0,
+    "saved": 52,
+    "follows": 1,
     "avg_watch_sec": 0,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 63,
+   "age_hours": 86,
    "reach_24h": 1193,
    "powers": {
     "reach": 2.1,
@@ -1121,18 +1121,18 @@
    "ig_code": "DgvGteeFNc4",
    "ig_url": "https://www.instagram.com/p/DgvGteeFNc4/",
    "metrics": {
-    "reach": 797,
-    "views": 1749,
-    "likes": 12,
+    "reach": 955,
+    "views": 2079,
+    "likes": 18,
     "comments": 0,
-    "shares": 10,
-    "saved": 19,
+    "shares": 13,
+    "saved": 26,
     "follows": 1,
     "avg_watch_sec": 0,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 48,
+   "age_hours": 70,
    "reach_24h": 355,
    "powers": {
     "reach": 0.96,
@@ -1207,18 +1207,18 @@
    "ig_code": "Dgwcz2wEZjq",
    "ig_url": "https://www.instagram.com/p/Dgwcz2wEZjq/",
    "metrics": {
-    "reach": 314,
-    "views": 829,
+    "reach": 384,
+    "views": 1005,
     "likes": 5,
     "comments": 0,
     "shares": 2,
-    "saved": 6,
+    "saved": 8,
     "follows": 0,
     "avg_watch_sec": 0,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 35,
+   "age_hours": 58,
    "reach_24h": 314
   },
   {
@@ -1285,14 +1285,19 @@
    "ig_code": "DgzOWulEXEX",
    "ig_url": "https://www.instagram.com/p/DgzOWulEXEX/",
    "metrics": {
-    "reach": 5,
-    "views": 0,
+    "reach": 305,
+    "views": 794,
     "likes": 5,
     "comments": 0,
+    "shares": 1,
+    "saved": 3,
+    "follows": 0,
+    "avg_watch_sec": 0,
     "keyword_comments": 0,
-    "source": "public (Apify)"
+    "source": "buffer"
    },
-   "age_hours": 9
+   "age_hours": 32,
+   "reach_24h": 305
   },
   {
    "id": "20261212-1317A",
@@ -1363,7 +1368,8 @@
    "folder": "carousel/posts/20261212-1317A",
    "published": true,
    "buffer_id": "6b1cfce56424bceeb2046f63",
-   "published_at": "2026-12-12T13:21:02.610064+05:30"
+   "published_at": "2026-12-12T13:21:02.610064+05:30",
+   "buffer_error": "Please update the media URL to be publicly accessible before retrying the post."
   }
  ],
  "playbook": [
