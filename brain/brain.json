@@ -1054,6 +1054,41 @@
    "published": true,
    "buffer_id": "6b1dd5f774fb1334091cefae",
    "published_at": "2026-12-13T04:47:22.205209+05:30"
+  },
+  {
+   "id": "20261213-1100A",
+   "reel": "A",
+   "topic": "Company kosam health pogottukuni overtime chesina, replace cheyadaniki vallaki 24 hours kooda pattadu ane bitter truth.",
+   "title": "కార్పొరేట్ కంపెనీలు దాచే అతిపెద్ద **చేదు నిజం**",
+   "points": [
+    "నువ్వు కేవలం ఒక ఎంప్లాయ్ ఐడీ మాత్రమే, నీకు ఏదైనా జరిగితే నీ సీట్ వెంటనే భర్తీ అవుతుంది.",
+    "హెల్త్ పోగొట్టుకుని చేసే ఓవర్‌టైమ్ నీకు గౌరవం ఇవ్వదు, కేవలం హాస్పిటల్ బిల్స్ మాత్రమే మిగులుస్తుంది.",
+    "నీ కుటుంబానికి నువ్వు ఒక్కడివే ఆధారం, కానీ ఆఫీస్‌కు నువ్వు కేవలం ఒక చిన్న ఆప్షన్ మాత్రమే.",
+    "లాయల్టీ పేరుతో నీ వ్యక్తిగత జీవితాన్ని బలివ్వడం గొప్పతనం కాదు, అది కేవలం అమాయకత్వం.",
+    "కంపెనీ కోసం ప్రాణాలు పెట్టకు, రేపు నువ్వు లేకపోతే అక్కడ కేవలం నిమిషం మౌనం మాత్రమే పాటిస్తారు."
+   ],
+   "bridge": null,
+   "cta": null,
+   "caption": "కంపెనీకి నువ్వు కేవలం ఒక రిప్లేస్ చేయగల వర్కర్ మాత్రమే, కానీ నీ కుటుంబానికి నువ్వే సర్వస్వం.\nనీ ఆరోగ్యాన్ని, సమయాన్ని వృథా చేసుకోకు.\nఈ చేదు నిజాన్ని జాబ్ చేసే నీ ఫ్రెండ్స్‌తో తప్పకుండా షేర్ చేయండి.\n\n#joblife #corporatereality #telugumotivation #worklifebalance #lifequotes #nextversiontelugu",
+   "labels": {
+    "topic_category": "salary and job hard truths",
+    "title_style": "secret / nobody tells you",
+    "layout": "classic",
+    "pose": "serious",
+    "char_place": "middle-left",
+    "char_size": "medium",
+    "engage": "none"
+   },
+   "music": "silent",
+   "why": {
+    "why_topic": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_layout": "testing (new idea)",
+    "why_engage": "testing (new idea)"
+   },
+   "made_on": "2026-12-13",
+   "folder": "posts/20261213-1100A",
+   "published": false
   }
  ],
  "playbook": [
