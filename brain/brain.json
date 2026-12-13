@@ -445,12 +445,12 @@
    "age_hours": 138,
    "powers": {
     "reach": 1.0,
-    "spread": 0.8,
-    "value": 0.8,
+    "spread": 0.48,
+    "value": 0.65,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.699
+   "viral_score": 0.573
   },
   {
    "id": "20261208-0849A",
@@ -502,13 +502,13 @@
    },
    "age_hours": 131,
    "powers": {
-    "reach": 0.59,
-    "spread": 0.68,
-    "value": 0.68,
+    "reach": 0.6,
+    "spread": 0.4,
+    "value": 0.54,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.515
+   "viral_score": 0.407
   },
   {
    "id": "20261208-1019A",
@@ -562,13 +562,13 @@
    },
    "age_hours": 130,
    "powers": {
-    "reach": 1.57,
-    "spread": 1.69,
-    "value": 1.48,
+    "reach": 1.58,
+    "spread": 1.0,
+    "value": 1.23,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.274
+   "viral_score": 1.022
   },
   {
    "id": "20261209-0110A",
@@ -622,13 +622,13 @@
    },
    "age_hours": 115,
    "powers": {
-    "reach": 1.05,
-    "spread": 3.92,
-    "value": 2.59,
+    "reach": 1.07,
+    "spread": 2.31,
+    "value": 2.19,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 2.009
+   "viral_score": 1.449
   },
   {
    "id": "20261209-0601A",
@@ -683,13 +683,13 @@
    "age_hours": 110,
    "reach_24h": 1668,
    "powers": {
-    "reach": 0.66,
-    "spread": 1.0,
-    "value": 1.0,
+    "reach": 0.67,
+    "spread": 0.59,
+    "value": 0.81,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.699
+   "viral_score": 0.54
   },
   {
    "id": "20261210-0409A",
@@ -743,13 +743,13 @@
    },
    "age_hours": 88,
    "powers": {
-    "reach": 1.95,
-    "spread": 2.94,
-    "value": 4.17,
+    "reach": 2.0,
+    "spread": 1.71,
+    "value": 3.53,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 2.298
+   "viral_score": 1.816
   },
   {
    "id": "20261210-1023A",
@@ -804,13 +804,13 @@
    "age_hours": 82,
    "reach_24h": 1345,
    "powers": {
-    "reach": 0.53,
-    "spread": 0.5,
-    "value": 0.62,
+    "reach": 0.57,
+    "spread": 0.28,
+    "value": 0.76,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.434
+   "viral_score": 0.407
   },
   {
    "id": "20261211-0558A",
@@ -863,7 +863,15 @@
     "source": "buffer"
    },
    "age_hours": 62,
-   "reach_24h": 5252
+   "reach_24h": 5252,
+   "powers": {
+    "reach": 1.97,
+    "spread": 1.77,
+    "value": 1.76,
+    "follow": 0.0,
+    "sales": 0.0
+   },
+   "viral_score": 1.473
   },
   {
    "id": "20261211-1226A",
@@ -916,7 +924,15 @@
     "source": "buffer"
    },
    "age_hours": 56,
-   "reach_24h": 996
+   "reach_24h": 996,
+   "powers": {
+    "reach": 0.38,
+    "spread": 1.25,
+    "value": 1.0,
+    "follow": 0.0,
+    "sales": 0.0
+   },
+   "viral_score": 0.69
   },
   {
    "id": "20261212-0611A",
@@ -1123,20 +1139,60 @@
     "source": "public (Apify)"
    },
    "age_hours": 9
+  },
+  {
+   "id": "20261214-0429A",
+   "reel": "A",
+   "topic": "Ma friends foreign velli settle avtunte, nenu inka bus pass kosam line lo nilabaddanu ani bhayam.",
+   "title": "ఫ్రెండ్స్ ఫారిన్ వెళ్తుంటే నీలో మొదలయ్యే **అభద్రతాభావం**",
+   "points": [
+    "పక్కవాడు విమానం ఎక్కుతుంటే, మనం ఇంకా పాత బస్ స్టాండ్ లోనే ఆగిపోయామేమో అనే భయం నిద్ర పట్టనివ్వదు.",
+    "సొంత ఊర్లో డిగ్రీ సర్టిఫికేట్ పట్టుకొని చిన్న ఉద్యోగానికి వేచి చూసే బతుకు నరకంలా అనిపిస్తుంది.",
+    "బంధువుల పెళ్లిళ్లలో అందరి ప్రశ్నలకు సమాధానం చెప్పలేక తలదించుకోవడం రోజురోజుకీ కుంగదీస్తుంది.",
+    "కష్టపడినా జీవితం ఒక్క అడుగు కూడా ముందుకు పడట్లేదనే అసహనం మనసును చెరిపేస్తుంది.",
+    "ఇదే పరిస్థితి కొనసాగితే ఎప్పటికీ ఎక్కడికీ చేరుకోలేమనే నగ్న సత్యం గుండెను పిండేస్తుంది."
+   ],
+   "bridge": null,
+   "cta": null,
+   "caption": "ఈ బాధ అనుభవించిన వాళ్ళకే తెలుస్తుంది ఆ పెయిన్ ఏంటో. మీ ఫ్రెండ్స్ లో ఈ సిట్యుయేషన్ లో ఉన్న వాళ్లకు షేర్ చేయండి.\n\n📤 మీ ఫ్రెండ్‌కి ఇది తప్పకుండా కావాలి — షేర్ చేయండి.\n\n#nextversiontelugu #telugureels #lifequotes #motivationtelugu #careergoals #mindset",
+   "labels": {
+    "topic_category": "fear of future and staying stuck",
+    "title_style": "secret / nobody tells you",
+    "layout": "classic",
+    "pose": "stressed",
+    "char_place": "middle-right",
+    "char_size": "small",
+    "engage": "share"
+   },
+   "music": "silent",
+   "why": {
+    "why_topic": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_layout": "proven winner",
+    "why_engage": "testing (new idea)"
+   },
+   "made_on": "2026-12-14",
+   "folder": "posts/20261214-0429A",
+   "published": false
   }
  ],
  "playbook": [
-  "HOOK: Use high-tension psychological triggers, societal pressure, and emotional pain points like 'సమాజం ఏమనుకుంటుందో' to drive massive shares and saves.",
-  "CONTENT: Focus core topics on success psychology, societal pressure, and phone addiction using clean, fast-reading Telugu text statements for 5-second loops.",
-  "CONTENT: Keep point structures direct and punchy to maintain maximum readability during fast-paced visual loops.",
-  "SALES: Drive high-impact interaction by pairing strong emotional lessons with clear save or share engagement prompts.",
-  "AVOID: Avoid generic, low-impact titles that fail to provoke immediate emotional tension or curiosity in the viewer.",
-  "AVOID: Avoid overly long or complex point text that slows down comprehension within the 5-second limit."
+  "HOOK: Frame titles around intense personal isolation or taboo 20s dilemmas (e.g., 'ఎవరు సపోర్ట్ చేయకపోయినా', 'పెళ్లి కాకపోవడానికి అసలు నిజం') to capture immediate reach.",
+  "HOOK: Use 'shock truth' and 'mistakes list' hooks with highlighted power words rather than passive questions or generic sign lists.",
+  "CONTENT: Focus core topics on success psychology, societal judgment, and delayed adult milestones rather than repetitive salary venting.",
+  "CONTENT: Structure points around hard self-reliance and emotional realization rather than passive victimhood or complaining.",
+  "CONTENT: Pair statements with a small character placed middle-left or middle-right to maintain clean visual balance.",
+  "CONTENT: Write tight, punchy Telugu points that provoke immediate self-reflection within a fast 5-second video loop.",
+  "SALES: Use 'save' engagement intent in captions or text to trigger massive algorithmic value scores above 2.0x.",
+  "AVOID: Avoid open-ended question titles ending in '...తప్సా?' or '...మొదలవుతుందా?' which kill share velocity.",
+  "AVOID: Avoid large character sizes (especially bottom-right) that obscure text clarity and drop viral power.",
+  "AVOID: Avoid clichéd revenge motivation ('ఈరోజు నవ్వుతారు రేపు...') that lacks specific, actionable points.",
+  "AVOID: Avoid generic 'N signs' formats ('బాధల సంకేతాలు') that fail to ignite emotional urgency."
  ],
  "baseline": {
-  "reach": 2988,
-  "spread": 2.519,
-  "value": 5.038,
+  "reach": 3019,
+  "spread": 4.18,
+  "value": 6.114,
   "follow": 0.0
  },
  "last_report": "2026-12-13",
@@ -1164,10 +1220,10 @@
  "market_date": "2026-12-11",
  "layout_hint": [],
  "winner_formulas": [
-  "title = emotional pain or mistake warning + bold keyword; points = direct confrontation of a harsh life truth or bad habit across 5 fast steps",
-  "title = societal pressure paradox; points = breakdown of external judgments followed by a personal empowerment statement",
-  "title = secret or hidden trap revelation; points = exposure of daily time-wasting loops leading to an immediate call for self-correction"
+  "title = 'Even without [Support/Anyone], do not make these [Mistakes]' + points = 5 direct self-reliance action rules + small mannequin middle-right",
+  "title = 'The real [Truth] behind not having [Key 20s milestone/Marriage]' + points = 5 confrontation points on dependency vs financial reality + classic layout",
+  "title = 'Stopping because of [Societal fear] leaves only [Empty void]' + points = 5 philosophical contrast points exposing public opinion + statement layout"
  ],
- "insight": "Reels that tap into heavy societal pressure, personal mistakes, and psychological stress achieve the highest spread and save values. Keeping titles emotionally gripping and text points concise guarantees strong performance on fast 5-second loops.",
- "learned_on": "2026-12-13"
+ "insight": "Reels addressing acute psychological tension—such as societal shame, delayed milestones, and complete self-reliance—generate over 2x reach and up to 3.5x save value. In contrast, passive complaints about salaries, open-ended question titles, and large character placements cause steep drop-offs in viral distribution.",
+ "learned_on": "2026-12-14"
 }
