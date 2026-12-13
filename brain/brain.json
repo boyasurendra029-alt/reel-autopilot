@@ -1088,7 +1088,9 @@
    },
    "made_on": "2026-12-13",
    "folder": "posts/20261213-1100A",
-   "published": false
+   "published": true,
+   "buffer_id": "6b1e2dc3bee0e9daaebfd0e1",
+   "published_at": "2026-12-13T11:01:57.248767+05:30"
   }
  ],
  "playbook": [
