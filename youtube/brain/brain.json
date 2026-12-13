@@ -47,16 +47,16 @@
    "metrics": {
     "likes": 7.0,
     "comments": 0,
-    "views": 12848.0,
-    "reach": 12848.0
+    "views": 12933.0,
+    "reach": 12933.0
    },
-   "age_hours": 114,
+   "age_hours": 131,
    "powers": {
-    "reach": 1.91,
+    "reach": 1.9,
     "value": 0.54
    },
-   "viral_score": 1.385,
-   "hook_score": 1.226
+   "viral_score": 1.379,
+   "hook_score": 1.222
   },
   {
    "id": "20261209-1621A",
@@ -111,16 +111,16 @@
    "metrics": {
     "likes": 23.0,
     "comments": 0,
-    "views": 18425.0,
-    "reach": 18425.0
+    "views": 18668.0,
+    "reach": 18668.0
    },
-   "age_hours": 90,
+   "age_hours": 107,
    "powers": {
-    "reach": 2.75,
-    "value": 1.23
+    "reach": 2.74,
+    "value": 1.24
    },
-   "viral_score": 2.163,
-   "hook_score": 1.989
+   "viral_score": 2.165,
+   "hook_score": 1.991
   },
   {
    "id": "20261209-1704A",
@@ -175,16 +175,16 @@
    "metrics": {
     "likes": 4.0,
     "comments": 0,
-    "views": 5239.0,
-    "reach": 5239.0
+    "views": 5278.0,
+    "reach": 5278.0
    },
-   "age_hours": 89,
+   "age_hours": 106,
    "powers": {
     "reach": 0.78,
-    "value": 0.75
+    "value": 0.76
    },
    "viral_score": 0.77,
-   "hook_score": 0.767
+   "hook_score": 0.769
   },
   {
    "id": "20261209-1708A",
@@ -239,16 +239,16 @@
    "metrics": {
     "likes": 18.0,
     "comments": 1.0,
-    "views": 8183.0,
-    "reach": 8183.0
+    "views": 8329.0,
+    "reach": 8329.0
    },
-   "age_hours": 89,
+   "age_hours": 106,
    "powers": {
     "reach": 1.22,
     "value": 2.17
    },
-   "viral_score": 1.585,
-   "hook_score": 1.695
+   "viral_score": 1.589,
+   "hook_score": 1.698
   },
   {
    "id": "20261209-1832A",
@@ -359,17 +359,17 @@
    "metrics": {
     "likes": 3.0,
     "comments": 0,
-    "views": 2059.0,
-    "reach": 2059.0
+    "views": 2346.0,
+    "reach": 2346.0
    },
-   "age_hours": 79,
+   "age_hours": 97,
    "video_id": "BSkVGe-2a8g",
    "powers": {
-    "reach": 0.31,
-    "value": 1.44
+    "reach": 0.34,
+    "value": 1.29
    },
-   "viral_score": 0.742,
-   "hook_score": 0.872
+   "viral_score": 0.707,
+   "hook_score": 0.815
   },
   {
    "id": "20261210-0856B",
@@ -431,7 +431,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 73,
+   "age_hours": 91,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -497,16 +497,16 @@
    "metrics": {
     "likes": 3.0,
     "comments": 0,
-    "views": 3855.0,
-    "reach": 3855.0
+    "views": 4241.0,
+    "reach": 4241.0
    },
-   "age_hours": 53,
+   "age_hours": 71,
    "powers": {
-    "reach": 0.57,
-    "value": 0.77
+    "reach": 0.62,
+    "value": 0.71
    },
-   "viral_score": 0.649,
-   "hook_score": 0.671
+   "viral_score": 0.657,
+   "hook_score": 0.667
   },
   {
    "id": "20261211-1022A",
@@ -565,16 +565,16 @@
    "metrics": {
     "likes": 64.0,
     "comments": 0,
-    "views": 47265.0,
-    "reach": 47265.0
+    "views": 47965.0,
+    "reach": 47965.0
    },
-   "age_hours": 48,
+   "age_hours": 65,
    "powers": {
     "reach": 5,
     "value": 1.34
    },
-   "viral_score": 3.591,
-   "hook_score": 3.168
+   "viral_score": 3.593,
+   "hook_score": 3.171
   },
   {
    "id": "20261212-0520A",
@@ -636,10 +636,10 @@
    "metrics": {
     "likes": 0,
     "comments": 0,
-    "views": 43.0,
-    "reach": 43.0
+    "views": 81.0,
+    "reach": 81.0
    },
-   "age_hours": 29
+   "age_hours": 46
   },
   {
    "id": "20261212-1130B",
@@ -702,10 +702,10 @@
    "metrics": {
     "likes": 4.0,
     "comments": 0,
-    "views": 1644.0,
-    "reach": 1644.0
+    "views": 2016.0,
+    "reach": 2016.0
    },
-   "age_hours": 23
+   "age_hours": 40
   },
   {
    "id": "20261213-0406A",
@@ -775,7 +775,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 6
+   "age_hours": 23
   },
   {
    "id": "20261213-1016B",
@@ -832,24 +832,87 @@
    "folder": "youtube/posts/20261213-1016B",
    "published": true,
    "buffer_id": "6b1e2397cc218f1d97840b27",
-   "published_at": "2026-12-13T10:18:25.825623+05:30"
+   "published_at": "2026-12-13T10:18:25.825623+05:30",
+   "video_id": "CsMvJWXd7oU",
+   "metrics": {
+    "likes": 18.0,
+    "comments": 0,
+    "views": 11330.0,
+    "reach": 11330.0
+   },
+   "age_hours": 17
+  },
+  {
+   "id": "20261214-0334A",
+   "reel": "A",
+   "topic": "Relationship context + Medium-length title + Do-dont format + High-impact accent look: business ideas telugu for women intlo unde house wives kosam - Cost: 5k, Time: 2 hours, Profit: 25k, Steps: home food prepare cheyandi, WhatsApp groups lo share cheyandi, doorstep delivery ivvandi, customer feedback teesukondi.",
+   "title": "కేవలం **రూ.5 వేలతో** నెలకు 25 వేలు!",
+   "points": [
+    "రుచికరమైన టిఫిన్లు లేదా స్నాక్స్ తయారు చేయడం ప్రారంభించండి",
+    "ఐదు వేల రూపాయలతో చిన్న సామగ్రి సమకూర్చుకోండి",
+    "రోజులో కేవలం రెండు గంటలు మాత్రమే కష్టపడండి",
+    "వాట్సాప్ స్టేటస్ మరియు గ్రూపులలో రెగ్యులర్ గా పెట్టండి",
+    "సమయానికి కస్టమర్ల డోర్‌స్టెప్ డెలివరీ అందించండి",
+    "వచ్చిన కస్టమర్ల ఫీడ్ బ్యాక్ నోట్ చేసుకోండి",
+    "ఇరవై ఐదు వేల అంచనా లాభం మీ సొంతం చేసుకోండి",
+    "ఇదే పద్ధతిని ప్రతిరోజూ క్రమం తప్పకుండా పాటించండి"
+   ],
+   "yt_title": "తక్కువ పెట్టుబడితో ఇంటి నుంచే వ్యాపారం #shorts",
+   "description": "తక్కువ పెట్టుబడితో ఎక్కువ లాభం ఇచ్చే చిన్న వ్యాపార ఆలోచన.\nఈ వీడియో షేర్ చేసి సబ్స్క్రైబ్ చేయడం మరవకండి.\n\n#shorts #telugu #businessideas #telugubusiness #womenentrepreneurtelugu",
+   "tags": [
+    "business ideas",
+    "telugu business",
+    "women entrepreneur telugu",
+    "food business",
+    "smart business ideas",
+    "nextversion telugu",
+    "business ideas telugu 2026",
+    "business ideas telugu latest",
+    "business ideas telugu for women",
+    "business ideas telugu village",
+    "telugu",
+    "telugu shorts",
+    "తెలుగు"
+   ],
+   "labels": {
+    "niche": "business_ideas",
+    "format": "business_numbers",
+    "look": "torn_dark",
+    "accent": "#D11A1A",
+    "title_style": "problems after / if you...",
+    "photos": "1",
+    "hook_type": "number",
+    "title_len": "medium (6-8 words)",
+    "has_number": "yes",
+    "is_question": "no"
+   },
+   "why": {
+    "why_niche": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_title_len": "testing (new idea)",
+    "why_photos": "proven winner",
+    "why_format": "testing (new idea)",
+    "why_look": "testing (new idea)"
+   },
+   "music": "calm2.mp3",
+   "made_on": "2026-12-14",
+   "folder": "youtube/posts/20261214-0334A",
+   "published": false
   }
  ],
  "playbook": [
-  "NICHE: Focus heavily on psychology-based content as it outperforms money growth with a 1.50 average viral score.",
-  "HOOK: Use 'truth' or 'curiosity' hook types and avoid questions, since non-questions perform significantly better.",
+  "NICHE: Focus heavily on psychology and relationship niches as they significantly outperform money growth topics.",
+  "HOOK: Use 'truth' or 'curiosity' hook types and strictly avoid questions in titles.",
   "CONTENT: Include explicit numbers in titles to drive higher reach and viral performance.",
-  "AVOID: Avoid question-based titles as they correlate with lower average viral scores (0.76 vs 1.29).",
+  "AVOID: Avoid question-based titles as they correlate with lower average viral scores.",
   "HOOK: Start titles with shocking facts or 'nobody tells you' phrasing to maximize initial viewer attention.",
-  "CONTENT: Utilize 1 photo setups for broader general reach based on current top-performing metrics.",
-  "NICHE: Keep money growth topics tightly focused to prevent drops in viewer retention and value.",
-  "HOOK: Use short (3-4 words) or long (7-8 words) title lengths for optimal viewer engagement.",
-  "AVOID: Do not use question-answer formats or do-dont structures which yielded weak engagement in recent data.",
+  "CONTENT: Utilize single-photo setups for broader general reach based on top-performing metrics.",
+  "AVOID: Do not use question-answer formats or cluttered structures which yield weak engagement.",
   "CONTENT: Craft concise points that directly deliver on the promise made in the title hook."
  ],
  "baseline": {
-  "reach": 6711.0,
-  "value": 1.013
+  "reach": 6803.5,
+  "value": 0.995
  },
  "last_report": "2026-12-13",
  "used_photos": [
@@ -871,17 +934,18 @@
   "us5wZWe1FAdRU",
   "us61TfyNIrWmI",
   "usXENKtkH1iBQ",
-  "usbJmXPpuEnvs"
+  "usbJmXPpuEnvs",
+  "usYm1qmOgxoyg"
  ],
  "active_powers": [
   "reach",
   "value"
  ],
  "winner_formulas": [
-  "Shocking fact or number hook (3-4 words) + 1 photo + 3 psychological truth points",
-  "Curiosity-driven title (5-6 words) + 2 photos + 3 behavioral secret points",
-  "Hard truth title + 1 photo + direct actionable takeaway points"
+  "Niche topic + Hard truth title style + 1 Photo setup + Truth hook",
+  "Psychology angle + Number in title + 1 Photo setup + Curiosity hook",
+  "Relationship context + Medium-length title + Do-dont format + High-impact accent look"
  ],
- "insight": "Psychology content heavily outperforms money growth topics in the Telugu market right now. Using concise, non-question titles combined with truth or curiosity hooks drives significantly higher reach and engagement.",
- "learned_on": "2026-12-13"
+ "insight": "Data shows that relationship and psychology niches heavily outperform money growth topics. Furthermore, using single-photo setups with truth or curiosity hooks without questions drives the highest viral reach and audience retention.",
+ "learned_on": "2026-12-14"
 }
