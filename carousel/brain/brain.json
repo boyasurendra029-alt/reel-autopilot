@@ -1597,7 +1597,9 @@
    },
    "made_on": "2026-12-15",
    "folder": "carousel/posts/20261215-0126A",
-   "published": false
+   "published": true,
+   "buffer_id": "6b204ae6c48b29bc066f208d",
+   "published_at": "2026-12-15T01:30:42.346937+05:30"
   }
  ],
  "playbook": [
