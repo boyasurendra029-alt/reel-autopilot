@@ -676,12 +676,12 @@
    "reach_24h": 642,
    "powers": {
     "reach": 1.14,
-    "spread": 0.73,
-    "value": 0.43,
-    "follow": 1.36,
+    "spread": 0.74,
+    "value": 0.42,
+    "follow": 1.35,
     "sales": 0.0
    },
-   "viral_score": 0.827
+   "viral_score": 0.823
   },
   {
    "id": "20261207-1936A",
@@ -768,13 +768,13 @@
    "age_hours": 170,
    "reach_24h": 550,
    "powers": {
-    "reach": 2.54,
-    "spread": 3.27,
-    "value": 1.41,
-    "follow": 1.84,
+    "reach": 2.61,
+    "spread": 3.87,
+    "value": 1.45,
+    "follow": 2.96,
     "sales": 0.0
    },
-   "viral_score": 2.35
+   "viral_score": 2.675
   },
   {
    "id": "20261208-1002A",
@@ -853,11 +853,11 @@
    "powers": {
     "reach": 0.86,
     "spread": 0.97,
-    "value": 1.08,
-    "follow": 1.81,
+    "value": 1.03,
+    "follow": 1.78,
     "sales": 0.0
    },
-   "viral_score": 1.053
+   "viral_score": 1.038
   },
   {
    "id": "20261208-2020A",
@@ -945,13 +945,13 @@
    },
    "age_hours": 145,
    "powers": {
-    "reach": 0.63,
+    "reach": 0.62,
     "spread": 0.0,
-    "value": 0.39,
+    "value": 0.38,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.306
+   "viral_score": 0.301
   },
   {
    "id": "20261209-0653A",
@@ -1040,13 +1040,13 @@
    "age_hours": 135,
    "reach_24h": 1193,
    "powers": {
-    "reach": 2.44,
-    "spread": 1.93,
-    "value": 1.37,
-    "follow": 0.64,
+    "reach": 2.39,
+    "spread": 2.0,
+    "value": 1.36,
+    "follow": 0.65,
     "sales": 0.0
    },
-   "viral_score": 1.785
+   "viral_score": 1.788
   },
   {
    "id": "20261209-2245A",
@@ -1135,13 +1135,13 @@
    "age_hours": 119,
    "reach_24h": 355,
    "powers": {
-    "reach": 1.31,
-    "spread": 3.18,
+    "reach": 1.34,
+    "spread": 3.14,
     "value": 1.37,
-    "follow": 2.38,
+    "follow": 2.3,
     "sales": 0.0
    },
-   "viral_score": 1.996
+   "viral_score": 1.986
   },
   {
    "id": "20261210-1122A",
@@ -1221,13 +1221,13 @@
    "age_hours": 106,
    "reach_24h": 314,
    "powers": {
-    "reach": 0.54,
+    "reach": 0.55,
     "spread": 1.03,
-    "value": 0.92,
+    "value": 0.97,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.747
+   "viral_score": 0.763
   },
   {
    "id": "20261211-1314A",
@@ -1307,13 +1307,13 @@
    "age_hours": 80,
    "reach_24h": 305,
    "powers": {
-    "reach": 0.45,
-    "spread": 0.61,
-    "value": 0.41,
+    "reach": 0.47,
+    "spread": 0.6,
+    "value": 0.38,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.443
+   "viral_score": 0.433
   },
   {
    "id": "20261212-1317A",
@@ -1529,22 +1529,92 @@
    "buffer_id": "6b1f83f7bee0e9daae24ecf4",
    "published_at": "2026-12-14T11:21:55.162113+05:30",
    "buffer_error": "This post failed due to a recent Meta outage affecting Facebook, Instagram, and Threads. The outage has since been resolved. Please retry your post."
+  },
+  {
+   "id": "20261215-0126A",
+   "reel": "A",
+   "topic": "Friends ki gifts konali ani undi kani account lo money lekapovadam valla vache frustration ni overcome chese 4 rules.",
+   "title": "empty wallet frustration ni 4 steps lo ela control cheyali?",
+   "slides_text": [
+    "empty wallet frustration ni 4 steps lo ela control cheyali?",
+    "month end ki balance ledhu, ",
+    "real reality chudu.",
+    "Costly gifts kante **time valuable**",
+    "Shared memory eppatiki **gurthundi pothadhi**",
+    "Zero money tho **deep bond** untadhi",
+    "Care chupinchadam lo **true sincerity** untadhi",
+    "Genuine presence ki **value ekkuva**",
+    "parties ki pilisthe,",
+    "calm ga no cheppu.",
+    "Borrowing chese **tappu aaguthadhi**",
+    "Clear boundary tho **dignity untadhi**",
+    "Show off kosam **debt avvadhu**",
+    "Mental peace epudu **intact untadhi**",
+    "Pocket limit meedha **control untadhi**",
+    "overthinking ekkuva aithe,",
+    "long walk ki vellu.",
+    "Heavy mind ventane **light avthadhi**",
+    "Negative thoughts speed **slow avthayi**",
+    "Calm state lo **solutions kanipisthayi**",
+    "Body lo stress **release avthadhi**",
+    "Fresh air tho **clarity vasthadhi**",
+    "future bhayam veste,",
+    "desk daggara kurcho.",
+    "Action start chesthe **overthinking aaguthadhi**",
+    "Daily practice tho **confidence peruguthadhi**",
+    "Money problem ki **solution dorukuthadhi**",
+    "Bad time ni **fuel ga** marchuko",
+    "Next season kosam **readiness vasthadhi**"
+   ],
+   "bridge": null,
+   "cta": null,
+   "caption": "Friendship lo price tag chuse vallu eppatiki friends kaaleru.\nFrustration ni nee growth ki fuel ga marchuko.\nSave cheyandi and ee post mee best friend ki share cheyandi.\n\n#telugugrowth #mindsetshifts #teluguposts #selfrespect #discipline",
+   "labels": {
+    "format": "pairs",
+    "layout": "pairs-split",
+    "topic_category": "overthinking, stress and mental strength",
+    "title_style": "number + control (4 M's ela control cheyali?)",
+    "hook_type": "pain",
+    "engage": "none"
+   },
+   "slides": [
+    "slide01.jpg",
+    "slide02.jpg",
+    "slide03.jpg",
+    "slide04.jpg",
+    "slide05.jpg",
+    "slide06.jpg",
+    "slide07.jpg",
+    "slide08.jpg",
+    "slide09.jpg"
+   ],
+   "why": {
+    "why_topic": "testing (new idea)",
+    "why_format": "proven winner",
+    "why_title": "testing (new idea)",
+    "why_layout": "testing (new idea)",
+    "why_engage": "testing (new idea)"
+   },
+   "made_on": "2026-12-15",
+   "folder": "carousel/posts/20261215-0126A",
+   "published": false
   }
  ],
  "playbook": [
-  "HOOK: Use high-tension psychological pain points, harsh realities, and direct audience calls in Telugu to drive massive viral reach and share rates.",
-  "CONTENT: Adopt the 'pairs' format layout for mental habit, mood resets, and discipline topics to maximize viral performance and spread.",
-  "CONTENT: Keep point structures direct, punchy, and actionable using simple Telugu words to maintain maximum readability and fast comprehension.",
+  "HOOK: Frame titles around intense personal pain, hard realities, and urgent behavioral check-ins to capture high reach and shares.",
+  "CONTENT: Use the 'pairs' format layout for mental habits, mood resets, and discipline topics to maximize viral spread.",
+  "CONTENT: Keep point structures direct, punchy, and actionable using simple Telugu words for fast comprehension.",
   "CONTENT: Focus core topics around daily mood energy fixes, phone addiction management, and self-control habits.",
-  "SALES: Keep focus balanced across reach, engagement, and follows by leaning into relatable personal growth pain points.",
-  "AVOID: Avoid generic sign lists, passive questions, and low-impact list formats on time-wasting or habit topics that fail to generate shares.",
+  "CONTENT: Structure points around hard self-reliance and emotional realization rather than passive victimhood.",
+  "SALES: Balance focus across reach, engagement, and follows by leaning into relatable personal growth pain points.",
+  "AVOID: Avoid generic sign lists, passive questions, and low-impact list formats that fail to generate shares.",
   "AVOID: Avoid complex or disconnected layouts that lower reach and drop engagement metrics to near zero."
  ],
  "baseline": {
-  "reach": 818.0,
-  "spread": 4.415,
-  "value": 19.795,
-  "follow": 0.786
+  "reach": 861.0,
+  "spread": 4.142,
+  "value": 19.648,
+  "follow": 0.754
  },
  "last_report": "2026-12-13",
  "used_photos": [
@@ -1737,7 +1807,20 @@
   "usF2SrBdv9swk",
   "usUaMCMWxms1I",
   "usnbr1QsFaa-k",
-  "usfybTtd3efko"
+  "usfybTtd3efko",
+  "us5LudC3r15gE",
+  "us1XxyptoHwIU",
+  "usupkrHzKDV4s",
+  "usEKxh3ntv5kI",
+  "usS5VMM_BJ_ps",
+  "ussDMicEfJmHg",
+  "uslXZ_VoI4zno",
+  "usEZpq5L8vNl8",
+  "usHH4fupdERT4",
+  "uset_mGHVZNpg",
+  "usEec46o46-sk",
+  "usq6VqWGItFQQ",
+  "us8n5X_XDrdMA"
  ],
  "market_rules": [
   "FORMAT BLUEPRINT (words + structure only): hook=Prati purushudu / andaru nerchukovalsina vishayalu (Things every man / person must learn); points=3 slides showing aggressive growth, discipline, and foundational habits; flow=Slide 1: Powerful hook -> Slides 2-3: Core life lessons -> Final slide: Actionable summary; why=Leverages stoic imagery and masculine discipline archetypes to trigger deep reflection and shares.; REBUILD: write your own Telugu version",
@@ -1764,10 +1847,10 @@
   "list-center"
  ],
  "winner_formulas": [
-  "title = number + mental control or problem + action; points = pairs split format with direct relief or habit change outcomes",
-  "title = better version lifestyle statement; points = pairs band layout addressing daily habits like phone scrolling and overthinking",
-  "title = hard truth or intlo pressure problem; points = pairs layout showing immediate psychological shields and mental boosts"
+  "title = number + psychological pain control; points = problem statement then immediate action item",
+  "title = hard truth about daily habits; points = trigger situation then physical solution pair",
+  "title = better version self-improvement hook; points = behavioral state then immediate relief tactic"
  ],
- "insight": "Carousels utilizing the 'pairs' format with high-tension pain hooks and actionable mental reset solutions consistently outperform traditional list formats in reach and shares. Keeping layouts split or banded drastically improves user retention and virality.",
- "learned_on": "2026-12-14"
+ "insight": "Data shows that 'pairs' formatted carousels tackling immediate pain points like phone addiction and mental overspending drive the highest reach and spread. Sticking to punchy, direct Telugu formatting and action-driven habit resets yields the best balanced performance.",
+ "learned_on": "2026-12-15"
 }
