@@ -50,13 +50,13 @@
     "views": 12933.0,
     "reach": 12933.0
    },
-   "age_hours": 131,
+   "age_hours": 137,
    "powers": {
-    "reach": 1.9,
-    "value": 0.54
+    "reach": 2.45,
+    "value": 0.71
    },
-   "viral_score": 1.379,
-   "hook_score": 1.222
+   "viral_score": 1.783,
+   "hook_score": 1.582
   },
   {
    "id": "20261209-1621A",
@@ -114,13 +114,13 @@
     "views": 18668.0,
     "reach": 18668.0
    },
-   "age_hours": 107,
+   "age_hours": 113,
    "powers": {
-    "reach": 2.74,
-    "value": 1.24
+    "reach": 3.54,
+    "value": 1.63
    },
-   "viral_score": 2.165,
-   "hook_score": 1.991
+   "viral_score": 2.802,
+   "hook_score": 2.581
   },
   {
    "id": "20261209-1704A",
@@ -178,13 +178,13 @@
     "views": 5278.0,
     "reach": 5278.0
    },
-   "age_hours": 106,
+   "age_hours": 112,
    "powers": {
-    "reach": 0.78,
-    "value": 0.76
+    "reach": 1.0,
+    "value": 1.0
    },
-   "viral_score": 0.77,
-   "hook_score": 0.769
+   "viral_score": 1.0,
+   "hook_score": 1.0
   },
   {
    "id": "20261209-1708A",
@@ -242,13 +242,13 @@
     "views": 8329.0,
     "reach": 8329.0
    },
-   "age_hours": 106,
+   "age_hours": 112,
    "powers": {
-    "reach": 1.22,
-    "value": 2.17
+    "reach": 1.58,
+    "value": 2.85
    },
-   "viral_score": 1.589,
-   "hook_score": 1.698
+   "viral_score": 2.068,
+   "hook_score": 2.215
   },
   {
    "id": "20261209-1832A",
@@ -362,14 +362,14 @@
     "views": 2346.0,
     "reach": 2346.0
    },
-   "age_hours": 97,
+   "age_hours": 102,
    "video_id": "BSkVGe-2a8g",
    "powers": {
-    "reach": 0.34,
-    "value": 1.29
+    "reach": 0.44,
+    "value": 1.69
    },
-   "viral_score": 0.707,
-   "hook_score": 0.815
+   "viral_score": 0.923,
+   "hook_score": 1.066
   },
   {
    "id": "20261210-0856B",
@@ -431,7 +431,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 91,
+   "age_hours": 96,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -500,13 +500,13 @@
     "views": 4241.0,
     "reach": 4241.0
    },
-   "age_hours": 71,
+   "age_hours": 77,
    "powers": {
-    "reach": 0.62,
-    "value": 0.71
+    "reach": 0.8,
+    "value": 0.93
    },
-   "viral_score": 0.657,
-   "hook_score": 0.667
+   "viral_score": 0.853,
+   "hook_score": 0.868
   },
   {
    "id": "20261211-1022A",
@@ -568,13 +568,13 @@
     "views": 47965.0,
     "reach": 47965.0
    },
-   "age_hours": 65,
+   "age_hours": 71,
    "powers": {
     "reach": 5,
-    "value": 1.34
+    "value": 1.76
    },
-   "viral_score": 3.593,
-   "hook_score": 3.171
+   "viral_score": 3.754,
+   "hook_score": 3.38
   },
   {
    "id": "20261212-0520A",
@@ -639,7 +639,13 @@
     "views": 81.0,
     "reach": 81.0
    },
-   "age_hours": 46
+   "age_hours": 52,
+   "powers": {
+    "reach": 0.02,
+    "value": 0.0
+   },
+   "viral_score": 0.009,
+   "hook_score": 0.008
   },
   {
    "id": "20261212-1130B",
@@ -705,7 +711,7 @@
     "views": 2016.0,
     "reach": 2016.0
    },
-   "age_hours": 40
+   "age_hours": 46
   },
   {
    "id": "20261213-0406A",
@@ -775,7 +781,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 23
+   "age_hours": 29
   },
   {
    "id": "20261213-1016B",
@@ -840,7 +846,7 @@
     "views": 11330.0,
     "reach": 11330.0
    },
-   "age_hours": 17
+   "age_hours": 23
   },
   {
    "id": "20261214-0334A",
@@ -899,7 +905,69 @@
    "folder": "youtube/posts/20261214-0334A",
    "published": true,
    "buffer_id": "6b1f17605764005428a3956d",
-   "published_at": "2026-12-14T03:38:34.416449+05:30"
+   "published_at": "2026-12-14T03:38:34.416449+05:30",
+   "video_id": "7RbwqK4ZJmA",
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "reach": 0
+   },
+   "age_hours": 6
+  },
+  {
+   "id": "20261214-0924B",
+   "reel": "B",
+   "topic": "Dark psychology facts telugu: Evaranna ninnu silent ga ignore chestunte, vallani malli mee venaka tirigela chese 4 mind games.",
+   "title": "ఎవ్వరూ చెప్పని **5 శక్తివంతమైన** మానసిక రహస్యాలు..!!",
+   "points": [
+    "ఆన్‌లైన్‌లో ఉన్నా వెంటనే మెసేజ్ ఓపెన్ చేయకండి.",
+    "పిలవని ఫంక్షన్లకు లేదా మీటింగ్‌లకు అస్సలు వెళ్లకండి.",
+    "ప్రతి విషయానికి అందరికీ అందుబాటులో ఉండటం తప్పు.",
+    "మీ భవిష్యత్ ప్లాన్స్ ఎవరికీ ముందే చెప్పొద్దు.",
+    "విలువ ఇవ్వని మనుషులకు దూరంగా ఉండటం నేర్చుకోండి."
+   ],
+   "yt_title": "నిన్ను లైట్ తీసుకునే వాళ్లు మీ వెనుక తిరిగే ట్రిక్స్ #shorts",
+   "description": "మీకు విలువ ఇవ్వని వారి కోసం మీ సమయాన్ని వృథా చేసుకోకండి.\nఈ మైండ్ ట్రిక్స్‌తో మీ వాల్యూని వాళ్లకు తెలిసేలా చేయండి.\nఇలాంటి మరిన్ని వీడియోల కోసం మన ఛానెల్‌ను సబ్‌స్క్రైబ్ చేసుకోండి!\n\n#shorts #telugu #psychologyfactstelugu #selfrespecttelugu #mindtrickstelugu",
+   "tags": [
+    "psychology facts telugu",
+    "self respect telugu",
+    "mind tricks telugu",
+    "personality tips telugu",
+    "సైకాలజీ ఫ్యాక్ట్స్",
+    "life lessons telugu",
+    "dark psychology facts telugu",
+    "love psychology facts telugu",
+    "girls psychology facts telugu",
+    "sumantv psychology facts in telugu",
+    "telugu",
+    "telugu shorts",
+    "తెలుగు"
+   ],
+   "labels": {
+    "niche": "psychology",
+    "format": "problems_if",
+    "look": "torn_yellow",
+    "accent": "#1565C0",
+    "title_style": "quoted shocking statement with ... or !! (curiosity gap)",
+    "photos": "1",
+    "hook_type": "shock",
+    "title_len": "long (9-12 words)",
+    "has_number": "yes",
+    "is_question": "no"
+   },
+   "why": {
+    "why_niche": "proven winner",
+    "why_title": "testing (new idea)",
+    "why_title_len": "testing (new idea)",
+    "why_photos": "proven winner",
+    "why_format": "testing (new idea)",
+    "why_look": "testing (new idea)"
+   },
+   "music": "calm2.mp3",
+   "made_on": "2026-12-14",
+   "folder": "youtube/posts/20261214-0924B",
+   "published": false
   }
  ],
  "playbook": [
@@ -913,8 +981,8 @@
   "CONTENT: Craft concise points that directly deliver on the promise made in the title hook."
  ],
  "baseline": {
-  "reach": 6803.5,
-  "value": 0.995
+  "reach": 5278.0,
+  "value": 0.758
  },
  "last_report": "2026-12-13",
  "used_photos": [
@@ -937,7 +1005,8 @@
   "us61TfyNIrWmI",
   "usXENKtkH1iBQ",
   "usbJmXPpuEnvs",
-  "usYm1qmOgxoyg"
+  "usYm1qmOgxoyg",
+  "us3lwNOJz4Eh0"
  ],
  "active_powers": [
   "reach",
