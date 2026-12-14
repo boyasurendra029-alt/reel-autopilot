@@ -1457,17 +1457,85 @@
    "published": true,
    "manual": true,
    "published_at": "2026-12-13T23:52:44.889812+05:30"
+  },
+  {
+   "id": "20261214-1119A",
+   "reel": "A",
+   "topic": "Poddukutho ne insta notification chudakunda, morning mood ni control lo pettukune 4 mental rules.",
+   "title": "Nuvvu better avvalante: Morning phone scroll kaadhu, ee 4 habits cheyi",
+   "slides_text": [
+    "Nuvvu better avvalante: Morning phone scroll kaadhu, ee 4 habits cheyi",
+    "bed meedha reels chudadam kaadhu,",
+    "morning 15 mins dhyanam cheyi.",
+    "Brain lo **dopamine spike** aaguthadhi",
+    "Early morning **overthinking** tagguthadhi",
+    "Nee control lo **day start** avthadhi",
+    "Unnecessary **anxiety** generate avvadhu",
+    "Mind chala **calm** ga untadhi",
+    "mind dull ga unte,",
+    "sunlight loki vellu.",
+    "Body lo **cortisol balance** set avthadhi",
+    "Natural ga **energy levels** peruguthayi",
+    "Night ki **sleep quality** improve avthadhi",
+    "Lazy feeling ventane **disappear** avthadhi",
+    "Mood motham **fresh** ga maaruthadhi",
+    "thoughts ekkuva aithe,",
+    "challa neellu thaagu.",
+    "Dehydrated brain ki **hydration** dhorukuthadhi",
+    "Internal organs fast ga **activate** avthayi",
+    "Morning vachhe **mental fog** pothadhi",
+    "Gut health ventane **stable** avthadhi",
+    "Body ki **instant shock** thagili lechuddi",
+    "day start chesemundu,",
+    "one task note cheyi.",
+    "Mothham day ki **clear focus** vasthadhi",
+    "Brain lo **random distractions** aaguthayi",
+    "Goal clarity unte **stress zero** avthadhi",
+    "Productivity automatic ga **double** avthadhi",
+    "Nuvve nee day ni **dominate** chesthav"
+   ],
+   "bridge": null,
+   "cta": null,
+   "caption": "Poddukutho ne screen chusthe day motham vere valla control lo untadhi.\nMorning nee mood ni nuvve control cheyyi.\nEe post save cheskondi, mee friend ki share cheyandi.\n\n➕ Roju oka 'next version' kosam @nextversion_telugu ni follow cheyyi.\n\n#nextversion #discipline #telugumotivation #morningroutine #mentalstrength",
+   "labels": {
+    "format": "pairs",
+    "layout": "pairs-split",
+    "topic_category": "focus, productivity and morning routine",
+    "title_style": "better version (nuvvu better avvalante)",
+    "hook_type": "pain",
+    "engage": "follow"
+   },
+   "slides": [
+    "slide01.jpg",
+    "slide02.jpg",
+    "slide03.jpg",
+    "slide04.jpg",
+    "slide05.jpg",
+    "slide06.jpg",
+    "slide07.jpg",
+    "slide08.jpg",
+    "slide09.jpg"
+   ],
+   "why": {
+    "why_topic": "testing (new idea)",
+    "why_format": "proven winner",
+    "why_title": "testing (new idea)",
+    "why_layout": "testing (new idea)",
+    "why_engage": "testing (new idea)"
+   },
+   "made_on": "2026-12-14",
+   "folder": "carousel/posts/20261214-1119A",
+   "published": false
   }
  ],
  "playbook": [
-  "HOOK: Use high-tension psychological triggers, emotional pain points, and societal pressure in Telugu to drive massive shares and saves.",
-  "CONTENT: Adopt the 'pairs' format layout for mental habit and self-control topics to boost viral performance.",
-  "CONTENT: Structure money mindset and practical saving topics using clean list formats with actionable numeric steps to drive follower growth.",
-  "CONTENT: Focus core topics around daily mood energy fixes, lifestyle changes, and phone addiction management.",
-  "CONTENT: Keep point structures direct and punchy to maintain maximum readability and fast comprehension.",
-  "SALES: Focus engagement triggers on high-impact calls-to-action like saves and shares for maximum viral momentum.",
-  "AVOID: Avoid using complex or disconnected layouts that lower reach and drop engagement metrics to near zero.",
-  "AVOID: Avoid low-impact formatting choices on time-wasting topics that fail to generate meaningful shares or saves."
+  "HOOK: Use high-tension psychological pain points, harsh realities, and direct audience calls in Telugu to drive massive viral reach and share rates.",
+  "CONTENT: Adopt the 'pairs' format layout for mental habit, mood resets, and discipline topics to maximize viral performance and spread.",
+  "CONTENT: Keep point structures direct, punchy, and actionable using simple Telugu words to maintain maximum readability and fast comprehension.",
+  "CONTENT: Focus core topics around daily mood energy fixes, phone addiction management, and self-control habits.",
+  "SALES: Keep focus balanced across reach, engagement, and follows by leaning into relatable personal growth pain points.",
+  "AVOID: Avoid generic sign lists, passive questions, and low-impact list formats on time-wasting or habit topics that fail to generate shares.",
+  "AVOID: Avoid complex or disconnected layouts that lower reach and drop engagement metrics to near zero."
  ],
  "baseline": {
   "reach": 818.0,
@@ -1653,7 +1721,20 @@
   "usBfjbeKbD6ZI",
   "usHpX-ljQ0JAA",
   "usq-3Gzu2pYrE",
-  "uswn7XfH9zgec"
+  "uswn7XfH9zgec",
+  "us7QG8yxoeqag",
+  "ussp4vN4Hn_xk",
+  "usSGmyVtcMcj0",
+  "usMr8AXkhze38",
+  "usMz7a7E_ExMI",
+  "us5yHk6-8Hdcg",
+  "usSC79fRB7eI8",
+  "us_aUiQt_Sv6Q",
+  "us3x365ToKOK8",
+  "usF2SrBdv9swk",
+  "usUaMCMWxms1I",
+  "usnbr1QsFaa-k",
+  "usfybTtd3efko"
  ],
  "market_rules": [
   "FORMAT BLUEPRINT (words + structure only): hook=Audience identifier + mandatory lesson ('Prathi purushudu nerchukovalsina vishayalu'); points=1 action statement per slide (e.g., 'Fight cheyadam nerchukondi', 'Pusthakalu chadavandi'); flow=Cover: Epic conflict graphic + masculine hook -> Slide 2: Action rule 1 -> Slide 3: Action rule 2 -> Slide 4: Action rule 3; why=Taps into the masculine urge for respect, strength, and duty, compelling an instant swipe.; REBUILD: write your own Telugu version",
@@ -1682,10 +1763,10 @@
   "list-classic"
  ],
  "winner_formulas": [
-  "title = number + control; points = problem statement then phone action/solution",
-  "title = better version challenge; points = trigger then physiological or mental relief",
-  "title = nobody tells you truth; points = rule or timeline plan followed by concrete saving steps"
+  "title = number + mental control or problem + action; points = pairs split format with direct relief or habit change outcomes",
+  "title = better version lifestyle statement; points = pairs band layout addressing daily habits like phone scrolling and overthinking",
+  "title = hard truth or intlo pressure problem; points = pairs layout showing immediate psychological shields and mental boosts"
  ],
- "insight": "Data shows that 'pairs' formatted carousels targeting daily mental resets, stress control, and phone habits achieve the highest viral reach and shares. Conversely, generic list layouts with weak hooks suffer from near-zero engagement and poor follower conversion.",
- "learned_on": "2026-12-13"
+ "insight": "Carousels utilizing the 'pairs' format with high-tension pain hooks and actionable mental reset solutions consistently outperform traditional list formats in reach and shares. Keeping layouts split or banded drastically improves user retention and virality.",
+ "learned_on": "2026-12-14"
 }
