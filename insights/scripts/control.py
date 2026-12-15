@@ -3,6 +3,7 @@
   /sales off        sales posts OFF (every B post becomes a pure-value post)
   /sales off 14     sales OFF for 14 days, then turns ON by itself
   /sales on         sales posts ON (B posts = value + bridge + START)
+  /carousel on|off  carousel posts OFF (nothing is made or posted) or ON again. Default: OFF
   /add name1 name2      add competitor pages in YOUR niche
   /addformula name      add viral pages from ANOTHER niche (formula donors)
   /remove name          remove a page from both lists
@@ -40,7 +41,7 @@ YT_GOALS = {   # YouTube brain: what to maximise. hook = % watched, reach = view
     "likes": {"hook": 0.10, "reach": 0.25, "spread": 0.0, "value": 0.55, "follow": 0.10},
     "subs": {"hook": 0.05, "reach": 0.20, "spread": 0.0, "value": 0.15, "follow": 0.60},
 }
-DEFAULT = {"yt_competitors": [], "yt_goal": "balanced", "goal": "balanced", "competitors": [], "formula_pages": [], "sales": False, "sales_on_date": None, "paused": False, "last_update": 0, "started": None}
+DEFAULT = {"yt_competitors": [], "yt_goal": "balanced", "goal": "balanced", "competitors": [], "formula_pages": [], "sales": False, "carousel": False, "sales_on_date": None, "paused": False, "last_update": 0, "started": None}
 
 
 def now():
@@ -94,9 +95,10 @@ def status_text(s):
     g = s.get("goal", "balanced")
     note = " (sales are OFF, so this works like balanced for now)" if g == "sales" and not s["sales"] else ""
     return (f"⚙️ AUTOPILOT STATUS\nSales posts: {sales}\nInstagram goal: {g}{note}\n"
+            f"Carousels: {'ON ✅' if s.get('carousel') else 'OFF ⏸ (turn on with /carousel on)'}\n"
             f"YouTube goal: {s.get('yt_goal', 'balanced')}\n"
             f"Posting: {'PAUSED 🛑' if s['paused'] else 'RUNNING ▶️'}\n\n"
-            "Commands: /goal viral|followers|sales|balanced | /sales on|off|off 14 | /add page | /addformula page | /remove page | /pages | /ytadd | /ytgoal | /pause | /resume | /status")
+            "Commands: /goal viral|followers|sales|balanced | /sales on|off|off 14 | /carousel on|off | /add page | /addformula page | /remove page | /pages | /ytadd | /ytgoal | /pause | /resume | /status")
 
 
 def clean_name(x):
@@ -177,6 +179,14 @@ def handle(s, text):
     if cmd == "/resume":
         s["paused"] = False
         return "▶️ Running again. Next post goes out on schedule."
+    if cmd == "/carousel":
+        if arg and arg[0] == "on":
+            s["carousel"] = True
+            return "🎠 Carousel posts ON. The next carousel slot will make and post one."
+        if arg and arg[0] == "off":
+            s["carousel"] = False
+            return "⏸ Carousel posts OFF. Nothing will be made or posted until you send /carousel on."
+        return "Use: /carousel on  or  /carousel off\nNow: " + ("ON" if s.get("carousel") else "OFF")
     if cmd == "/sales":
         if arg and arg[0] == "on":
             s["sales"], s["sales_on_date"] = True, None
