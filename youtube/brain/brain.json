@@ -50,13 +50,13 @@
     "views": 12943.0,
     "reach": 12943.0
    },
-   "age_hours": 160,
+   "age_hours": 167,
    "powers": {
-    "reach": 3.04,
-    "value": 0.71
+    "reach": 2.71,
+    "value": 0.54
    },
-   "viral_score": 2.143,
-   "hook_score": 1.875
+   "viral_score": 1.878,
+   "hook_score": 1.628
   },
   {
    "id": "20261209-1621A",
@@ -114,13 +114,13 @@
     "views": 18671.0,
     "reach": 18671.0
    },
-   "age_hours": 136,
+   "age_hours": 143,
    "powers": {
-    "reach": 4.38,
-    "value": 1.63
+    "reach": 3.91,
+    "value": 1.24
    },
-   "viral_score": 3.321,
-   "hook_score": 3.004
+   "viral_score": 2.884,
+   "hook_score": 2.576
   },
   {
    "id": "20261209-1704A",
@@ -178,13 +178,13 @@
     "views": 5281.0,
     "reach": 5281.0
    },
-   "age_hours": 135,
+   "age_hours": 143,
    "powers": {
-    "reach": 1.24,
-    "value": 1.0
+    "reach": 1.11,
+    "value": 0.76
    },
-   "viral_score": 1.147,
-   "hook_score": 1.12
+   "viral_score": 0.974,
+   "hook_score": 0.934
   },
   {
    "id": "20261209-1708A",
@@ -242,13 +242,13 @@
     "views": 8361.0,
     "reach": 8361.0
    },
-   "age_hours": 135,
+   "age_hours": 143,
    "powers": {
-    "reach": 1.96,
-    "value": 2.84
+    "reach": 1.75,
+    "value": 2.16
    },
-   "viral_score": 2.3,
-   "hook_score": 2.402
+   "viral_score": 1.911,
+   "hook_score": 1.958
   },
   {
    "id": "20261209-1832A",
@@ -362,14 +362,14 @@
     "views": 2362.0,
     "reach": 2362.0
    },
-   "age_hours": 125,
+   "age_hours": 133,
    "video_id": "BSkVGe-2a8g",
    "powers": {
-    "reach": 0.55,
-    "value": 1.68
+    "reach": 0.5,
+    "value": 1.28
    },
-   "viral_score": 0.986,
-   "hook_score": 1.116
+   "viral_score": 0.796,
+   "hook_score": 0.886
   },
   {
    "id": "20261210-0856B",
@@ -431,7 +431,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 119,
+   "age_hours": 127,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -500,13 +500,13 @@
     "views": 4262.0,
     "reach": 4262.0
    },
-   "age_hours": 99,
+   "age_hours": 107,
    "powers": {
-    "reach": 1.0,
-    "value": 0.93
+    "reach": 0.89,
+    "value": 0.71
    },
-   "viral_score": 0.973,
-   "hook_score": 0.965
+   "viral_score": 0.822,
+   "hook_score": 0.8
   },
   {
    "id": "20261211-1022A",
@@ -568,13 +568,13 @@
     "views": 48040.0,
     "reach": 48040.0
    },
-   "age_hours": 94,
+   "age_hours": 101,
    "powers": {
     "reach": 5,
-    "value": 1.73
+    "value": 1.32
    },
-   "viral_score": 3.743,
-   "hook_score": 3.366
+   "viral_score": 3.584,
+   "hook_score": 3.159
   },
   {
    "id": "20261212-0520A",
@@ -639,13 +639,13 @@
     "views": 82.0,
     "reach": 82.0
    },
-   "age_hours": 75,
+   "age_hours": 82,
    "powers": {
     "reach": 0.02,
     "value": 0.0
    },
-   "viral_score": 0.012,
-   "hook_score": 0.01
+   "viral_score": 0.011,
+   "hook_score": 0.009
   },
   {
    "id": "20261212-1130B",
@@ -711,13 +711,13 @@
     "views": 2295.0,
     "reach": 2295.0
    },
-   "age_hours": 68,
+   "age_hours": 76,
    "powers": {
-    "reach": 0.54,
-    "value": 2.3
+    "reach": 0.48,
+    "value": 1.75
    },
-   "viral_score": 1.216,
-   "hook_score": 1.42
+   "viral_score": 0.97,
+   "hook_score": 1.117
   },
   {
    "id": "20261213-0406A",
@@ -787,7 +787,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 52,
+   "age_hours": 60,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -858,7 +858,13 @@
     "views": 16590.0,
     "reach": 16590.0
    },
-   "age_hours": 46
+   "age_hours": 53,
+   "powers": {
+    "reach": 3.48,
+    "value": 1.27
+   },
+   "viral_score": 2.629,
+   "hook_score": 2.375
   },
   {
    "id": "20261214-0334A",
@@ -925,7 +931,7 @@
     "views": 160.0,
     "reach": 160.0
    },
-   "age_hours": 28
+   "age_hours": 36
   },
   {
    "id": "20261214-0924B",
@@ -990,7 +996,64 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 22
+   "age_hours": 30
+  },
+  {
+   "id": "20261215-1543B",
+   "reel": "B",
+   "topic": "Elders cheppe maata: Intlo ammayi navvu ekkuva unte lakshmi kataksham ani antaru, adi enduko telusa? 4 points: Positive vibes perugutayi, family lo godavalu taggutayi, luck attract avutundi, financial status perugutundi.",
+   "title": "ఎవరు చెప్పని **ఇంటి** అసలు రహస్యం",
+   "points": [
+    "ఇంట్లో అమ్మాయి నవ్వు పాజిటివిటీని పెంచుతుంది",
+    "ఆర్థిక వృద్ధికి నవ్వు ఒక బలమైన సూచన",
+    "గొడవలు లేని ఇంట్లో లక్ష్మీదేవి నివాసం ఉంటుంది",
+    "కొత్త ఆశలతో రోజులు కలిసి వస్తాయి",
+    "ఏ పని మొదలుపెట్టినా సక్సెస్ అయ్యే ఛాన్స్",
+    "ఇది పెద్దలు తరతరాలుగా నమ్మే గొప్ప సత్యం"
+   ],
+   "yt_title": "ఇంట్లో లక్ష్మీ కటాక్షం ఉండాలంటే ఇది చేయండి #shorts",
+   "description": "ఇంట్లో లక్ష్మీదేవి నివాసం ఉండాలంటే ఏం చేయాలో తెలుసా? మన సంప్రదాయం మరియు పెద్దలు చెప్పే ఆసక్తికరమైన విషయాలు ఇవే. మరిన్ని అప్డేట్స్ కోసం సబ్స్క్రైబ్ చేసుకోండి.\n\n#shorts #telugu #prosperitytips #ancientbeliefs #teluguculture",
+   "tags": [
+    "prosperity tips",
+    "ancient beliefs",
+    "telugu culture",
+    "lakshmi devi",
+    "happy home",
+    "luck facts",
+    "telugu trending",
+    "nextversion telugu",
+    "telugu podcast",
+    "telugu one originals",
+    "think telugu podcast",
+    "telugu books",
+    "telugu",
+    "telugu shorts",
+    "తెలుగు"
+   ],
+   "labels": {
+    "niche": "beliefs_traits",
+    "format": "signs_beliefs",
+    "look": "torn_dark",
+    "accent": "#D11A1A",
+    "title_style": "luck / sign curiosity (అదృష్టవంతులు)",
+    "photos": "1",
+    "hook_type": "truth",
+    "title_len": "medium (6-8 words)",
+    "has_number": "no",
+    "is_question": "no"
+   },
+   "why": {
+    "why_niche": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_title_len": "testing (new idea)",
+    "why_photos": "proven winner",
+    "why_format": "testing (new idea)",
+    "why_look": "testing (new idea)"
+   },
+   "music": "calm2.mp3",
+   "made_on": "2026-12-15",
+   "folder": "youtube/posts/20261215-1543B",
+   "published": false
   }
  ],
  "playbook": [
@@ -1004,8 +1067,8 @@
   "CONTENT: Craft concise points that directly deliver on the bold promise made in the title hook."
  ],
  "baseline": {
-  "reach": 4262.0,
-  "value": 0.757
+  "reach": 4771.5,
+  "value": 0.995
  },
  "last_report": "2026-12-13",
  "used_photos": [
@@ -1029,7 +1092,8 @@
   "usXENKtkH1iBQ",
   "usbJmXPpuEnvs",
   "usYm1qmOgxoyg",
-  "us3lwNOJz4Eh0"
+  "us3lwNOJz4Eh0",
+  "usSwaEMQAzP_8"
  ],
  "active_powers": [
   "reach",
