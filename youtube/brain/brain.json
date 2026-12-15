@@ -47,16 +47,16 @@
    "metrics": {
     "likes": 7.0,
     "comments": 0,
-    "views": 12933.0,
-    "reach": 12933.0
+    "views": 12943.0,
+    "reach": 12943.0
    },
-   "age_hours": 137,
+   "age_hours": 160,
    "powers": {
-    "reach": 2.45,
+    "reach": 3.04,
     "value": 0.71
    },
-   "viral_score": 1.783,
-   "hook_score": 1.582
+   "viral_score": 2.143,
+   "hook_score": 1.875
   },
   {
    "id": "20261209-1621A",
@@ -111,16 +111,16 @@
    "metrics": {
     "likes": 23.0,
     "comments": 0,
-    "views": 18668.0,
-    "reach": 18668.0
+    "views": 18671.0,
+    "reach": 18671.0
    },
-   "age_hours": 113,
+   "age_hours": 136,
    "powers": {
-    "reach": 3.54,
+    "reach": 4.38,
     "value": 1.63
    },
-   "viral_score": 2.802,
-   "hook_score": 2.581
+   "viral_score": 3.321,
+   "hook_score": 3.004
   },
   {
    "id": "20261209-1704A",
@@ -175,16 +175,16 @@
    "metrics": {
     "likes": 4.0,
     "comments": 0,
-    "views": 5278.0,
-    "reach": 5278.0
+    "views": 5281.0,
+    "reach": 5281.0
    },
-   "age_hours": 112,
+   "age_hours": 135,
    "powers": {
-    "reach": 1.0,
+    "reach": 1.24,
     "value": 1.0
    },
-   "viral_score": 1.0,
-   "hook_score": 1.0
+   "viral_score": 1.147,
+   "hook_score": 1.12
   },
   {
    "id": "20261209-1708A",
@@ -239,16 +239,16 @@
    "metrics": {
     "likes": 18.0,
     "comments": 1.0,
-    "views": 8329.0,
-    "reach": 8329.0
+    "views": 8361.0,
+    "reach": 8361.0
    },
-   "age_hours": 112,
+   "age_hours": 135,
    "powers": {
-    "reach": 1.58,
-    "value": 2.85
+    "reach": 1.96,
+    "value": 2.84
    },
-   "viral_score": 2.068,
-   "hook_score": 2.215
+   "viral_score": 2.3,
+   "hook_score": 2.402
   },
   {
    "id": "20261209-1832A",
@@ -359,17 +359,17 @@
    "metrics": {
     "likes": 3.0,
     "comments": 0,
-    "views": 2346.0,
-    "reach": 2346.0
+    "views": 2362.0,
+    "reach": 2362.0
    },
-   "age_hours": 102,
+   "age_hours": 125,
    "video_id": "BSkVGe-2a8g",
    "powers": {
-    "reach": 0.44,
-    "value": 1.69
+    "reach": 0.55,
+    "value": 1.68
    },
-   "viral_score": 0.923,
-   "hook_score": 1.066
+   "viral_score": 0.986,
+   "hook_score": 1.116
   },
   {
    "id": "20261210-0856B",
@@ -431,7 +431,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 96,
+   "age_hours": 119,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -497,16 +497,16 @@
    "metrics": {
     "likes": 3.0,
     "comments": 0,
-    "views": 4241.0,
-    "reach": 4241.0
+    "views": 4262.0,
+    "reach": 4262.0
    },
-   "age_hours": 77,
+   "age_hours": 99,
    "powers": {
-    "reach": 0.8,
+    "reach": 1.0,
     "value": 0.93
    },
-   "viral_score": 0.853,
-   "hook_score": 0.868
+   "viral_score": 0.973,
+   "hook_score": 0.965
   },
   {
    "id": "20261211-1022A",
@@ -563,18 +563,18 @@
    "published_at": "2026-12-11T10:23:28.257569+05:30",
    "video_id": "BkcZUIKXiHQ",
    "metrics": {
-    "likes": 64.0,
+    "likes": 63.0,
     "comments": 0,
-    "views": 47965.0,
-    "reach": 47965.0
+    "views": 48040.0,
+    "reach": 48040.0
    },
-   "age_hours": 71,
+   "age_hours": 94,
    "powers": {
     "reach": 5,
-    "value": 1.76
+    "value": 1.73
    },
-   "viral_score": 3.754,
-   "hook_score": 3.38
+   "viral_score": 3.743,
+   "hook_score": 3.366
   },
   {
    "id": "20261212-0520A",
@@ -636,16 +636,16 @@
    "metrics": {
     "likes": 0,
     "comments": 0,
-    "views": 81.0,
-    "reach": 81.0
+    "views": 82.0,
+    "reach": 82.0
    },
-   "age_hours": 52,
+   "age_hours": 75,
    "powers": {
     "reach": 0.02,
     "value": 0.0
    },
-   "viral_score": 0.009,
-   "hook_score": 0.008
+   "viral_score": 0.012,
+   "hook_score": 0.01
   },
   {
    "id": "20261212-1130B",
@@ -708,10 +708,16 @@
    "metrics": {
     "likes": 4.0,
     "comments": 0,
-    "views": 2016.0,
-    "reach": 2016.0
+    "views": 2295.0,
+    "reach": 2295.0
    },
-   "age_hours": 46
+   "age_hours": 68,
+   "powers": {
+    "reach": 0.54,
+    "value": 2.3
+   },
+   "viral_score": 1.216,
+   "hook_score": 1.42
   },
   {
    "id": "20261213-0406A",
@@ -781,7 +787,13 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 29
+   "age_hours": 52,
+   "powers": {
+    "reach": 0.0,
+    "value": 0.0
+   },
+   "viral_score": 0.0,
+   "hook_score": 0.0
   },
   {
    "id": "20261213-1016B",
@@ -841,12 +853,12 @@
    "published_at": "2026-12-13T10:18:25.825623+05:30",
    "video_id": "CsMvJWXd7oU",
    "metrics": {
-    "likes": 18.0,
+    "likes": 21.0,
     "comments": 0,
-    "views": 11330.0,
-    "reach": 11330.0
+    "views": 16590.0,
+    "reach": 16590.0
    },
-   "age_hours": 23
+   "age_hours": 46
   },
   {
    "id": "20261214-0334A",
@@ -908,12 +920,12 @@
    "published_at": "2026-12-14T03:38:34.416449+05:30",
    "video_id": "7RbwqK4ZJmA",
    "metrics": {
-    "likes": 0,
+    "likes": 2.0,
     "comments": 0,
-    "views": 0,
-    "reach": 0
+    "views": 160.0,
+    "reach": 160.0
    },
-   "age_hours": 6
+   "age_hours": 28
   },
   {
    "id": "20261214-0924B",
@@ -971,22 +983,29 @@
    "buffer_id": "6b1f6930bee0e9daae1e3574",
    "published_at": "2026-12-14T09:27:41.899303+05:30",
    "buffer_error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-   "manual": true
+   "manual": true,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "reach": 0
+   },
+   "age_hours": 22
   }
  ],
  "playbook": [
-  "NICHE: Focus heavily on psychology and relationship niches as they significantly outperform money growth topics.",
+  "NICHE: Focus heavily on psychology and relationship niches as they significantly outperform money and trait topics.",
   "HOOK: Use 'truth' or 'curiosity' hook types and strictly avoid questions in titles.",
-  "CONTENT: Include explicit numbers in titles to drive higher reach and viral performance.",
-  "AVOID: Avoid question-based titles as they correlate with lower average viral scores.",
+  "CONTENT: Keep titles concise, preferably short (3-4 words) or medium length (5-8 words), avoiding long (9-12 words) titles.",
+  "CONTENT: Utilize single-photo setups as they heavily outperform two-photo layouts in reach and viral scores.",
+  "AVOID: Avoid question-based titles and question-answer formats which consistently yield lower engagement.",
   "HOOK: Start titles with shocking facts or 'nobody tells you' phrasing to maximize initial viewer attention.",
-  "CONTENT: Utilize single-photo setups for broader general reach based on top-performing metrics.",
-  "AVOID: Do not use question-answer formats or cluttered structures which yield weak engagement.",
-  "CONTENT: Craft concise points that directly deliver on the promise made in the title hook."
+  "AVOID: Do not use dark or cluttered visual looks like 'torn_dark'; stick to high-performing styles like 'torn_yellow'.",
+  "CONTENT: Craft concise points that directly deliver on the bold promise made in the title hook."
  ],
  "baseline": {
-  "reach": 5278.0,
-  "value": 0.758
+  "reach": 4262.0,
+  "value": 0.757
  },
  "last_report": "2026-12-13",
  "used_photos": [
@@ -1017,10 +1036,10 @@
   "value"
  ],
  "winner_formulas": [
-  "Niche topic + Hard truth title style + 1 Photo setup + Truth hook",
-  "Psychology angle + Number in title + 1 Photo setup + Curiosity hook",
-  "Relationship context + Medium-length title + Do-dont format + High-impact accent look"
+  "Niche Hook + 1 Photo + Hard Truth / Nobody Tells You Title Style + Medium Title Length",
+  "Psychology Topic + Curiosity Hook + Single Photo Setup + Short Title",
+  "Relationship Niche + Do/Don't Format + Torn Yellow Visual Look + Truth Hook"
  ],
- "insight": "Data shows that relationship and psychology niches heavily outperform money growth topics. Furthermore, using single-photo setups with truth or curiosity hooks without questions drives the highest viral reach and audience retention.",
- "learned_on": "2026-12-14"
+ "insight": "Data clearly shows that psychology and relationship niches paired with single-photo setups and 'torn_yellow' visuals dominate viral reach. Meanwhile, long titles (9-12 words), two-photo layouts, and question-based titles severely tank engagement and should be avoided entirely.",
+ "learned_on": "2026-12-15"
 }
