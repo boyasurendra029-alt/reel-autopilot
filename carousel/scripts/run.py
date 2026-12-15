@@ -89,6 +89,9 @@ def main():
         if cmd == "make":
             reel = sys.argv[2].upper()
             ctl = control.sync()
+            if not ctl.get("carousel"):
+                print("⏸ Carousels are OFF (Telegram: /carousel on to turn them on). Nothing made.")
+                return
             if ctl["paused"]:
                 print("🛑 Paused from Telegram: nothing made today.")
                 return
@@ -105,6 +108,9 @@ def main():
             maker.make_carousel(brain, plan)
             cleanup()
         elif cmd == "publish":
+            if not control.sync().get("carousel"):
+                print("⏸ Carousels are OFF: nothing to post.")
+                return
             if control.sync()["paused"]:
                 print("🛑 Paused from Telegram: not posting.")
                 return
