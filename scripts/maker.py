@@ -29,10 +29,12 @@ def pick_topic(brain, category, avoid_today=()):
     for attempt in range(3):
         res = gemini(f"""Give 15 fresh, highly viral Instagram reel topic ideas for a Telugu page.
 Audience: {CFG['page']['audience']}.
-Category: {category}.
-Pure value content that this audience loves to share and save. Do NOT teach any online skill or business.
+Topic family: {category}.
+This page's biggest reels (copy the FORMULA, never the words): {CFG.get('winners', [])}
+Ideas must be about OTHER PEOPLE, psychology, body language, attraction, power or hard truths: things a viewer can notice in a person today.
+NEVER about money, income, salary, side hustles, business or earning. Clean and respectful: nothing sexual.
 Write each topic as one short line in Tenglish (roman letters).
-Do NOT repeat or rephrase any of these already-used topics: {old_topics[-120:]}
+Do NOT repeat or rephrase any of these already-used topics or old viral reels: {old_topics[-120:] + CFG.get('winners', [])}
 Return JSON: {{"topics": ["..."]}}""")
         cands = [t.strip() for t in res.get("topics", []) if t.strip()]
         vecs = embed(cands) if cands else None
@@ -54,9 +56,119 @@ def poses():
     return sorted(p.stem for p in (ROOT / "assets" / "character").rglob("*.png"))
 
 
+# ------------------------------------------------------------------ 2a. NEVER-REPEAT ENGINE (titles, key phrases, whole points)
+KEY_RX = re.compile(r"\*\*(.+?)\*\*")
+
+
+def norm(t):
+    t = re.sub(r"\*\*", "", t or "").lower()
+    return re.sub(r"[\s\.,!?:;'\"“”‘’()\-–—|/]+", " ", t).strip()
+
+
+def sim(a, b):
+    sm = difflib.SequenceMatcher(None, a, b)
+    return sm.ratio() if sm.real_quick_ratio() > 0.5 and sm.quick_ratio() > 0.5 else 0.0
+
+
+def keys_of(points):
+    return [norm(k) for p in points for k in KEY_RX.findall(p) if norm(k)]
+
+
+def past(brain, field, last=400):
+    return [x for p in brain["posts"][-last:] for x in (p.get(field) or [])]
+
+
+def used_keys(brain, last=300):
+    return keys_of(past(brain, "points", last))
+
+
+def recent_titles(brain, k=40):
+    return [norm(p.get("title", "")) for p in brain["posts"][-k:] if p.get("title")]
+
+
+def repeat_problems(c, brain):
+    """Hard stop for repeated content: same title, same key phrase, same idea, same opening words."""
+    out = []
+    if not brain or not brain.get("posts"):
+        return out
+    t = norm(c.get("title", ""))
+    olds = [norm(p.get("title", "")) for p in brain["posts"] if p.get("title")]
+    if any(sim(t, o) >= 0.6 for o in olds):
+        out.append("title is too similar to an old title: write a completely different hook")
+    first2 = " ".join(t.split()[:2])
+    if first2 and any(" ".join(o.split()[:2]) == first2 for o in olds[-12:]):
+        out.append("title opens with the same first words as a recent title: start with different words")
+    oldk, newk = used_keys(brain), keys_of(c.get("points", []))
+    exact = [k for k in newk if any(sim(k, o) >= 0.9 for o in oldk)]
+    near = [k for k in newk if any(sim(k, o) >= 0.75 for o in oldk)]
+    if exact or len(near) >= 2:
+        out.append("these highlighted key phrases were already used in old reels, use new ideas: " + ", ".join((exact or near)[:4]))
+    oldp = [norm(x) for x in past(brain, "points", 250)]
+    same = [p for p in c.get("points", []) if any(sim(norm(p), o) >= 0.68 for o in oldp)]
+    if same:
+        out.append("these points repeat an old idea, write different ones: " + " | ".join(same[:2]))
+    firsts = [norm(p).split()[0] for p in c.get("points", []) if norm(p).split()]
+    if firsts and max(firsts.count(w) for w in set(firsts)) >= 3:
+        out.append("3 or more points start with the same word: vary how points begin")
+    return out
+
+
+def avoid_block(brain):
+    keys = list(dict.fromkeys(used_keys(brain, 120)))[-70:]
+    titles = [p.get("title", "").replace("**", "") for p in brain["posts"][-25:]]
+    if not keys and not titles:
+        return ""
+    return (f"\nNEVER REPEAT (the page must feel fresh every day):\n- old key phrases, do not reuse or rephrase: {keys}\n"
+            f"- old titles, the new hook must be clearly different: {titles}\n"
+            "- use a NEW gesture / sign / sentence / habit in every point, never one that was used before.")
+
+
+def write_best(brain, plan, topic, feedback=""):
+    """Brain power: write several different drafts, throw out repeats and rule-breakers,
+    then let an AI judge pick the draft most likely to go viral (hook, specific, new, shareable)."""
+    k = int(CFG["brain"].get("drafts", 3))
+    drafts, valid = [], []
+    for i in range(k):
+        try:
+            d = write(brain, plan, topic, feedback)
+        except Exception as e:
+            print(f"  draft {i + 1} failed: {e}")
+            continue
+        drafts.append(d)
+        if not check(d, plan["reel"], plan.get("n"), brain):
+            valid.append(d)
+    if not valid:
+        return drafts[0] if drafts else write(brain, plan, topic, feedback)
+    if len(valid) == 1:
+        return valid[0]
+    try:
+        view = [{"i": i, "title": d["title"], "points": d["points"]} for i, d in enumerate(valid)]
+        res = gemini(f"""You are the harshest viral Instagram reel judge for a Telugu psychology page.
+The page's biggest reels (the winning formula): {CFG.get('winners', [])}
+Score each draft 1-10 on: hook (would a stranger stop scrolling?), specific (observable, testable today, not vague),
+fresh (nothing generic or already common), shareable (would he send or save it?).
+Drafts: {json.dumps(view, ensure_ascii=False)}
+Return JSON: {{"scores": [{{"i": 0, "hook": 0, "specific": 0, "fresh": 0, "shareable": 0}}]}}""", temperature=0.2)
+        tot = {x["i"]: sum(x.get(m, 0) for m in ("hook", "specific", "fresh", "shareable")) for x in res.get("scores", [])
+               if isinstance(x.get("i"), int) and 0 <= x["i"] < len(valid)}
+        if tot:
+            best = max(tot, key=tot.get)
+            print(f"  ⚖️ judge: {len(valid)} valid drafts, draft {best + 1} wins ({tot[best]}/40)")
+            return valid[best]
+    except Exception as e:
+        print("  judge skipped:", e)
+    return valid[0]
+
+
 def write(brain, plan, topic, feedback=""):
-    reel, kw, n = plan["reel"], CFG["cta_keyword"], CFG["reels"][plan["reel"]]["points"]
-    rules = "BRAND LOCK: the lessons below change only the WORDS, hook, order and number of ideas. Layout, colours, fonts, photo style and watermark are fixed by the system - never mention or ask for them.\n" + "\n".join(f"- {r}" for r in brain.get("playbook", []) + brain.get("market_rules", [])) or "- (no data yet, use proven viral Telugu style)"
+    reel, kw, n = plan["reel"], CFG["cta_keyword"], plan.get("n") or pts_range(plan["reel"])[0]
+    seed = "\n".join(f"- {r}" for r in CFG.get("seed_rules", []))
+    learned = "\n".join(f"- {r}" for r in brain.get("playbook", []) + brain.get("market_rules", []))
+    rules = ("BRAND LOCK: the lessons below change only the WORDS, hook, order and number of ideas. Layout, colours, fonts, photo style and watermark are fixed by the system - never mention or ask for them.\n"
+             "PROVEN FORMULA from this page's own viral reels (these OVERRIDE any learned lesson that disagrees):\n" + seed +
+             "\nThe page's biggest reels (copy the formula, not the words):\n" + "\n".join(f"- {w}" for w in CFG.get("winners", [])) +
+             f"\nNEVER write like these weak old reels: {CFG.get('weak_examples', '')}" +
+             ("\n\nOther lessons learned from results:\n" + learned if learned else ""))
     sales = ""
     if reel == "B":
         sales = f"""
@@ -74,10 +186,10 @@ Write ONE text-image reel on the topic: "{topic}"
 Title style: {plan['title_style']}
 
 Structure:
-- TITLE: scroll-stopping, max 8 words. Wrap the 1-2 most powerful words in **double stars** (they become red).
-- {n} POINTS: pure viral value (truths, psychology, mistakes, habits). Each point 8-16 words (1-2 lines):
-  a strong statement + why it matters, so it hits emotionally. No ** in points.
-  Do NOT talk about any skill, business, or earning method in the points.{sales}
+- TITLE: a secret-power or flattering hook, max 7 words, so it fits on two big lines. Wrap the 1-2 most powerful words in **double stars** (they become red).
+- {n} POINTS: each point is ONE short, confident, specific line of 7-11 words (never longer). Something the viewer can notice in a person or test today
+  (a gesture, a sentence, a habit, a sign). Wrap the key phrase (2-4 words) of EVERY point in **double stars** (it becomes red).
+  Never write about money, income, salary, business or earning in the points.{sales}
 - pose: pick the character pose whose emotion best matches this reel, from {poses() or ["none"]}
 - caption: 2-3 short Telugu lines{' + "Comment ' + kw + '" line' if reel == 'B' else ' + ask to save/share'} + 6 hashtags.
 
@@ -85,6 +197,7 @@ Lessons the brain learned from this page's real results (follow them):
 {rules}
 
 Never use these words: {CFG['banned_words']}
+{avoid_block(brain)}
 {('FIX THESE PROBLEMS FROM YOUR LAST TRY: ' + feedback) if feedback else ''}
 
 Return JSON: {{"title": "...", "points": ["..."], "bridge": ["...", "..."], "cta": "...", "caption": "...", "pose": "..."}}
@@ -93,26 +206,36 @@ Return JSON: {{"title": "...", "points": ["..."], "bridge": ["...", "..."], "cta
 
 
 # ------------------------------------------------------------------ 3. QUALITY CHECK
-def check(c, reel):
+def pts_range(reel):
+    v = CFG["reels"][reel]["points"]
+    return (v[0], v[-1]) if isinstance(v, (list, tuple)) else (v, v)
+
+
+def check(c, reel, n=None, brain=None):
     problems = []
-    n = CFG["reels"][reel]["points"]
+    lo_n, hi_n = pts_range(reel)
+    n = n or hi_n
     text = " ".join([c.get("title", ""), *c.get("points", []), *(c.get("bridge") or []),
                      c.get("cta") or "", c.get("caption", "")]).lower()
     for w in CFG["banned_words"]:
         if w.lower() in text:
             problems.append(f"banned word used: {w}")
-    if len(c.get("title", "").split()) > 10:
-        problems.append("title too long (max 8 words)")
+    if len(c.get("title", "").split()) > 9:
+        problems.append("title too long (max 7 words)")
     if "**" not in c.get("title", ""):
         problems.append("title has no **highlighted** word")
     pts = c.get("points", [])
     if len(pts) != n:
         problems.append(f"need exactly {n} points, got {len(pts)}")
     for p in pts:
-        if len(p.split()) > 18:
-            problems.append(f"point too long (max 16 words): {p}")
-        if len(p.split()) < 6:
-            problems.append(f"point too short (write 1-2 full lines, 8-16 words): {p}")
+        if len(p.split()) > 14:
+            problems.append(f"point too long (max 11 words, one short line): {p}")
+        if len(p.split()) < 5:
+            problems.append(f"point too short (7-11 words): {p}")
+        if "**" not in p:
+            problems.append(f"point has no **highlighted** key phrase: {p}")
+    if re.search(r"₹|రూపాయ|\bRs\.?\s*\d|salary|సాలరీ|జీతం|income|ఆదాయం|సంపాదన", text, re.I) and reel == "A":
+        problems.append("no money / salary / income / rupee talk: write about people psychology instead")
     if reel == "B":
         if len(c.get("bridge") or []) != 2:
             problems.append("bridge must be exactly 2 lines")
@@ -120,6 +243,8 @@ def check(c, reel):
             problems.append(f"CTA must contain {CFG['cta_keyword']}")
     if not re.search(r"[ఀ-౿]", c.get("title", "")):
         problems.append("title must be in Telugu script")
+    if brain is not None:
+        problems += repeat_problems(c, brain)
     return problems
 
 
@@ -165,6 +290,10 @@ def page_html(c, reel):
         char = (f'<div id="sp" style="float:{fl};width:0;height:0"></div>'
                 f'<img id="ch" src="{uri}" style="float:{fl};clear:{fl};{shape}'
                 f'margin-{"left" if side == "r" else "right"}:{18 if side == "r" else 30}px">')
+    poster = c.get("layout") == "poster" and uri
+    if poster:      # viral 8.7M style: big character on top-centre, title under it, then the points
+        char = ""
+    pimg = f'<img id="pc" src="{uri}">' if poster else ""
     body = char + "".join(items)
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{{font-family:Rama;src:url('{fonts}/Ramabhadra.ttf')}}
@@ -181,7 +310,7 @@ h1{{text-align:center;font-family:Rama;font-size:calc(128px*var(--s));line-heigh
 #body{{margin-top:calc(36px*var(--s));flex:1 1 0;min-height:0}}
 #ch{{display:block;filter:drop-shadow(0 8px 16px rgba(70,48,28,.16)) sepia(.06)}}
 .pt{{display:flex;gap:16px;font-size:calc(48px*var(--s));font-weight:700;line-height:1.42;margin-bottom:calc(26px*var(--s))}}
-.pt span:last-child{{display:block}}
+.pt>span:last-child{{display:block}}
 .n{{color:{t['accent']};font-family:Rama;min-width:1.2em;flex-shrink:0}}
 .br{{font-size:calc(48px*var(--s));font-weight:700;line-height:1.45;margin-bottom:calc(14px*var(--s))}}
 .cta{{margin-top:calc(16px*var(--s));color:{t['accent']};font-family:Rama;font-size:calc(58px*var(--s));line-height:1.35}}
@@ -194,9 +323,15 @@ h1{{text-align:center;font-family:Rama;font-size:calc(128px*var(--s));line-heigh
 #box.L-bignum .n{{font-size:calc(104px*var(--s));line-height:.95;min-width:1.05em}}
 #box.L-bignum .pt{{font-size:calc(44px*var(--s));align-items:flex-start;gap:20px;margin-bottom:calc(30px*var(--s))}}
 #box.L-bignum h1{{font-size:calc(112px*var(--s))}}
+#pc{{display:block;height:calc(420px*var(--s));width:auto;max-width:55%;object-fit:contain;margin:0 auto calc(8px*var(--s));flex-shrink:0;filter:drop-shadow(0 8px 16px rgba(70,48,28,.16)) sepia(.06)}}
+#box.L-poster h1{{font-size:calc(116px*var(--s));line-height:1.2}}
+#box.L-poster .pt{{font-size:calc(50px*var(--s));margin-bottom:calc(22px*var(--s))}}
+#box.L-tag h1{{align-self:center;background:#FFD84D;border-radius:16px;padding:calc(10px*var(--s)) calc(34px*var(--s));font-size:calc(112px*var(--s));line-height:1.25;text-shadow:none}}
+#box.L-tag .line{{display:none}}
+#box.L-tag #body{{margin-top:calc(34px*var(--s))}}
 .handle{{padding-top:14px;font-size:30px;font-weight:700;color:{t['text']};text-align:{"left" if side == "r" else "right"};position:relative;z-index:2}}
 </style></head><body><div id="box" class="L-{c.get('layout') or 'classic'}">
-<h1>{rich(c['title'])}</h1><div class="line"></div>
+{pimg}<h1>{rich(c['title'])}</h1><div class="line"></div>
 <div id="body">{body}</div>
 <div class="handle">{html.escape(CFG['page']['handle'])}</div>
 </div><script>
@@ -295,11 +430,11 @@ def make_reel(brain, plan, content=None):
 
     feedback = ""
     for attempt in range(4):
-        c = content or write(brain, plan, topic, feedback)
+        c = content or write_best(brain, plan, topic, feedback)
         c["layout"] = plan.get("layout") or "classic"
         c.setdefault("char_place", place)
         c.setdefault("char_size", size)
-        problems = check(c, reel)
+        problems = check(c, reel, plan.get("n"), None if content else brain)
         if not problems:
             fit = render_image(c, reel, folder / "reel.jpg")
             if fit["ok"]:
@@ -313,7 +448,7 @@ def make_reel(brain, plan, content=None):
         raise RuntimeError("Could not write a reel that passes quality check: " + feedback)
 
     track = make_video(folder / "reel.jpg", folder / "reel.mp4", plan.get("music_mood"))
-    labels = {"topic_category": plan["topic_category"], "title_style": plan["title_style"],
+    labels = {"topic_category": plan["topic_category"], "title_style": plan["title_style"], "n_points": len(c["points"]),
               "layout": c["layout"], **({"music_mood": plan["music_mood"]} if plan.get("music_mood") else {}),
               "pose": c.get("pose"), "char_place": c["char_place"],
               "char_size": list(SIZES)[min(len(SIZES) - 1, list(SIZES).index(c["char_size"]) + fit.get("size", 0))]}

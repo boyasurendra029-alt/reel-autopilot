@@ -219,8 +219,15 @@ def choose(brain, dim, options, metric, reel=None, avoid=None):
     allv = [v for d in st.values() for v, _ in d]
     pm = statistics.mean(allv) if allv else 1.0
     sd = statistics.pstdev(allv) if len(allv) > 2 else 0.5
-    opts = [o for o in options if o != avoid] or options
-    draws = {o: ts_draw(st.get(o, []), pm, max(sd, 0.15)) for o in opts}
+    bad = set(avoid) if isinstance(avoid, (list, tuple, set)) else {avoid}
+    opts = [o for o in options if o not in bad] or list(options)
+    # AUTO-RETIRE: an idea tried 5+ times that stays far below normal is dropped (keep at least 2 options)
+    alive = [o for o in opts if not (len(st.get(o, [])) >= 5 and statistics.mean(v for v, _ in st[o]) < 0.4)]
+    if len(alive) >= 2:
+        opts = alive
+    # PRIORS: start from what the page's own viral reels already proved (config priors), not from zero
+    pri = (CFG.get("priors") or {}).get(dim, {})
+    draws = {o: ts_draw(st.get(o, []), pri.get(o, pm), max(sd, 0.15)) for o in opts}
     best = max(draws, key=draws.get)
     if random.random() < BC.get("explore_floor", 0.1):   # always keep 10% surprise tests (no overfitting)
         best = random.choice(opts)
@@ -252,7 +259,7 @@ def choose_pair(brain):
 
 
 # ------------------------------------------------------------------ LAYOUT TEMPLATES (brain can switch; brand look stays locked)
-LAYOUTS = ["classic", "statement", "bignum"]
+LAYOUTS = ["classic", "statement", "bignum", "poster", "tag"]   # poster = big character on top (8.7M style), tag = yellow title box (2.3M style)
 
 
 def pick_layout(brain, opts):
@@ -269,10 +276,14 @@ def pick_layout(brain, opts):
 def plan(brain, reel):
     last = next((p["labels"] for p in reversed(brain["posts"])), {})
     p = {"reel": reel}
+    recent_cats = [x["labels"].get("topic_category") for x in brain["posts"][-2:]]
     p["topic_category"], p["why_topic"] = choose(brain, "topic_category", CFG["topic_categories"], "viral_score",
-                                                 avoid=last.get("topic_category"))
+                                                 avoid=recent_cats)       # never the same family 3 times in a row
     p["title_style"], p["why_title"] = choose(brain, "title_style", CFG["title_styles"], "viral_score")
     p["layout"], p["why_layout"] = pick_layout(brain, LAYOUTS)
+    lo, hi = (CFG["reels"][reel]["points"] if isinstance(CFG["reels"][reel]["points"], (list, tuple))
+              else [CFG["reels"][reel]["points"]] * 2)
+    p["n"], p["why_n"] = choose(brain, "n_points", list(range(lo, hi + 1)), "viral_score", reel)   # brain learns the best point count
     moods = sorted(d.name for d in (ROOT / "assets" / "music").glob("*") if d.is_dir() and
                    (list(d.glob("*.mp3")) or list(d.glob("*.m4a"))))
     if moods:  # music folders = moods (calm, emotional, ...) -> brain learns which mood gets more reach
@@ -288,7 +299,8 @@ def plan(brain, reel):
 
 # ================================================================== LEARN (AI analyst)
 def short(p):
-    return {"reel": p["reel"], "title": p.get("title"), "points": (p.get("points") or [])[:5],
+    return {"reel": p["reel"], "title": p.get("title"), "points": (p.get("points") or [])[:7],
+            "caption": (p.get("caption") or "")[:90],
             "bridge": p.get("bridge"), "cta": p.get("cta"), "labels": p["labels"],
             "powers": p.get("powers"), "viral": p.get("viral_score"), "comment_rate": p.get("comment_rate")}
 
@@ -305,17 +317,20 @@ def learn(brain):
     today = now().strftime("%Y-%m-%d")
     if len(scored) < 4 or brain.get("learned_on") == today:
         return
-    recent = sorted(scored, key=lambda p: p["published_at"])[-60:]
+    recent = sorted(scored, key=lambda p: p["published_at"])[-120:]
     by_v = sorted(recent, key=lambda p: p["viral_score"], reverse=True)
     sales = sorted([p for p in recent if "comment_rate" in p], key=lambda p: p["comment_rate"], reverse=True)
     prompt = f"""You are the world's best Instagram growth analyst, working for a Telugu text-reel page (5-second reels: title + points + a mannequin character).
 Each reel has 4 powers vs the page's normal level (1.0 = normal): reach, spread (shares),
 value (saves), follow. Sales posts also have comment_rate = "{CFG['cta_keyword']}" comments per 1000 reached.
-Find what CAUSES success and failure: title style, topic, layout, music mood, hook words, point style, caption engagement line, bridge, CTA.
+Find what CAUSES success and failure: topic family, title style, hook words, number of points, point length and wording, layout, music mood, caption engagement line, bridge, CTA.
+Also compare the automation's reels against the PROVEN PRIOR: say what the best new reels do that the old viral ones also did, and what the worst do differently.
+Include 2-3 rules that start with AVOID: for patterns that repeat in the worst reels or that the page has overused.
 Only claim patterns the data supports. Recent reels matter more.
 
-TOP overall: {[short(p) for p in by_v[:6]]}
-WORST overall: {[short(p) for p in by_v[-6:]]}
+PROVEN PRIOR (the page's own older viral reels, 8.7M to 900K views): {CFG.get('winners', [])}
+TOP overall: {[short(p) for p in by_v[:10]]}
+WORST overall: {[short(p) for p in by_v[-10:]]}
 BEST sellers: {[short(p) for p in sales[:4]]}
 WORST sellers: {[short(p) for p in sales[-4:]]}
 Previous rules: {brain.get('playbook', [])}
