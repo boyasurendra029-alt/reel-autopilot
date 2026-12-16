@@ -1126,7 +1126,11 @@
    "music": "calm3.mp3",
    "made_on": "2026-12-16",
    "folder": "youtube/posts/20261216-0802A",
-   "published": false
+   "published": true,
+   "buffer_id": "6b21f9215737ad86445eecbd",
+   "published_at": "2026-12-16T08:06:22.521323+05:30",
+   "buffer_error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+   "manual": true
   }
  ],
  "playbook": [
