@@ -121,6 +121,12 @@ priors:
     bignum: 1.2
     statement: 0.9
 
+# Character picture mix. closeup = head + shoulders, full = full body. 0.8 / 0.2 = 8 of 10 reels use the close-up.
+# To let the brain decide again, delete these 3 lines.
+char_style_weights:
+  closeup: 0.8
+  full: 0.2
+
 # ---------------- LOOK ----------------
 theme:                          # only ONE background colour, text only black + red
   background: "#F3E3C9"         # warm beige
