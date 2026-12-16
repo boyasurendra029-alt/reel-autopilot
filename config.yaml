@@ -14,7 +14,7 @@ page:
 # ---------------- SALES ----------------
 cta_keyword: "START"            # Superprofile lo set chesina keyword ade undali
 # What the bridge may hint at. NEVER named in the reel.
-product_hint: "one high-income online skill that anyone can learn on a phone and earn from"
+product_hint: "earning money online from the phone: the benefit is more income, a second income, respect, freedom and a better life for the family"
 banned_words:                   # these words will NEVER appear in a reel
   - digital marketing
   - freelancing
@@ -57,18 +57,18 @@ title_styles:
   - "your habits decide your future: 'నీ అలవాట్లే నీ భవిష్యత్తును నిర్ణయిస్తాయి' (rich habit vs poor habit)"
   - "psychology tricks: 'సైకాలజీ ట్రిక్స్' that work on anyone"
 
-bridge_types:
-  - "pain to skill: knowing all this is useless if you have no earning skill"
-  - "story: a normal person changed life with one online skill"
-  - "mistake: waiting only for a degree/job is the biggest mistake"
-  - "future fear: in the AI era people without a skill will be left behind"
-  - "easy path: with just a phone and 1 hour a day you can learn it"
+bridge_types:                   # the bridge makes the viewer think about the BENEFIT OF EARNING MONEY
+  - "extra income: people with one online skill earn a second income from the phone, while others stay stuck on one salary"
+  - "empty pocket: you can read people, but if your pocket is empty nobody respects it, so earning is the real power"
+  - "earning benefit: the people who earn well get respect, freedom and a better life for their family, and it starts with one skill"
+  - "AI era: in the AI era people with an income skill earn while others struggle, so start earning from the phone now"
+  - "easy earning path: with just a phone and 1 hour a day ordinary people now earn online every month"
 
 cta_types:
-  - "free gift: comment KEYWORD and get the free roadmap in DM"
-  - "curiosity: want the full method? comment KEYWORD"
-  - "question: want to learn this? comment KEYWORD"
-  - "challenge: only if you are serious, comment KEYWORD"
+  - "free gift: comment KEYWORD and get the free online earning roadmap in DM"
+  - "curiosity: want to know how to start earning from your phone? comment KEYWORD"
+  - "question: want a second income? comment KEYWORD"
+  - "challenge: only if you really want to earn, comment KEYWORD"
   - "limited: only for the first 100 people, comment KEYWORD"
 
 # ---------------- THE PAGE'S OWN VIRAL FORMULA (from your real reels) ----------------
