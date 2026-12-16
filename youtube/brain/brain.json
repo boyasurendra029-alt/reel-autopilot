@@ -47,16 +47,16 @@
    "metrics": {
     "likes": 7.0,
     "comments": 0,
-    "views": 12943.0,
-    "reach": 12943.0
+    "views": 12954.0,
+    "reach": 12954.0
    },
-   "age_hours": 167,
+   "age_hours": 184,
    "powers": {
-    "reach": 2.71,
-    "value": 0.54
+    "reach": 3.04,
+    "value": 0.47
    },
-   "viral_score": 1.878,
-   "hook_score": 1.628
+   "viral_score": 2.05,
+   "hook_score": 1.755
   },
   {
    "id": "20261209-1621A",
@@ -111,16 +111,16 @@
    "metrics": {
     "likes": 23.0,
     "comments": 0,
-    "views": 18671.0,
-    "reach": 18671.0
+    "views": 18677.0,
+    "reach": 18677.0
    },
-   "age_hours": 143,
+   "age_hours": 160,
    "powers": {
-    "reach": 3.91,
-    "value": 1.24
+    "reach": 4.38,
+    "value": 1.08
    },
-   "viral_score": 2.884,
-   "hook_score": 2.576
+   "viral_score": 3.109,
+   "hook_score": 2.728
   },
   {
    "id": "20261209-1704A",
@@ -175,16 +175,16 @@
    "metrics": {
     "likes": 4.0,
     "comments": 0,
-    "views": 5281.0,
-    "reach": 5281.0
+    "views": 5282.0,
+    "reach": 5282.0
    },
-   "age_hours": 143,
+   "age_hours": 159,
    "powers": {
-    "reach": 1.11,
-    "value": 0.76
+    "reach": 1.24,
+    "value": 0.66
    },
-   "viral_score": 0.974,
-   "hook_score": 0.934
+   "viral_score": 1.017,
+   "hook_score": 0.951
   },
   {
    "id": "20261209-1708A",
@@ -239,16 +239,16 @@
    "metrics": {
     "likes": 18.0,
     "comments": 1.0,
-    "views": 8361.0,
-    "reach": 8361.0
+    "views": 8374.0,
+    "reach": 8374.0
    },
-   "age_hours": 143,
+   "age_hours": 159,
    "powers": {
-    "reach": 1.75,
-    "value": 2.16
+    "reach": 1.96,
+    "value": 1.88
    },
-   "viral_score": 1.911,
-   "hook_score": 1.958
+   "viral_score": 1.933,
+   "hook_score": 1.924
   },
   {
    "id": "20261209-1832A",
@@ -359,17 +359,17 @@
    "metrics": {
     "likes": 3.0,
     "comments": 0,
-    "views": 2362.0,
-    "reach": 2362.0
+    "views": 2367.0,
+    "reach": 2367.0
    },
-   "age_hours": 133,
+   "age_hours": 149,
    "video_id": "BSkVGe-2a8g",
    "powers": {
-    "reach": 0.5,
-    "value": 1.28
+    "reach": 0.55,
+    "value": 1.11
    },
-   "viral_score": 0.796,
-   "hook_score": 0.886
+   "viral_score": 0.769,
+   "hook_score": 0.833
   },
   {
    "id": "20261210-0856B",
@@ -431,7 +431,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 127,
+   "age_hours": 143,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -497,16 +497,16 @@
    "metrics": {
     "likes": 3.0,
     "comments": 0,
-    "views": 4262.0,
-    "reach": 4262.0
+    "views": 4267.0,
+    "reach": 4267.0
    },
-   "age_hours": 107,
+   "age_hours": 123,
    "powers": {
-    "reach": 0.89,
-    "value": 0.71
+    "reach": 1.0,
+    "value": 0.62
    },
-   "viral_score": 0.822,
-   "hook_score": 0.8
+   "viral_score": 0.852,
+   "hook_score": 0.808
   },
   {
    "id": "20261211-1022A",
@@ -565,16 +565,16 @@
    "metrics": {
     "likes": 63.0,
     "comments": 0,
-    "views": 48040.0,
-    "reach": 48040.0
+    "views": 48090.0,
+    "reach": 48090.0
    },
-   "age_hours": 101,
+   "age_hours": 118,
    "powers": {
     "reach": 5,
-    "value": 1.32
+    "value": 1.15
    },
-   "viral_score": 3.584,
-   "hook_score": 3.159
+   "viral_score": 3.519,
+   "hook_score": 3.074
   },
   {
    "id": "20261212-0520A",
@@ -636,16 +636,16 @@
    "metrics": {
     "likes": 0,
     "comments": 0,
-    "views": 82.0,
-    "reach": 82.0
+    "views": 89.0,
+    "reach": 89.0
    },
-   "age_hours": 82,
+   "age_hours": 99,
    "powers": {
     "reach": 0.02,
     "value": 0.0
    },
-   "viral_score": 0.011,
-   "hook_score": 0.009
+   "viral_score": 0.013,
+   "hook_score": 0.01
   },
   {
    "id": "20261212-1130B",
@@ -708,16 +708,16 @@
    "metrics": {
     "likes": 4.0,
     "comments": 0,
-    "views": 2295.0,
-    "reach": 2295.0
+    "views": 2312.0,
+    "reach": 2312.0
    },
-   "age_hours": 76,
+   "age_hours": 92,
    "powers": {
-    "reach": 0.48,
-    "value": 1.75
+    "reach": 0.54,
+    "value": 1.52
    },
-   "viral_score": 0.97,
-   "hook_score": 1.117
+   "viral_score": 0.917,
+   "hook_score": 1.029
   },
   {
    "id": "20261213-0406A",
@@ -787,7 +787,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 60,
+   "age_hours": 76,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -855,16 +855,16 @@
    "metrics": {
     "likes": 21.0,
     "comments": 0,
-    "views": 16590.0,
-    "reach": 16590.0
+    "views": 18413.0,
+    "reach": 18413.0
    },
-   "age_hours": 53,
+   "age_hours": 70,
    "powers": {
-    "reach": 3.48,
-    "value": 1.27
+    "reach": 4.32,
+    "value": 1.0
    },
-   "viral_score": 2.629,
-   "hook_score": 2.375
+   "viral_score": 3.04,
+   "hook_score": 2.658
   },
   {
    "id": "20261214-0334A",
@@ -928,10 +928,16 @@
    "metrics": {
     "likes": 2.0,
     "comments": 0,
-    "views": 160.0,
-    "reach": 160.0
+    "views": 247.0,
+    "reach": 247.0
    },
-   "age_hours": 36
+   "age_hours": 52,
+   "powers": {
+    "reach": 0.06,
+    "value": 5
+   },
+   "viral_score": 1.959,
+   "hook_score": 2.529
   },
   {
    "id": "20261214-0924B",
@@ -996,7 +1002,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 30
+   "age_hours": 47
   },
   {
    "id": "20261215-1543B",
@@ -1055,22 +1061,86 @@
    "folder": "youtube/posts/20261215-1543B",
    "published": true,
    "buffer_id": "6b21130069cdc002d0558669",
-   "published_at": "2026-12-15T15:44:27.152156+05:30"
+   "published_at": "2026-12-15T15:44:27.152156+05:30",
+   "video_id": "qL7E2xlGZfI",
+   "metrics": {
+    "likes": 4.0,
+    "comments": 0,
+    "views": 1787.0,
+    "reach": 1787.0
+   },
+   "age_hours": 16
+  },
+  {
+   "id": "20261216-0802A",
+   "reel": "A",
+   "topic": "Edam cheyi adirite dhanayogama? Peddalu cheppe 4 lucky body signs: 1. Jebulo dabbu nilustundi, 2. Kotha vasthuvulu kontaru, 3. Vyaparabhivrudhi untundi, 4. Manchi varthalu vintaru.",
+   "title": "ఎడమ చేయి అదరితే **కోటీశ్వరులు** అవ్వడం ఖాయం",
+   "points": [
+    "మన పెద్దలు చెప్పిన ప్రాచీన నమ్మకాల ప్రకారం ఇది మంచిది",
+    "ధనయోగం పట్టడానికి ఇది మొదటి సంకేతం అంటారు",
+    "జీవితంలో ఆర్థిక ఇబ్బందులు తొలగిపోతాయి",
+    "చేపట్టిన ప్రతి పనిలో విజయం సాధిస్తారు",
+    "కొత్త ఆదాయ మార్గాలు ఏర్పడే అవకాశం ఉంది",
+    "సమాజంలో గౌరవ ప్రతిష్టలు పెరుగుతాయి",
+    "మనసులోని ఆందోళనలు అన్నీ తొలగిపోతాయి",
+    "కుటుంబ సభ్యులతో సంతోషంగా గడుపుతారు",
+    "ఈ అదృష్ట సంకేతం మీకూ వస్తే ఇలాగే జరుగుతుంది"
+   ],
+   "yt_title": "ఎడమ చేయి అదరడం వెనుక ఉన్న నిజాలు ఇవే #shorts",
+   "description": "ఎడమ చేయి అదరడం వల్ల జీవితంలో ఎలాంటి మార్పులు వస్తాయో పెద్దల మాటల ద్వారా తెలుసుకోండి.\n\nఈ వీడియోని తప్పకుండా షేర్ చేయండి.\n\n#shorts #telugu #telugushorts #luckysignstelugu #edamcheyiadiritephalam",
+   "tags": [
+    "telugu shorts",
+    "lucky signs telugu",
+    "edam cheyi adirite phalam",
+    "body movements beliefs",
+    "telugu interesting facts",
+    "nextversion telugu",
+    "telugu podcast",
+    "telugu one originals",
+    "think telugu podcast",
+    "telugu channel",
+    "telugu",
+    "తెలుగు"
+   ],
+   "labels": {
+    "niche": "beliefs_traits",
+    "format": "signs_beliefs",
+    "look": "torn_yellow",
+    "accent": "#2E7D32",
+    "title_style": "luck / sign curiosity (అదృష్టవంతులు)",
+    "photos": "1",
+    "hook_type": "truth",
+    "title_len": "long (9-12 words)",
+    "has_number": "no",
+    "is_question": "no"
+   },
+   "why": {
+    "why_niche": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_title_len": "experiment",
+    "why_photos": "proven winner",
+    "why_format": "testing (new idea)",
+    "why_look": "testing (new idea)"
+   },
+   "music": "calm3.mp3",
+   "made_on": "2026-12-16",
+   "folder": "youtube/posts/20261216-0802A",
+   "published": false
   }
  ],
  "playbook": [
-  "NICHE: Focus heavily on psychology and relationship niches as they significantly outperform money and trait topics.",
-  "HOOK: Use 'truth' or 'curiosity' hook types and strictly avoid questions in titles.",
-  "CONTENT: Keep titles concise, preferably short (3-4 words) or medium length (5-8 words), avoiding long (9-12 words) titles.",
-  "CONTENT: Utilize single-photo setups as they heavily outperform two-photo layouts in reach and viral scores.",
-  "AVOID: Avoid question-based titles and question-answer formats which consistently yield lower engagement.",
-  "HOOK: Start titles with shocking facts or 'nobody tells you' phrasing to maximize initial viewer attention.",
-  "AVOID: Do not use dark or cluttered visual looks like 'torn_dark'; stick to high-performing styles like 'torn_yellow'.",
+  "NICHE: Focus heavily on relationship, psychology, and belief-trait niches as they consistently outperform money growth topics.",
+  "CONTENT: Use exactly 1 photo per Short, as single-photo layouts massively outperform 2-photo setups.",
+  "CONTENT: Keep titles concise using medium (6-8 words) or short (3-4 words) lengths, strictly avoiding long (9-12 words) titles.",
+  "HOOK: Use 'truth' or 'curiosity' hook types and strictly avoid question-based titles.",
+  "AVOID: Avoid long titles and question-answer formats which consistently yield lower viewer engagement.",
+  "AVOID: Do not use dark or cluttered visual looks like 'torn_dark'; stick to high-performing styles like 'torn' or 'torn_yellow'.",
   "CONTENT: Craft concise points that directly deliver on the bold promise made in the title hook."
  ],
  "baseline": {
-  "reach": 4771.5,
-  "value": 0.995
+  "reach": 4267.0,
+  "value": 1.14
  },
  "last_report": "2026-12-13",
  "used_photos": [
@@ -1095,17 +1165,17 @@
   "usbJmXPpuEnvs",
   "usYm1qmOgxoyg",
   "us3lwNOJz4Eh0",
-  "usSwaEMQAzP_8"
+  "usSwaEMQAzP_8",
+  "us-zf6Y2mq0SQ"
  ],
  "active_powers": [
   "reach",
   "value"
  ],
  "winner_formulas": [
-  "Niche Hook + 1 Photo + Hard Truth / Nobody Tells You Title Style + Medium Title Length",
-  "Psychology Topic + Curiosity Hook + Single Photo Setup + Short Title",
-  "Relationship Niche + Do/Don't Format + Torn Yellow Visual Look + Truth Hook"
+  "Niche Topic (Relationships/Psychology) + Medium Title (6-8 words) with Truth Hook + 1 Photo + Torn Yellow Visual Look",
+  "Beliefs & Traits Niche + Short Title (3-4 words) with Truth/Curiosity Hook + 1 Photo + Clean Accent Styling"
  ],
- "insight": "Data clearly shows that psychology and relationship niches paired with single-photo setups and 'torn_yellow' visuals dominate viral reach. Meanwhile, long titles (9-12 words), two-photo layouts, and question-based titles severely tank engagement and should be avoided entirely.",
- "learned_on": "2026-12-15"
+ "insight": "Data clearly shows that single-photo Shorts in relationship and psychology niches with truth-based hooks and medium lengths drive the highest viral scores. Conversely, long titles, two-photo layouts, and question formats severely tank viewer retention and reach.",
+ "learned_on": "2026-12-16"
 }
