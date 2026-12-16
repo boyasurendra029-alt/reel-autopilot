@@ -50,13 +50,13 @@
     "views": 12954.0,
     "reach": 12954.0
    },
-   "age_hours": 184,
+   "age_hours": 187,
    "powers": {
-    "reach": 3.04,
-    "value": 0.47
+    "reach": 3.91,
+    "value": 0.57
    },
-   "viral_score": 2.05,
-   "hook_score": 1.755
+   "viral_score": 2.622,
+   "hook_score": 2.237
   },
   {
    "id": "20261209-1621A",
@@ -114,13 +114,13 @@
     "views": 18677.0,
     "reach": 18677.0
    },
-   "age_hours": 160,
+   "age_hours": 163,
    "powers": {
-    "reach": 4.38,
-    "value": 1.08
+    "reach": 5,
+    "value": 1.3
    },
-   "viral_score": 3.109,
-   "hook_score": 2.728
+   "viral_score": 3.576,
+   "hook_score": 3.149
   },
   {
    "id": "20261209-1704A",
@@ -178,13 +178,13 @@
     "views": 5282.0,
     "reach": 5282.0
    },
-   "age_hours": 159,
+   "age_hours": 162,
    "powers": {
-    "reach": 1.24,
-    "value": 0.66
+    "reach": 1.59,
+    "value": 0.8
    },
-   "viral_score": 1.017,
-   "hook_score": 0.951
+   "viral_score": 1.287,
+   "hook_score": 1.195
   },
   {
    "id": "20261209-1708A",
@@ -242,13 +242,13 @@
     "views": 8374.0,
     "reach": 8374.0
    },
-   "age_hours": 159,
+   "age_hours": 162,
    "powers": {
-    "reach": 1.96,
-    "value": 1.88
+    "reach": 2.52,
+    "value": 2.27
    },
-   "viral_score": 1.933,
-   "hook_score": 1.924
+   "viral_score": 2.425,
+   "hook_score": 2.395
   },
   {
    "id": "20261209-1832A",
@@ -362,14 +362,14 @@
     "views": 2367.0,
     "reach": 2367.0
    },
-   "age_hours": 149,
+   "age_hours": 152,
    "video_id": "BSkVGe-2a8g",
    "powers": {
-    "reach": 0.55,
-    "value": 1.11
+    "reach": 0.71,
+    "value": 1.34
    },
-   "viral_score": 0.769,
-   "hook_score": 0.833
+   "viral_score": 0.953,
+   "hook_score": 1.025
   },
   {
    "id": "20261210-0856B",
@@ -431,7 +431,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 143,
+   "age_hours": 147,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -500,13 +500,13 @@
     "views": 4267.0,
     "reach": 4267.0
    },
-   "age_hours": 123,
+   "age_hours": 127,
    "powers": {
-    "reach": 1.0,
-    "value": 0.62
+    "reach": 1.29,
+    "value": 0.74
    },
-   "viral_score": 0.852,
-   "hook_score": 0.808
+   "viral_score": 1.077,
+   "hook_score": 1.014
   },
   {
    "id": "20261211-1022A",
@@ -568,13 +568,13 @@
     "views": 48090.0,
     "reach": 48090.0
    },
-   "age_hours": 118,
+   "age_hours": 121,
    "powers": {
     "reach": 5,
-    "value": 1.15
+    "value": 1.38
    },
-   "viral_score": 3.519,
-   "hook_score": 3.074
+   "viral_score": 3.608,
+   "hook_score": 3.19
   },
   {
    "id": "20261212-0520A",
@@ -639,13 +639,13 @@
     "views": 89.0,
     "reach": 89.0
    },
-   "age_hours": 99,
+   "age_hours": 102,
    "powers": {
-    "reach": 0.02,
+    "reach": 0.03,
     "value": 0.0
    },
-   "viral_score": 0.013,
-   "hook_score": 0.01
+   "viral_score": 0.017,
+   "hook_score": 0.013
   },
   {
    "id": "20261212-1130B",
@@ -711,13 +711,13 @@
     "views": 2312.0,
     "reach": 2312.0
    },
-   "age_hours": 92,
+   "age_hours": 96,
    "powers": {
-    "reach": 0.54,
-    "value": 1.52
+    "reach": 0.7,
+    "value": 1.82
    },
-   "viral_score": 0.917,
-   "hook_score": 1.029
+   "viral_score": 1.13,
+   "hook_score": 1.26
   },
   {
    "id": "20261213-0406A",
@@ -787,7 +787,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 76,
+   "age_hours": 79,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -858,13 +858,13 @@
     "views": 18413.0,
     "reach": 18413.0
    },
-   "age_hours": 70,
+   "age_hours": 73,
    "powers": {
-    "reach": 4.32,
-    "value": 1.0
+    "reach": 5,
+    "value": 1.2
    },
-   "viral_score": 3.04,
-   "hook_score": 2.658
+   "viral_score": 3.539,
+   "hook_score": 3.101
   },
   {
    "id": "20261214-0334A",
@@ -931,13 +931,13 @@
     "views": 247.0,
     "reach": 247.0
    },
-   "age_hours": 52,
+   "age_hours": 56,
    "powers": {
-    "reach": 0.06,
+    "reach": 0.07,
     "value": 5
    },
-   "viral_score": 1.959,
-   "hook_score": 2.529
+   "viral_score": 1.969,
+   "hook_score": 2.537
   },
   {
    "id": "20261214-0924B",
@@ -1002,7 +1002,13 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 47
+   "age_hours": 50,
+   "powers": {
+    "reach": 0.0,
+    "value": 0.0
+   },
+   "viral_score": 0.0,
+   "hook_score": 0.0
   },
   {
    "id": "20261215-1543B",
@@ -1069,7 +1075,7 @@
     "views": 1787.0,
     "reach": 1787.0
    },
-   "age_hours": 16
+   "age_hours": 20
   },
   {
    "id": "20261216-0802A",
@@ -1130,7 +1136,69 @@
    "buffer_id": "6b21f9215737ad86445eecbd",
    "published_at": "2026-12-16T08:06:22.521323+05:30",
    "buffer_error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-   "manual": true
+   "manual": true,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "reach": 0
+   },
+   "age_hours": 3
+  },
+  {
+   "id": "20261216-1133B",
+   "reel": "B",
+   "topic": "marriage planning tips telugu: Pelli ki mundu partner tho matladukokapothe vache problems enti, clear cheyadaniki 4 tips.",
+   "title": "పెళ్లికి ముందే **ఈ నిజాలు** కచ్చితంగా తెలుసుకోండి!",
+   "points": [
+    "జీవిత భాగస్వామి ఆర్థిక పరిస్థితిని ముందుగా పూర్తిగా తెలుసుకోండి.",
+    "డబ్బిచ్చి వస్తువులు కొనే విషయంలో గొడవలు రాకుండా ఇప్పటినుంచే మాట్లాడకండి.",
+    "భవిష్యత్తు లక్ష్యాల గురించి ఇద్దరి మధ్య క్లారిటీ ఉండటం చాలా ముఖ్యం.",
+    "తెలియని విషయాలు ఉన్నాయని భయపడి అస్సలు మౌనంగా ఉండకండి.",
+    "కుటుంబ బాధ్యతలపై మీ ఆలోచనలు ఎలా ఉన్నాయో పంచుకోండి.",
+    "చిన్న విషయాలకు కూడా ఇగోకి పోయి మాట్లాడటం మానెయ్."
+   ],
+   "yt_title": "పెళ్లికి ముందే ఈ విషయాలు మాట్లాడకపోతే పెద్ద సమస్యే #shorts",
+   "description": "పెళ్లికి ముందు పార్టనర్ తో ఏ విషయాలు మాట్లాడాలి?\nఈ వీడియోలో తెలుసుకోండి.\nతప్పకుండా షేర్ చేయండి మరియు సబ్స్క్రైబ్ చేసుకోండి.\n\n#shorts #telugu #marriagetipstelugu #telugurelationshiptips #pellisamasya",
+   "tags": [
+    "marriage tips telugu",
+    "telugu relationship tips",
+    "pelli samasya",
+    "husband wife telugu",
+    "family bonding telugu",
+    "nextversion telugu",
+    "husband wife relationship tips telugu",
+    "భార్య మాట వినాలంటే ఏం చేయాలి",
+    "భార్య మాట భర్త వినాలంటే ఏం చేయాలి",
+    "marriage planning tips telugu",
+    "telugu",
+    "telugu shorts",
+    "తెలుగు"
+   ],
+   "labels": {
+    "niche": "relationships",
+    "format": "do_dont",
+    "look": "torn",
+    "accent": "#E65100",
+    "title_style": "99% people don't know",
+    "photos": "1",
+    "hook_type": "truth",
+    "title_len": "medium (6-8 words)",
+    "has_number": "no",
+    "is_question": "no"
+   },
+   "why": {
+    "why_niche": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_title_len": "proven winner",
+    "why_photos": "proven winner",
+    "why_format": "testing (new idea)",
+    "why_look": "testing (new idea)"
+   },
+   "music": "calm4.mp3",
+   "made_on": "2026-12-16",
+   "folder": "youtube/posts/20261216-1133B",
+   "published": false
   }
  ],
  "playbook": [
@@ -1143,8 +1211,8 @@
   "CONTENT: Craft concise points that directly deliver on the bold promise made in the title hook."
  ],
  "baseline": {
-  "reach": 4267.0,
-  "value": 1.14
+  "reach": 3317.0,
+  "value": 0.949
  },
  "last_report": "2026-12-13",
  "used_photos": [
@@ -1170,7 +1238,8 @@
   "usYm1qmOgxoyg",
   "us3lwNOJz4Eh0",
   "usSwaEMQAzP_8",
-  "us-zf6Y2mq0SQ"
+  "us-zf6Y2mq0SQ",
+  "us_-RYXBG7sdA"
  ],
  "active_powers": [
   "reach",
