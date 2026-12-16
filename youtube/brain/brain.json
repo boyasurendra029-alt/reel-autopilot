@@ -1268,7 +1268,9 @@
    "music": "calm3.mp3",
    "made_on": "2026-12-17",
    "folder": "youtube/posts/20261217-0248B",
-   "published": false
+   "published": true,
+   "buffer_id": "6b230280d3b1d000f9e4582b",
+   "published_at": "2026-12-17T02:58:34.695713+05:30"
   }
  ],
  "playbook": [
