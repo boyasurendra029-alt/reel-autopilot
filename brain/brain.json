@@ -444,13 +444,13 @@
    },
    "age_hours": 192,
    "powers": {
-    "reach": 1.0,
-    "spread": 0.47,
-    "value": 0.53,
+    "reach": 0.91,
+    "spread": 0.52,
+    "value": 0.44,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.548
+   "viral_score": 0.519
   },
   {
    "id": "20261208-0849A",
@@ -502,13 +502,13 @@
    },
    "age_hours": 185,
    "powers": {
-    "reach": 0.6,
-    "spread": 0.39,
-    "value": 0.44,
+    "reach": 0.56,
+    "spread": 0.42,
+    "value": 0.36,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.387
+   "viral_score": 0.368
   },
   {
    "id": "20261208-1019A",
@@ -562,13 +562,13 @@
    },
    "age_hours": 184,
    "powers": {
-    "reach": 1.58,
-    "spread": 1.0,
-    "value": 1.0,
+    "reach": 1.44,
+    "spread": 1.1,
+    "value": 0.85,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.975
+   "viral_score": 0.931
   },
   {
    "id": "20261209-0110A",
@@ -622,13 +622,13 @@
    },
    "age_hours": 169,
    "powers": {
-    "reach": 1.06,
-    "spread": 2.32,
-    "value": 1.83,
+    "reach": 1.0,
+    "spread": 2.54,
+    "value": 1.52,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.379
+   "viral_score": 1.366
   },
   {
    "id": "20261209-0601A",
@@ -683,13 +683,13 @@
    "age_hours": 164,
    "reach_24h": 1668,
    "powers": {
-    "reach": 0.68,
-    "spread": 0.58,
-    "value": 0.65,
+    "reach": 0.64,
+    "spread": 0.62,
+    "value": 0.53,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.508
+   "viral_score": 0.483
   },
   {
    "id": "20261210-0409A",
@@ -743,13 +743,13 @@
    },
    "age_hours": 142,
    "powers": {
-    "reach": 2.06,
-    "spread": 1.73,
-    "value": 2.91,
+    "reach": 1.94,
+    "spread": 1.96,
+    "value": 2.48,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.718
+   "viral_score": 1.666
   },
   {
    "id": "20261210-1023A",
@@ -804,13 +804,13 @@
    "age_hours": 136,
    "reach_24h": 1345,
    "powers": {
-    "reach": 0.6,
+    "reach": 0.59,
     "spread": 0.27,
-    "value": 0.66,
+    "value": 0.52,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.391
+   "viral_score": 0.361
   },
   {
    "id": "20261211-0558A",
@@ -865,13 +865,13 @@
    "age_hours": 116,
    "reach_24h": 5252,
    "powers": {
-    "reach": 2.01,
-    "spread": 1.85,
-    "value": 1.53,
+    "reach": 1.93,
+    "spread": 2.21,
+    "value": 1.28,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.465
+   "viral_score": 1.5
   },
   {
    "id": "20261211-1226A",
@@ -927,12 +927,12 @@
    "reach_24h": 996,
    "powers": {
     "reach": 0.42,
-    "spread": 1.32,
-    "value": 0.73,
+    "spread": 1.33,
+    "value": 0.57,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.667
+   "viral_score": 0.638
   },
   {
    "id": "20261212-0611A",
@@ -989,11 +989,11 @@
    "powers": {
     "reach": 1.03,
     "spread": 1.0,
-    "value": 1.24,
+    "value": 1.05,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.857
+   "viral_score": 0.819
   },
   {
    "id": "20261212-1224A",
@@ -1048,13 +1048,13 @@
    "age_hours": 86,
    "reach_24h": 1044,
    "powers": {
-    "reach": 0.41,
-    "spread": 0.58,
-    "value": 1.18,
+    "reach": 0.44,
+    "spread": 0.54,
+    "value": 1.0,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.533
+   "viral_score": 0.494
   },
   {
    "id": "20261213-0446A",
@@ -1106,7 +1106,15 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 69
+   "age_hours": 69,
+   "powers": {
+    "reach": 1.35,
+    "spread": 0.88,
+    "value": 1.38,
+    "follow": 0.0,
+    "sales": 0.0
+   },
+   "viral_score": 0.945
   },
   {
    "id": "20261213-1100A",
@@ -1159,7 +1167,15 @@
     "source": "buffer"
    },
    "age_hours": 63,
-   "reach_24h": 6413
+   "reach_24h": 6413,
+   "powers": {
+    "reach": 2.42,
+    "spread": 5,
+    "value": 1.48,
+    "follow": 0.0,
+    "sales": 0.0
+   },
+   "viral_score": 2.523
   },
   {
    "id": "20261214-0429A",
@@ -1410,23 +1426,59 @@
     "source": "buffer"
    },
    "age_hours": 8
+  },
+  {
+   "id": "20261216-0835A",
+   "reel": "A",
+   "topic": "ammayi ki nuvvu istam unte chupinche 5 silent body language signals",
+   "title": "అమ్మాయికి నువ్వు **ఇష్టమైతే** చూపించే 5 సంకేతాలు",
+   "points": [
+    "మీతో మాట్లాడుతున్నప్పుడు తన **కనుచూపు మీ పెదవులపైకి** వెళ్తుంది.",
+    "ఎప్పుడూ లేనంతగా మీ చిన్న జోకులకు కూడా **బిగ్గరగా నవ్వుతుంది**.",
+    "మీరు దగ్గరకు వస్తే తన **ఫోన్ పక్కన పడేసి** ఫుల్ అటెన్షన్ ఇస్తుంది.",
+    "మీతో ఉన్నప్పుడు తెలియకుండానే తన **జుట్టును తిప్పుతూ** ఉంటుంది.",
+    "ఎవరు లేనప్పుడు కూడా మీ వైపు చూస్తూ **కళ్లతోనే నవ్వుతుంది**."
+   ],
+   "bridge": null,
+   "cta": null,
+   "caption": "అమ్మాయి మనసులో నీపై ప్రేమ ఉందో లేదో ఈ బాడీ లాంగ్వేజ్ సిగ్నల్స్ తో ఈజీగా కనిపెట్టొచ్చు! వెంటనే సేవ్ చేసుకో.\n\n➕ రోజుకో 'నెక్స్ట్ వెర్షన్' కోసం @nextversion_telugu ని ఫాలో అవ్వండి.\n\n#telugupsychology #bodylanguage #telugufacts #relationships #attractiontips #nextversiontelugu",
+   "labels": {
+    "topic_category": "women psychology and mens psychology (what she really means, what men hide)",
+    "title_style": "top 1 percent: 'టాప్ 1% లో ఉండాలంటే ఇలా చేయాలి'",
+    "n_points": 5,
+    "layout": "bignum",
+    "pose": "thinking",
+    "char_place": "middle-left",
+    "char_size": "medium",
+    "engage": "follow"
+   },
+   "music": "silent",
+   "why": {
+    "why_topic": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_layout": "testing (new idea)",
+    "why_n": "testing (new idea)",
+    "why_engage": "testing (new idea)"
+   },
+   "made_on": "2026-12-16",
+   "folder": "posts/20261216-0835A",
+   "published": false
   }
  ],
  "playbook": [
-  "HOOK: Frame titles around intense personal isolation, hard truths, and urgent behavioral check-ins to capture massive reach and shares.",
-  "HOOK: Use 'shock truth' and 'mistakes list' hooks with highlighted power words rather than passive questions or generic sign lists.",
-  "CONTENT: Focus core topics on success psychology, societal judgment, phone addiction, and self-reliance rather than passive victimhood.",
-  "CONTENT: Structure points to be tight, punchy, and provocative for fast 5-second loop comprehension.",
-  "CONTENT: Pair statements with a small character placed middle-left or middle-right to maintain clean visual balance and text clarity.",
-  "SALES: Use 'save' engagement intent in captions or text to trigger algorithmic value scores above 2.0x.",
-  "AVOID: Avoid open-ended question titles ending in '...తప్సా?' or '...మొదలవుతుందా?' which kill share velocity.",
-  "AVOID: Avoid large character sizes (especially bottom-right) that obscure text clarity and drop viral power.",
-  "AVOID: Avoid clichéd revenge motivations and generic 'N signs' formats that fail to ignite emotional urgency."
+  "HOOK: Frame titles around harsh workplace truths, corporate reality checks, and intense self-reliance to instantly spike reach and shares.",
+  "CONTENT: Focus core topics heavily on salary hard truths, corporate disillusionment, and success psychology.",
+  "CONTENT: Keep point structures hard-hitting, provocative, and emotionally charged for fast 5-second loop retention.",
+  "CONTENT: Pair statements with a small or medium character placed middle-left or top-left for clean visual balance.",
+  "SALES: Direct viewers to save or share in the caption on high-value psychological breakdowns to maximize algorithm score.",
+  "AVOID: Avoid open-ended question titles ending in '...తప్సా?' or '...మొదలవుతుందా?' which tank share velocity.",
+  "AVOID: Avoid large character sizes or bottom-right placements that block text clarity and drop viral power.",
+  "AVOID: Avoid generic motivational cliches and passive victimhood mindsets that fail to generate high engagement."
  ],
  "baseline": {
-  "reach": 3076,
-  "spread": 4.108,
-  "value": 7.394,
+  "reach": 3418,
+  "spread": 3.692,
+  "value": 8.638,
   "follow": 0.0
  },
  "last_report": "2026-12-13",
@@ -1456,10 +1508,10 @@
   "statement"
  ],
  "winner_formulas": [
-  "title = intense isolation or unspoken reality + highlighted bold word; points = brutal self-reliance realization + consequence",
-  "title = shock truth / secret nobody tells you; points = direct behavioral check-in + actionable mental shift",
-  "title = societal pressure / fake respect reality; points = call out external judgment + focus on internal discipline"
+  "title = corporate / company hard truth + secret word; points = employer reality then personal consequence",
+  "title = negative circumstance warning + what mistakes to avoid; points = hard self-reliance truth then emotional resilience",
+  "title = time wasting / phone addiction realization; points = daily habit breakdown then long-term life cost"
  ],
- "insight": "Reels succeed when they provoke acute psychological discomfort through hard self-reliance truths and clean visual layouts with small character placement. Conversely, passive questions, open-ended career venting, and large distracting characters ruin share velocity and value retention.",
- "learned_on": "2026-12-15"
+ "insight": "The highest-performing reels succeed by exposing brutal corporate and salary realities combined with urgent personal self-reliance. Conversely, passive question hooks and weak emotional positioning consistently fail to generate shares.",
+ "learned_on": "2026-12-16"
 }
