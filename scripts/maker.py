@@ -175,8 +175,10 @@ def write(brain, plan, topic, feedback=""):
         sales = f"""
 After the {n} points write the BRIDGE (exactly 2 short lines) and the CTA (1 line).
 - Bridge style: {plan['bridge_type']}
-- The bridge connects the feeling of the content to: {CFG['product_hint']}.
-  Hint lightly, like "ee skill nerchukunte phone tho online lo earn cheyochu". NEVER name the skill.
+- The bridge connects the content to: {CFG['product_hint']}.
+- The bridge MUST make the viewer think about the BENEFIT OF EARNING MONEY (more income, a second income, respect, freedom, a better life for the family).
+  It is about earning, NOT about studying or learning. Say the earning benefit clearly (సంపాదన / ఇన్‌కమ్ / ఫోన్ తో సంపాదించడం). NEVER name the skill.
+  No exact rupee amounts, no "lakhs per month", no guarantee, no promise of results.
 - CTA style: {plan['cta_type'].replace('KEYWORD', kw)}
 - The CTA line must contain the English word {kw}. No price. No income promises."""
     prompt = f"""You are the best Telugu Instagram reel writer. Page {CFG['page']['handle']}.
@@ -235,8 +237,13 @@ def check(c, reel, n=None, brain=None):
             problems.append(f"point too short (7-11 words): {p}")
         if "**" not in p:
             problems.append(f"point has no **highlighted** key phrase: {p}")
-    if re.search(r"₹|రూపాయ|\bRs\.?\s*\d|salary|సాలరీ|జీతం|income|ఆదాయం|సంపాదన", text, re.I) and reel == "A":
+    money_rx = r"₹|రూపాయ|\bRs\.?\s*\d|salary|సాలరీ|జీతం|income|ఆదాయం|సంపాదన|earn"
+    if reel == "A" and re.search(money_rx, text, re.I):
         problems.append("no money / salary / income / rupee talk: write about people psychology instead")
+    if reel == "B" and re.search(money_rx, " ".join([c.get("title", ""), *c.get("points", [])]), re.I):
+        problems.append("title and points must be pure psychology: money / earning talk belongs ONLY in the bridge")
+    if reel == "B" and re.search(r"₹\s*\d|\d\s*(లక్ష|lakh|వేలు|thousand|k\b)|per month|నెలకు|రోజుకు\s*\d+\s*(వేల|₹)", " ".join([*(c.get("bridge") or []), c.get("cta") or ""]), re.I):
+        problems.append("no exact income amounts or promises in the bridge")
     if reel == "B":
         if len(c.get("bridge") or []) != 2:
             problems.append("bridge must be exactly 2 lines")
