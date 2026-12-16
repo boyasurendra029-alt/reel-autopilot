@@ -444,13 +444,13 @@
    },
    "age_hours": 208,
    "powers": {
-    "reach": 0.91,
-    "spread": 0.52,
-    "value": 0.44,
+    "reach": 0.95,
+    "spread": 0.54,
+    "value": 0.47,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.519,
+   "viral_score": 0.541,
    "final": true
   },
   {
@@ -503,13 +503,13 @@
    },
    "age_hours": 201,
    "powers": {
-    "reach": 0.56,
-    "spread": 0.42,
-    "value": 0.36,
+    "reach": 0.59,
+    "spread": 0.44,
+    "value": 0.38,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.368,
+   "viral_score": 0.383,
    "final": true
   },
   {
@@ -564,13 +564,13 @@
    },
    "age_hours": 200,
    "powers": {
-    "reach": 1.44,
-    "spread": 1.1,
-    "value": 0.85,
+    "reach": 1.5,
+    "spread": 1.14,
+    "value": 0.89,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.931,
+   "viral_score": 0.971,
    "final": true
   },
   {
@@ -625,13 +625,13 @@
    },
    "age_hours": 185,
    "powers": {
-    "reach": 1.0,
-    "spread": 2.54,
-    "value": 1.52,
+    "reach": 1.05,
+    "spread": 2.62,
+    "value": 1.61,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.366
+   "viral_score": 1.42
   },
   {
    "id": "20261209-0601A",
@@ -686,13 +686,13 @@
    "age_hours": 180,
    "reach_24h": 1668,
    "powers": {
-    "reach": 0.64,
-    "spread": 0.62,
-    "value": 0.53,
+    "reach": 0.67,
+    "spread": 0.64,
+    "value": 0.56,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.483
+   "viral_score": 0.504
   },
   {
    "id": "20261210-0409A",
@@ -746,13 +746,13 @@
    },
    "age_hours": 158,
    "powers": {
-    "reach": 1.94,
-    "spread": 1.96,
-    "value": 2.48,
+    "reach": 2.03,
+    "spread": 2.03,
+    "value": 2.62,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.666
+   "viral_score": 1.739
   },
   {
    "id": "20261210-1023A",
@@ -807,13 +807,13 @@
    "age_hours": 152,
    "reach_24h": 1345,
    "powers": {
-    "reach": 0.59,
-    "spread": 0.27,
-    "value": 0.52,
+    "reach": 0.62,
+    "spread": 0.28,
+    "value": 0.54,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.361
+   "viral_score": 0.377
   },
   {
    "id": "20261211-0558A",
@@ -868,13 +868,13 @@
    "age_hours": 132,
    "reach_24h": 5252,
    "powers": {
-    "reach": 1.93,
-    "spread": 2.21,
-    "value": 1.28,
+    "reach": 2.03,
+    "spread": 2.28,
+    "value": 1.36,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.5
+   "viral_score": 1.564
   },
   {
    "id": "20261211-1226A",
@@ -929,13 +929,13 @@
    "age_hours": 126,
    "reach_24h": 996,
    "powers": {
-    "reach": 0.42,
-    "spread": 1.33,
-    "value": 0.57,
+    "reach": 0.44,
+    "spread": 1.37,
+    "value": 0.6,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.638
+   "viral_score": 0.663
   },
   {
    "id": "20261212-0611A",
@@ -990,13 +990,13 @@
    "age_hours": 108,
    "reach_24h": 2950,
    "powers": {
-    "reach": 1.03,
-    "spread": 1.0,
-    "value": 1.05,
+    "reach": 1.08,
+    "spread": 1.03,
+    "value": 1.11,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.819
+   "viral_score": 0.854
   },
   {
    "id": "20261212-1224A",
@@ -1051,13 +1051,13 @@
    "age_hours": 102,
    "reach_24h": 1044,
    "powers": {
-    "reach": 0.44,
-    "spread": 0.54,
-    "value": 1.0,
+    "reach": 0.46,
+    "spread": 0.56,
+    "value": 1.13,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.494
+   "viral_score": 0.532
   },
   {
    "id": "20261213-0446A",
@@ -1111,13 +1111,13 @@
    },
    "age_hours": 85,
    "powers": {
-    "reach": 1.35,
-    "spread": 0.88,
-    "value": 1.38,
+    "reach": 1.41,
+    "spread": 0.97,
+    "value": 1.45,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.945
+   "viral_score": 1.005
   },
   {
    "id": "20261213-1100A",
@@ -1172,13 +1172,13 @@
    "age_hours": 79,
    "reach_24h": 6413,
    "powers": {
-    "reach": 2.42,
+    "reach": 2.54,
     "spread": 5,
-    "value": 1.48,
+    "value": 1.56,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 2.523
+   "viral_score": 2.573
   },
   {
    "id": "20261214-0429A",
@@ -1230,7 +1230,15 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 62
+   "age_hours": 62,
+   "powers": {
+    "reach": 0.92,
+    "spread": 0.28,
+    "value": 0.48,
+    "follow": 0.0,
+    "sales": 0.0
+   },
+   "viral_score": 0.457
   },
   {
    "id": "20261214-1017A",
@@ -1644,6 +1652,49 @@
     "source": "public (Apify)"
    },
    "age_hours": 4
+  },
+  {
+   "id": "20261216-2343A",
+   "reel": "A",
+   "topic": "Group lo andaru navvinappudu evaru evarni chustunnaro batti valla secret bonding kanipettadam.",
+   "title": "ఏ రూమ్ నైనా **కంట్రోల్ చేసే** N మార్గాలు",
+   "points": [
+    "గ్రూప్ లో అందరూ నవ్విన్నప్పుడు **మొదటగా ఎవరు చూస్తారో** గమనించండి.",
+    "మనసులో ఇష్టపడే వ్యక్తులు **ఒకరినొకరు క్షణంలో చూసుకునే** నిజం.",
+    "నవ్వు ఆగిన తర్వాత కూడా **కళ్లల్లో మెరుపు ఆగకపోతే** బాండింగ్ ఉంది.",
+    "చుట్టూ ఎంత మంది ఉన్నా **అటెన్షన్ ఆ ఇద్దరి మీదే** ఉంటుంది.",
+    "సీక్రెట్ గా కనెక్ట్ అయిన వాళ్ళు **సమంగా ఒకేలా రియాక్ట్** అవుతారు.",
+    "ఎవరి జోక్ కి ఎవరు నవ్వుతున్నారో **ఆ సైలెంట్ కనెక్షన్** గమనించండి.",
+    "ఎవరి మధ్య ఏదో నడుస్తుందో **ఈ చిన్న ట్రిక్ తో** పట్టుకోండి."
+   ],
+   "bridge": null,
+   "cta": null,
+   "caption": "గ్రూప్ లో ఎవరి మధ్య ఏం నడుస్తుందో ఈజీగా కనిపెట్టేయండి! ఇలాంటి సైకాలజీ సీక్రెట్స్ కోసం వెంటనే సేవ్ చేసి మీ ఫ్రెండ్స్ కి షేర్ చేయండి.\n\n🔖 సేవ్ చేసుకోండి — రేపు మళ్ళీ కావాలి.\n\n#telugupsychology #bodylanguage #relationshiptips #peoplereading #telugufacts #mindtricks",
+   "labels": {
+    "topic_category": "how to read people without them knowing (body language, eyes, hands, voice, lies)",
+    "title_style": "any room control: 'ఏ రూమ్ నైనా కంట్రోల్ చేసే N మార్గాలు'",
+    "n_points": 7,
+    "layout": "tag",
+    "pose": "explaining",
+    "char_style": "closeup",
+    "char_place": "middle-right",
+    "music_track": "WhatsApp Audio 2026-12-16 at 12.37.37 PM.mpeg",
+    "char_size": "small",
+    "engage": "save"
+   },
+   "music": "WhatsApp Audio 2026-12-16 at 12.37.37 PM.mpeg",
+   "why": {
+    "why_topic": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_layout": "testing (new idea)",
+    "why_n": "testing (new idea)",
+    "why_track": "testing (new idea)",
+    "why_style": "your setting: mostly close-up",
+    "why_engage": "experiment"
+   },
+   "made_on": "2026-12-16",
+   "folder": "posts/20261216-2343A",
+   "published": false
   }
  ],
  "playbook": [
@@ -1657,9 +1708,9 @@
   "AVOID: Avoid generic motivational cliches and passive victimhood mindsets that fail to generate high engagement."
  ],
  "baseline": {
-  "reach": 3418,
-  "spread": 3.692,
-  "value": 8.638,
+  "reach": 3274.5,
+  "spread": 3.57,
+  "value": 8.186,
   "follow": 0.0
  },
  "last_report": "2026-12-13",
