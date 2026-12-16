@@ -11,7 +11,7 @@ from datetime import datetime, timedelta
 import json, sys
 from pathlib import Path
 
-from common import CFG, char_catalog, gemini, ig, ig_user, instagram_ready, music_tracks, now, telegram
+from common import CFG, char_catalog, gemini, ig, ig_user, instagram_ready, is_audio, music_tracks, now, telegram
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "insights" / "scripts"))
 BC = {"explore_floor": 0.1, "min_tries": 3, "score_after_hours": 48, "recency_half_life_days": 30,
@@ -284,8 +284,7 @@ def plan(brain, reel):
     lo, hi = (CFG["reels"][reel]["points"] if isinstance(CFG["reels"][reel]["points"], (list, tuple))
               else [CFG["reels"][reel]["points"]] * 2)
     p["n"], p["why_n"] = choose(brain, "n_points", list(range(lo, hi + 1)), "viral_score", reel)   # brain learns the best point count
-    moods = sorted(d.name for d in (ROOT / "assets" / "music").glob("*") if d.is_dir() and
-                   (list(d.glob("*.mp3")) or list(d.glob("*.m4a"))))
+    moods = sorted(d.name for d in (ROOT / "assets" / "music").glob("*") if d.is_dir() and any(is_audio(x) for x in d.glob("*")))
     if moods:  # music folders = moods (calm, emotional, ...) -> brain learns which mood gets more reach
         p["music_mood"], p["why_music"] = choose(brain, "music_mood", moods, "viral_score")
     tracks = [t.name for t in music_tracks(p.get("music_mood"))]
