@@ -50,7 +50,7 @@
     "views": 12954.0,
     "reach": 12954.0
    },
-   "age_hours": 187,
+   "age_hours": 203,
    "powers": {
     "reach": 3.91,
     "value": 0.57
@@ -114,7 +114,7 @@
     "views": 18677.0,
     "reach": 18677.0
    },
-   "age_hours": 163,
+   "age_hours": 178,
    "powers": {
     "reach": 5,
     "value": 1.3
@@ -178,7 +178,7 @@
     "views": 5282.0,
     "reach": 5282.0
    },
-   "age_hours": 162,
+   "age_hours": 178,
    "powers": {
     "reach": 1.59,
     "value": 0.8
@@ -242,7 +242,7 @@
     "views": 8374.0,
     "reach": 8374.0
    },
-   "age_hours": 162,
+   "age_hours": 178,
    "powers": {
     "reach": 2.52,
     "value": 2.27
@@ -362,7 +362,7 @@
     "views": 2367.0,
     "reach": 2367.0
    },
-   "age_hours": 152,
+   "age_hours": 168,
    "video_id": "BSkVGe-2a8g",
    "powers": {
     "reach": 0.71,
@@ -431,7 +431,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 147,
+   "age_hours": 162,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -500,7 +500,7 @@
     "views": 4267.0,
     "reach": 4267.0
    },
-   "age_hours": 127,
+   "age_hours": 142,
    "powers": {
     "reach": 1.29,
     "value": 0.74
@@ -568,7 +568,7 @@
     "views": 48090.0,
     "reach": 48090.0
    },
-   "age_hours": 121,
+   "age_hours": 136,
    "powers": {
     "reach": 5,
     "value": 1.38
@@ -639,7 +639,7 @@
     "views": 89.0,
     "reach": 89.0
    },
-   "age_hours": 102,
+   "age_hours": 117,
    "powers": {
     "reach": 0.03,
     "value": 0.0
@@ -711,7 +711,7 @@
     "views": 2312.0,
     "reach": 2312.0
    },
-   "age_hours": 96,
+   "age_hours": 111,
    "powers": {
     "reach": 0.7,
     "value": 1.82
@@ -787,7 +787,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 79,
+   "age_hours": 95,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -858,7 +858,7 @@
     "views": 18413.0,
     "reach": 18413.0
    },
-   "age_hours": 73,
+   "age_hours": 88,
    "powers": {
     "reach": 5,
     "value": 1.2
@@ -931,7 +931,7 @@
     "views": 247.0,
     "reach": 247.0
    },
-   "age_hours": 56,
+   "age_hours": 71,
    "powers": {
     "reach": 0.07,
     "value": 5
@@ -1002,7 +1002,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 50,
+   "age_hours": 65,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1075,7 +1075,7 @@
     "views": 1787.0,
     "reach": 1787.0
    },
-   "age_hours": 20
+   "age_hours": 35
   },
   {
    "id": "20261216-0802A",
@@ -1143,7 +1143,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 3
+   "age_hours": 19
   },
   {
    "id": "20261216-1133B",
@@ -1202,16 +1202,82 @@
    "buffer_id": "6b222a123bd148c2c9b11a15",
    "published_at": "2026-12-16T11:35:12.306793+05:30",
    "buffer_error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-   "manual": true
+   "manual": true,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "reach": 0
+   },
+   "age_hours": 15
+  },
+  {
+   "id": "20261217-0248B",
+   "reel": "B",
+   "topic": "Intlo peddalu cheppe mata: Kurchunna chota kaalu oopute daridram antaru, enduko telusa? 4 hidden reasons: Mental focus potundi, dhanalaxmi dooram avutundi, negative energy perugutundi, patience kolpotharu.",
+   "title": "అలవాటుగా **కాళ్లు ఊపితే** మీ బ్రెయిన్ డేంజర్ లో ఉన్నట్టే!",
+   "points": [
+    "ఇంట్లో సంపద నిలవదని పెద్దలు అంటారు.",
+    "లోపల ఉండే మానసిక ఒత్తిడికి ఇది సంకేతం.",
+    "ఇంటర్వ్యూలలో కూర్చున్నప్పుడు కాన్ఫిడెన్స్ తక్కువగా కనిపిస్తుంది.",
+    "ఏకాగ్రత కుదరక పనులు ఆలస్యం అవుతాయి.",
+    "సరైన నిద్ర లేకపోవడం దీనికి ముఖ్య కారణం.",
+    "ప్రతి చిన్న విషయానికి టెన్షన్ పడుతుంటారు.",
+    "పాజిటివ్ ఎనర్జీ తగ్గి ఆందోళన పెరుగుతుంది.",
+    "మెదడు ఎప్పుడూ రెస్ట్ లేకుండా అలసిపోతుంది.",
+    "కొద్దిసేపు వాకింగ్ చేస్తే మైండ్ రిలాక్స్ అవుతుంది.",
+    "మీ ఫ్రెండ్స్‌లో ఇలా ఎవరైనా ఉంటే షేర్ చేయండి."
+   ],
+   "yt_title": "కాళ్లు ఊపితే లక్ష్మీదేవి పోతుందా? అసలు నిజాలు #shorts",
+   "description": "కాళ్లు ఊపే అలవాటు వల్ల పెద్దలు దరిద్రం అని ఎందుకు అంటారో తెలుసుకోండి.\nఇది కేవలం నమ్మకమే కాదు మానసిక లక్షణం కూడా.\nమరిన్ని ఆసక్తికర విషయాల కోసం సబ్‌స్క్రైబ్ చేసుకోండి!\n\n#shorts #telugu #kaaluoopadam #telugusecrets #mentalfocustelugu",
+   "tags": [
+    "kaalu oopadam",
+    "telugu secrets",
+    "mental focus telugu",
+    "telugu life tips",
+    "habits telugu",
+    "daily facts telugu",
+    "telugu podcast",
+    "telugu one originals",
+    "telugu channel",
+    "think telugu podcast",
+    "telugu",
+    "telugu shorts",
+    "తెలుగు"
+   ],
+   "labels": {
+    "niche": "beliefs_traits",
+    "format": "signs_beliefs",
+    "look": "torn_yellow",
+    "accent": "#D11A1A",
+    "title_style": "problems after / if you...",
+    "photos": "1",
+    "hook_type": "truth",
+    "title_len": "medium (6-8 words)",
+    "has_number": "no",
+    "is_question": "no"
+   },
+   "why": {
+    "why_niche": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_title_len": "proven winner",
+    "why_photos": "proven winner",
+    "why_format": "testing (new idea)",
+    "why_look": "proven winner"
+   },
+   "music": "calm3.mp3",
+   "made_on": "2026-12-17",
+   "folder": "youtube/posts/20261217-0248B",
+   "published": false
   }
  ],
  "playbook": [
-  "NICHE: Focus heavily on relationship, psychology, and belief-trait niches as they consistently outperform money growth topics.",
+  "NICHE: Focus heavily on relationships, psychology, and belief-trait niches as they consistently outperform money growth topics.",
   "CONTENT: Use exactly 1 photo per Short, as single-photo layouts massively outperform 2-photo setups.",
   "CONTENT: Keep titles concise using medium (6-8 words) or short (3-4 words) lengths, strictly avoiding long (9-12 words) titles.",
-  "HOOK: Use 'truth' or 'curiosity' hook types and strictly avoid question-based titles.",
-  "AVOID: Avoid long titles and question-answer formats which consistently yield lower viewer engagement.",
-  "AVOID: Do not use dark or cluttered visual looks like 'torn_dark'; stick to high-performing styles like 'torn' or 'torn_yellow'.",
+  "HOOK: Use truth or curiosity hook types and strictly avoid shock or question-based hooks.",
+  "AVOID: Avoid long titles exceeding 8 words and question-answer formats which consistently yield lower viewer engagement.",
+  "AVOID: Do not use dark or cluttered visual looks like torn_dark; stick to high-performing styles like torn or torn_yellow.",
   "CONTENT: Craft concise points that directly deliver on the bold promise made in the title hook."
  ],
  "baseline": {
@@ -1243,16 +1309,18 @@
   "us3lwNOJz4Eh0",
   "usSwaEMQAzP_8",
   "us-zf6Y2mq0SQ",
-  "us_-RYXBG7sdA"
+  "us_-RYXBG7sdA",
+  "usrTgoXcqSM1U"
  ],
  "active_powers": [
   "reach",
   "value"
  ],
  "winner_formulas": [
-  "Niche Topic (Relationships/Psychology) + Medium Title (6-8 words) with Truth Hook + 1 Photo + Torn Yellow Visual Look",
-  "Beliefs & Traits Niche + Short Title (3-4 words) with Truth/Curiosity Hook + 1 Photo + Clean Accent Styling"
+  "Hard truth title (6-8 words) + 1 photo + 3 straightforward descriptive points on human relationships",
+  "Nobody tells you / N signs title style + 1 photo + truth hook targeting psychological triggers",
+  "Problem-if format + 1 photo + medium title length delivering belief or fortune insights"
  ],
- "insight": "Data clearly shows that single-photo Shorts in relationship and psychology niches with truth-based hooks and medium lengths drive the highest viral scores. Conversely, long titles, two-photo layouts, and question formats severely tank viewer retention and reach.",
- "learned_on": "2026-12-16"
+ "insight": "Data shows that single-photo Shorts with medium lengths (6-8 words) focused on relationships and psychology achieve the highest viral scores. Conversely, long titles (9-12 words) and two-photo layouts completely tank viewer engagement and reach zero distribution.",
+ "learned_on": "2026-12-17"
 }
