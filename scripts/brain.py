@@ -11,7 +11,7 @@ from datetime import datetime, timedelta
 import json, sys
 from pathlib import Path
 
-from common import CFG, gemini, ig, ig_user, instagram_ready, now, telegram
+from common import CFG, char_catalog, gemini, ig, ig_user, instagram_ready, music_tracks, now, telegram
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "insights" / "scripts"))
 BC = {"explore_floor": 0.1, "min_tries": 3, "score_after_hours": 48, "recency_half_life_days": 30,
@@ -288,6 +288,13 @@ def plan(brain, reel):
                    (list(d.glob("*.mp3")) or list(d.glob("*.m4a"))))
     if moods:  # music folders = moods (calm, emotional, ...) -> brain learns which mood gets more reach
         p["music_mood"], p["why_music"] = choose(brain, "music_mood", moods, "viral_score")
+    tracks = [t.name for t in music_tracks(p.get("music_mood"))]
+    if tracks:   # the brain also learns WHICH SONG gets more reach, and never plays the same song 3 reels in a row
+        p["music_track"], p["why_track"] = choose(brain, "music_track", tracks, "viral_score",
+                                                  avoid=[x["labels"].get("music_track") for x in brain["posts"][-3:]])
+    styles = sorted(char_catalog())
+    if styles:   # full-body or close-up character: the brain learns which one the audience likes
+        p["char_style"], p["why_style"] = choose(brain, "char_style", styles, "viral_score")
     if reel == "B":
         p["bridge_type"], p["why_bridge"], p["cta_type"], p["why_cta"] = choose_pair(brain)
     else:   # pure-value reels: test a soft caption line that asks for a save / share / follow

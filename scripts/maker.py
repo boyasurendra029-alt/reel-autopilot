@@ -3,7 +3,7 @@ import base64, difflib, html, json, random, re, subprocess
 from pathlib import Path
 
 import sys
-from common import CFG, EMB_FILE, POSTS, ROOT, cosine, embed, gemini, now
+from common import CFG, EMB_FILE, POSTS, ROOT, char_catalog, cosine, embed, gemini, music_tracks, now
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "insights" / "scripts"))
 import boost  # noqa: E402
@@ -52,8 +52,9 @@ Return JSON: {{"topics": ["..."]}}""")
 
 
 # ------------------------------------------------------------------ 2. WRITE
-def poses():
-    return sorted(p.stem for p in (ROOT / "assets" / "character").rglob("*.png"))
+def poses(style=None):
+    cat = char_catalog()
+    return sorted((cat.get(style) or next(iter(cat.values()), {})).keys())
 
 
 # ------------------------------------------------------------------ 2a. NEVER-REPEAT ENGINE (titles, key phrases, whole points)
@@ -190,7 +191,7 @@ Structure:
 - {n} POINTS: each point is ONE short, confident, specific line of 7-11 words (never longer). Something the viewer can notice in a person or test today
   (a gesture, a sentence, a habit, a sign). Wrap the key phrase (2-4 words) of EVERY point in **double stars** (it becomes red).
   Never write about money, income, salary, business or earning in the points.{sales}
-- pose: pick the character pose whose emotion best matches this reel, from {poses() or ["none"]}
+- pose: pick the character picture whose emotion best matches this reel, from {poses(plan.get('char_style')) or ["none"]}
 - caption: 2-3 short Telugu lines{' + "Comment ' + kw + '" line' if reel == 'B' else ' + ask to save/share'} + 6 hashtags.
 
 Lessons the brain learned from this page's real results (follow them):
@@ -253,8 +254,9 @@ def rich(t):
     return re.sub(r"\*\*(.+?)\*\*", r'<span class="hl">\1</span>', html.escape(t or ""))
 
 
-def char_uri(pose):
-    files = {p.stem: p for p in (ROOT / "assets" / "character").rglob("*.png")}
+def char_uri(pose, style=None):
+    cat = char_catalog()
+    files = cat.get(style) or (next(iter(cat.values())) if cat else {})
     if not files:
         return None
     f = files.get(pose) or random.choice(list(files.values()))
@@ -277,7 +279,7 @@ def page_html(c, reel):
         cta = re.sub(rf"[\"'“”‘’]*{re.escape(kw)}[\"'“”‘’]*", f'<b class="kw">{kw}</b>',
                      rich(c["cta"]).replace("&quot;", '"').replace("&#x27;", "'"), flags=re.I)
         items.append(f'<div class="cta">{cta}</div>')
-    uri = char_uri(c.get("pose"))
+    uri = char_uri(c.get("pose"), c.get("char_style"))
     v, side = PLACES.get(c.get("char_place"), (1.0, "r"))
     sizes = list(SIZES)
     start = sizes.index(c.get("char_size", "medium")) if c.get("char_size") in SIZES else 1
@@ -344,7 +346,9 @@ function place(fr){{
   if(!ch) return;
   const bh=bd.clientHeight, bw=bd.clientWidth;
   let h=fr*bh; const ar=ch.naturalWidth/ch.naturalHeight;
-  if(h*ar>0.45*bw) h=0.45*bw/ar;                  // never take more than 45% of the width
+  if(ar>0.75){{                                      // CLOSE-UP picture (face / head+shoulders): size by width, bigger share
+    let w=fr*0.74*bw; if(w>0.54*bw) w=0.54*bw; h=w/ar; if(h>0.62*bh) h=0.62*bh;
+  }} else if(h*ar>0.45*bw) h=0.45*bw/ar;           // full body: never take more than 45% of the width
   ch.style.height=h+'px'; ch.style.width=(h*ar)+'px';
   const bleed=V===1?h*BLEED:0;                     // bottom poses step slightly out of the frame
   sp.style.height=Math.max(0,(bh-h)*V+bleed)+'px';
@@ -391,26 +395,29 @@ def render_image(c, reel, out):
 
 
 # ------------------------------------------------------------------ 5. VIDEO (5 seconds)
-def make_video(img, out, mood=None):
+def make_video(img, out, mood=None, track_name=None):
     secs = CFG["video_seconds"]
-    base = ROOT / "assets" / "music"
-    folder = base / mood if mood and (base / mood).is_dir() else base
-    music = sorted(folder.glob("*.mp3")) + sorted(folder.glob("*.m4a"))
-    if not music and folder != base:
-        music = sorted(base.glob("*.mp3")) + sorted(base.glob("*.m4a"))
+    music = music_tracks(mood)
+    track = next((t for t in music if t.name == track_name), None) or (random.choice(music) if music else None)
     cmd = ["ffmpeg", "-y", "-loop", "1", "-framerate", "30", "-i", str(img)]
-    if music:
-        track = random.choice(music)
-        cmd += ["-i", str(track)]
-        af = f"afade=t=in:d=0.3,afade=t=out:st={secs - 0.6}:d=0.6"
+    if track:
+        try:      # every reel plays a DIFFERENT part of the song (never the same first 5 seconds)
+            dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(track)],
+                                       capture_output=True, text=True).stdout.strip() or 0)
+        except Exception:
+            dur = 0
+        start = round(random.uniform(0, max(0.0, dur - secs - 1)), 1) if dur > secs + 2 else 0
+        loud = CFG.get("music_loudness", -16)
+        cmd += ["-stream_loop", "-1", "-ss", str(start), "-i", str(track)]
+        af = f"loudnorm=I={loud}:TP=-1.5:LRA=9,afade=t=in:d=0.25,afade=t=out:st={secs - 0.6}:d=0.6"
     else:
         cmd += ["-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo"]
         af = "anull"
     cmd += ["-t", str(secs), "-map", "0:v", "-map", "1:a", "-vf", f"scale={W}:{H},format=yuv420p",
             "-af", af, "-c:v", "libx264", "-preset", "veryfast", "-tune", "stillimage", "-crf", "20",
-            "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-movflags", "+faststart", "-shortest", str(out)]
+            "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-movflags", "+faststart", "-shortest", str(out)]
     subprocess.run(cmd, check=True, capture_output=True)
-    return music and track.name
+    return track.name if track else None
 
 
 # ------------------------------------------------------------------ MAKE ONE REEL
@@ -432,6 +439,11 @@ def make_reel(brain, plan, content=None):
     for attempt in range(4):
         c = content or write_best(brain, plan, topic, feedback)
         c["layout"] = plan.get("layout") or "classic"
+        c["char_style"] = plan.get("char_style") or ("full" if "full" in char_catalog() else next(iter(char_catalog()), None))
+        opts = poses(c["char_style"])
+        recent_poses = [p["labels"].get("pose") for p in brain["posts"][-3:]]
+        if opts and (c.get("pose") not in opts or (c.get("pose") in recent_poses and len(opts) > len(recent_poses))):
+            c["pose"] = random.choice([x for x in opts if x not in recent_poses] or opts)   # never the same picture 2 reels in a row
         c.setdefault("char_place", place)
         c.setdefault("char_size", size)
         problems = check(c, reel, plan.get("n"), None if content else brain)
@@ -447,10 +459,11 @@ def make_reel(brain, plan, content=None):
     else:
         raise RuntimeError("Could not write a reel that passes quality check: " + feedback)
 
-    track = make_video(folder / "reel.jpg", folder / "reel.mp4", plan.get("music_mood"))
+    track = make_video(folder / "reel.jpg", folder / "reel.mp4", plan.get("music_mood"), plan.get("music_track"))
     labels = {"topic_category": plan["topic_category"], "title_style": plan["title_style"], "n_points": len(c["points"]),
               "layout": c["layout"], **({"music_mood": plan["music_mood"]} if plan.get("music_mood") else {}),
-              "pose": c.get("pose"), "char_place": c["char_place"],
+              "pose": c.get("pose"), "char_style": c.get("char_style"), "char_place": c["char_place"],
+              **({"music_track": track} if track else {}),
               "char_size": list(SIZES)[min(len(SIZES) - 1, list(SIZES).index(c["char_size"]) + fit.get("size", 0))]}
     if reel == "B":
         labels.update(bridge_type=plan["bridge_type"], cta_type=plan["cta_type"])

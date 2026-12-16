@@ -163,3 +163,60 @@ def telegram(text, photo=None, video=None):
 def instagram_ready():
     """Full auto only when the Instagram token secret is added. Otherwise Telegram mode."""
     return bool(os.environ.get("IG_ACCESS_TOKEN", "").strip())
+
+
+def png_size(path):
+    """(width, height) of a PNG without extra libraries."""
+    import struct
+    with open(path, "rb") as f:
+        head = f.read(24)
+    return struct.unpack(">II", head[16:24])
+
+
+def char_catalog():
+    """All character pictures, grouped by style. Style is detected from the picture SHAPE, not the folder:
+    tall picture (full body) -> "full", wide / square picture (face, head+shoulders) -> "closeup".
+    Returns {"full": {name: Path}, "closeup": {name: Path}}."""
+    out = {"full": {}, "closeup": {}}
+    for f in sorted((ROOT / "assets" / "character").rglob("*.png")):
+        try:
+            w, h = png_size(f)
+        except Exception:
+            continue
+        out["closeup" if w / max(h, 1) > 0.75 else "full"][f.stem] = f
+    if not out["closeup"] and out["full"] and CFG.get("auto_closeup", True):
+        out["closeup"] = _auto_closeups(out["full"])     # no close-up pictures uploaded: crop head+shoulders from the full-body ones
+    return {k: v for k, v in out.items() if v}
+
+
+_AUTO = {}
+
+
+def _auto_closeups(full):
+    """Head + shoulders close-ups cut automatically from the existing full-body pictures (top 42%)."""
+    import subprocess, tempfile
+    if _AUTO.get("done") is not None:
+        return _AUTO["done"]
+    d = Path(tempfile.mkdtemp(prefix="closeup_"))
+    res = {}
+    for name, f in full.items():
+        try:
+            w, h = png_size(f)
+            out = d / f"{name}.png"
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(f), "-vf", f"crop={w}:{int(h * 0.42)}:0:0", str(out)],
+                           check=True, capture_output=True)
+            res[name] = out
+        except Exception:
+            continue
+    _AUTO["done"] = res
+    return res
+
+
+def music_tracks(mood=None):
+    """Track files for a mood folder (assets/music/<mood>/), or the loose files in assets/music."""
+    base = ROOT / "assets" / "music"
+    folder = base / mood if mood and (base / mood).is_dir() else base
+    tr = sorted(x for x in folder.glob("*") if x.suffix.lower() in (".mp3", ".m4a", ".wav", ".ogg"))
+    if not tr and folder != base:
+        tr = sorted(x for x in base.glob("*") if x.suffix.lower() in (".mp3", ".m4a", ".wav", ".ogg"))
+    return tr
