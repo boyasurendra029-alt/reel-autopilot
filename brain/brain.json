@@ -612,18 +612,18 @@
    "ig_code": "Dgsx11EqL6f",
    "ig_url": "https://www.instagram.com/reel/Dgsx11EqL6f/",
    "metrics": {
-    "reach": 3423,
-    "views": 6283,
-    "likes": 79,
+    "reach": 3532,
+    "views": 6498,
+    "likes": 81,
     "comments": 0,
     "shares": 32,
     "saved": 45,
     "follows": 0,
-    "avg_watch_sec": 6.57,
+    "avg_watch_sec": 6.54,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 185,
+   "age_hours": 204,
    "powers": {
     "reach": 1.05,
     "spread": 2.62,
@@ -631,7 +631,8 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.42
+   "viral_score": 1.42,
+   "final": true
   },
   {
    "id": "20261209-0601A",
@@ -672,18 +673,18 @@
    "ig_code": "DgtTLD0uady",
    "ig_url": "https://www.instagram.com/reel/DgtTLD0uady/",
    "metrics": {
-    "reach": 2196,
-    "views": 4224,
-    "likes": 16,
+    "reach": 2261,
+    "views": 4359,
+    "likes": 17,
     "comments": 0,
     "shares": 5,
     "saved": 10,
     "follows": 0,
-    "avg_watch_sec": 6.14,
+    "avg_watch_sec": 6.1,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 180,
+   "age_hours": 199,
    "reach_24h": 1668,
    "powers": {
     "reach": 0.67,
@@ -692,7 +693,8 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.504
+   "viral_score": 0.504,
+   "final": true
   },
   {
    "id": "20261210-0409A",
@@ -733,18 +735,18 @@
    "ig_code": "DgvrNXshmEh",
    "ig_url": "https://www.instagram.com/reel/DgvrNXshmEh/",
    "metrics": {
-    "reach": 6631,
-    "views": 16754,
-    "likes": 203,
+    "reach": 6891,
+    "views": 17415,
+    "likes": 205,
     "comments": 0,
     "shares": 48,
-    "saved": 142,
+    "saved": 143,
     "follows": 0,
-    "avg_watch_sec": 11.81,
+    "avg_watch_sec": 11.65,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 158,
+   "age_hours": 177,
    "powers": {
     "reach": 2.03,
     "spread": 2.03,
@@ -793,18 +795,18 @@
    "ig_code": "DgwV2gThtRU",
    "ig_url": "https://www.instagram.com/reel/DgwV2gThtRU/",
    "metrics": {
-    "reach": 2021,
-    "views": 3676,
-    "likes": 12,
+    "reach": 2130,
+    "views": 3890,
+    "likes": 13,
     "comments": 0,
     "shares": 2,
     "saved": 9,
     "follows": 0,
-    "avg_watch_sec": 6.37,
+    "avg_watch_sec": 6.34,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 152,
+   "age_hours": 171,
    "reach_24h": 1345,
    "powers": {
     "reach": 0.62,
@@ -854,18 +856,18 @@
    "ig_code": "DgycVAjB5-G",
    "ig_url": "https://www.instagram.com/reel/DgycVAjB5-G/",
    "metrics": {
-    "reach": 6644,
-    "views": 17287,
-    "likes": 116,
+    "reach": 6949,
+    "views": 18079,
+    "likes": 121,
     "comments": 4,
-    "shares": 54,
-    "saved": 74,
+    "shares": 58,
+    "saved": 76,
     "follows": 0,
-    "avg_watch_sec": 10.4,
+    "avg_watch_sec": 10.43,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 132,
+   "age_hours": 151,
    "reach_24h": 5252,
    "powers": {
     "reach": 2.03,
@@ -915,18 +917,18 @@
    "ig_code": "DgzIwh8KXIw",
    "ig_url": "https://www.instagram.com/reel/DgzIwh8KXIw/",
    "metrics": {
-    "reach": 1428,
-    "views": 2602,
-    "likes": 16,
+    "reach": 1512,
+    "views": 2752,
+    "likes": 17,
     "comments": 0,
     "shares": 7,
-    "saved": 7,
+    "saved": 8,
     "follows": 0,
-    "avg_watch_sec": 5.55,
+    "avg_watch_sec": 5.54,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 126,
+   "age_hours": 145,
    "reach_24h": 996,
    "powers": {
     "reach": 0.44,
@@ -976,18 +978,18 @@
    "ig_code": "Dg1CslBhHED",
    "ig_url": "https://www.instagram.com/reel/Dg1CslBhHED/",
    "metrics": {
-    "reach": 3532,
-    "views": 7113,
-    "likes": 47,
+    "reach": 3672,
+    "views": 7467,
+    "likes": 51,
     "comments": 0,
     "shares": 13,
     "saved": 32,
     "follows": 0,
-    "avg_watch_sec": 7.35,
+    "avg_watch_sec": 7.5,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 108,
+   "age_hours": 127,
    "reach_24h": 2950,
    "powers": {
     "reach": 1.08,
@@ -1037,18 +1039,18 @@
    "ig_code": "Dg1tYKBSmTM",
    "ig_url": "https://www.instagram.com/reel/Dg1tYKBSmTM/",
    "metrics": {
-    "reach": 1512,
-    "views": 3046,
-    "likes": 13,
+    "reach": 1630,
+    "views": 3321,
+    "likes": 14,
     "comments": 0,
     "shares": 3,
     "saved": 14,
     "follows": 0,
-    "avg_watch_sec": 6.59,
+    "avg_watch_sec": 6.65,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 102,
+   "age_hours": 121,
    "reach_24h": 1044,
    "powers": {
     "reach": 0.46,
@@ -1098,18 +1100,18 @@
    "ig_code": "Dg3duKNhVJ9",
    "ig_url": "https://www.instagram.com/reel/Dg3duKNhVJ9/",
    "metrics": {
-    "reach": 4626,
-    "views": 11348,
-    "likes": 125,
+    "reach": 4795,
+    "views": 11854,
+    "likes": 127,
     "comments": 0,
-    "shares": 16,
+    "shares": 17,
     "saved": 55,
     "follows": 0,
-    "avg_watch_sec": 10.58,
+    "avg_watch_sec": 10.56,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 85,
+   "age_hours": 104,
    "powers": {
     "reach": 1.41,
     "spread": 0.97,
@@ -1158,18 +1160,18 @@
    "ig_code": "Dg4IluzBYFL",
    "ig_url": "https://www.instagram.com/reel/Dg4IluzBYFL/",
    "metrics": {
-    "reach": 8317,
-    "views": 23023,
-    "likes": 193,
+    "reach": 9454,
+    "views": 25909,
+    "likes": 208,
     "comments": 1,
-    "shares": 211,
-    "saved": 106,
+    "shares": 216,
+    "saved": 113,
     "follows": 0,
-    "avg_watch_sec": 11.52,
+    "avg_watch_sec": 11.33,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 79,
+   "age_hours": 98,
    "reach_24h": 6413,
    "powers": {
     "reach": 2.54,
@@ -1219,18 +1221,18 @@
    "ig_code": "Dg6Ap6YsZOp",
    "ig_url": "https://www.instagram.com/reel/Dg6Ap6YsZOp/",
    "metrics": {
-    "reach": 3023,
-    "views": 6792,
+    "reach": 3201,
+    "views": 7112,
     "likes": 26,
     "comments": 0,
-    "shares": 3,
+    "shares": 4,
     "saved": 12,
     "follows": 0,
-    "avg_watch_sec": 7.83,
+    "avg_watch_sec": 7.85,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 62,
+   "age_hours": 81,
    "powers": {
     "reach": 0.92,
     "spread": 0.28,
@@ -1317,18 +1319,18 @@
    "ig_code": "Dg9HSnLMzig",
    "ig_url": "https://www.instagram.com/reel/Dg9HSnLMzig/",
    "metrics": {
-    "reach": 2319,
-    "views": 5665,
-    "likes": 45,
+    "reach": 2689,
+    "views": 6574,
+    "likes": 55,
     "comments": 0,
     "shares": 3,
-    "saved": 14,
+    "saved": 17,
     "follows": 0,
-    "avg_watch_sec": 9.48,
+    "avg_watch_sec": 9.67,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 33,
+   "age_hours": 52,
    "reach_24h": 2319
   },
   {
@@ -1370,18 +1372,18 @@
    "ig_code": "Dg95CCdKQqR",
    "ig_url": "https://www.instagram.com/reel/Dg95CCdKQqR/",
    "metrics": {
-    "reach": 2774,
-    "views": 5404,
-    "likes": 34,
+    "reach": 3455,
+    "views": 6773,
+    "likes": 37,
     "comments": 0,
-    "shares": 6,
-    "saved": 9,
+    "shares": 7,
+    "saved": 13,
     "follows": 0,
-    "avg_watch_sec": 7.02,
+    "avg_watch_sec": 7.09,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 26,
+   "age_hours": 44,
    "reach_24h": 2774
   },
   {
@@ -1427,18 +1429,18 @@
    "ig_code": "Dg-EJjHhQoa",
    "ig_url": "https://www.instagram.com/reel/Dg-EJjHhQoa/",
    "metrics": {
-    "reach": 12859,
-    "views": 38467,
-    "likes": 147,
+    "reach": 19657,
+    "views": 58469,
+    "likes": 203,
     "comments": 0,
-    "shares": 45,
-    "saved": 117,
+    "shares": 65,
+    "saved": 155,
     "follows": 0,
-    "avg_watch_sec": 13.3,
+    "avg_watch_sec": 12.87,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 24,
+   "age_hours": 43,
    "reach_24h": 12859
   },
   {
@@ -1482,18 +1484,19 @@
    "ig_code": "Dg_mVltoPwv",
    "ig_url": "https://www.instagram.com/reel/Dg_mVltoPwv/",
    "metrics": {
-    "reach": 7,
-    "views": 1458,
-    "likes": 10,
-    "comments": 0,
-    "shares": 0,
-    "saved": 10,
+    "reach": 43397,
+    "views": 131163,
+    "likes": 347,
+    "comments": 2,
+    "shares": 127,
+    "saved": 208,
     "follows": 0,
-    "avg_watch_sec": 6.68,
+    "avg_watch_sec": 12.27,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 10
+   "age_hours": 28,
+   "reach_24h": 43397
   },
   {
    "id": "20261216-1226A",
@@ -1536,14 +1539,19 @@
    "ig_code": "DhAAvzEzxt3",
    "ig_url": "https://www.instagram.com/reel/DhAAvzEzxt3/",
    "metrics": {
-    "reach": 134523,
-    "views": 134523,
-    "likes": 249,
+    "reach": 57577,
+    "views": 167582,
+    "likes": 333,
     "comments": 1,
+    "shares": 66,
+    "saved": 276,
+    "follows": 0,
+    "avg_watch_sec": 14.18,
     "keyword_comments": 0,
-    "source": "public (Apify)"
+    "source": "buffer"
    },
-   "age_hours": 6
+   "age_hours": 25,
+   "reach_24h": 57577
   },
   {
    "id": "20261216-1253A",
@@ -1590,14 +1598,19 @@
    "ig_code": "DhAD51ehPkZ",
    "ig_url": "https://www.instagram.com/reel/DhAD51ehPkZ/",
    "metrics": {
-    "reach": 9158,
-    "views": 9158,
-    "likes": 32,
+    "reach": 5256,
+    "views": 13171,
+    "likes": 60,
     "comments": 0,
+    "shares": 11,
+    "saved": 35,
+    "follows": 0,
+    "avg_watch_sec": 11.39,
     "keyword_comments": 0,
-    "source": "public (Apify)"
+    "source": "buffer"
    },
-   "age_hours": 5
+   "age_hours": 24,
+   "reach_24h": 5256
   },
   {
    "id": "20261216-1406A",
@@ -1644,14 +1657,19 @@
    "ig_code": "DhAMQBAp97g",
    "ig_url": "https://www.instagram.com/reel/DhAMQBAp97g/",
    "metrics": {
-    "reach": 12633,
-    "views": 12633,
-    "likes": 23,
+    "reach": 8293,
+    "views": 19916,
+    "likes": 43,
     "comments": 0,
+    "shares": 13,
+    "saved": 39,
+    "follows": 0,
+    "avg_watch_sec": 9.61,
     "keyword_comments": 0,
-    "source": "public (Apify)"
+    "source": "buffer"
    },
-   "age_hours": 4
+   "age_hours": 23,
+   "reach_24h": 8293
   },
   {
    "id": "20261216-2343A",
@@ -1696,7 +1714,22 @@
    "folder": "posts/20261216-2343A",
    "published": true,
    "buffer_id": "6b22d5b55c8b324f4d6a4a88",
-   "published_at": "2026-12-16T23:47:36.238309+05:30"
+   "published_at": "2026-12-16T23:51:34.696000+05:30",
+   "ig_code": "DhBO9YhCP27",
+   "ig_url": "https://www.instagram.com/reel/DhBO9YhCP27/",
+   "metrics": {
+    "reach": 1679,
+    "views": 5162,
+    "likes": 30,
+    "comments": 0,
+    "shares": 6,
+    "saved": 24,
+    "follows": 0,
+    "avg_watch_sec": 13.45,
+    "keyword_comments": 0,
+    "source": "buffer"
+   },
+   "age_hours": 13
   },
   {
    "id": "20261217-0330A",
@@ -1739,7 +1772,22 @@
    "folder": "posts/20261217-0330A",
    "published": true,
    "buffer_id": "6b230aee85874c441a5032ce",
-   "published_at": "2026-12-17T03:34:40.391952+05:30"
+   "published_at": "2026-12-17T03:37:01.431000+05:30",
+   "ig_code": "DhBo0FPhR6H",
+   "ig_url": "https://www.instagram.com/reel/DhBo0FPhR6H/",
+   "metrics": {
+    "reach": 1626,
+    "views": 4756,
+    "likes": 64,
+    "comments": 0,
+    "shares": 3,
+    "saved": 25,
+    "follows": 0,
+    "avg_watch_sec": 11.53,
+    "keyword_comments": 0,
+    "source": "buffer"
+   },
+   "age_hours": 9
   }
  ],
  "playbook": [
@@ -1760,30 +1808,28 @@
  },
  "last_report": "2026-12-13",
  "market_rules": [
-  "FORMAT BLUEPRINT (words + structure only): hook=Prati purushudu / andaru nerchukovalsina vishayalu (Things every man / person must learn); points=3 slides showing aggressive growth, discipline, and foundational habits; flow=Slide 1: Powerful hook -> Slides 2-3: Core life lessons -> Final slide: Actionable summary; why=Leverages stoic imagery and masculine discipline archetypes to trigger deep reflection and shares.; REBUILD: write your own Telugu version",
-  "FORMAT BLUEPRINT (words + structure only): hook=Geeta Saransham / Timeless wisdom opener addressing self-respect and boundaries; points=4 structured philosophical points on self-worth and letting go; flow=Slide 1: Ancient wisdom heading + situational hook -> Slide 2-3: Core truth -> Slide 4: Empowering conclusion; why=Connects modern emotional pain with trusted cultural/philosophical authority, driving massive saves and shares.; REBUILD: write your own Telugu version",
-  "FORMAT BLUEPRINT (words + structure only): hook=Time elago gadichipotundi, question enti ante... (Time is passing anyway, the question is...); points=A continuous reflective narrative broken into digestible text chunks; flow=Slide 1: Month tracker highlighting 'ikkadi vachesam' -> Slide 2: Blank/minimal -> Slide 3: Hard-hitting reality check question -> Slide 4: Closing reminder; why=Creates acute temporal anxiety and urgency, forcing the viewer to evaluate their wasted months.; REBUILD: write your own Telugu version",
-  "FORMAT BLUEPRINT (words + structure only): hook=Nee brain ki motivation kaadhu - Momentum avasaram (Your brain doesn't need motivation - it needs momentum); points=2 numbered strategy points on breaking inertia and building daily consistency; flow=Slide 1: Bold thesis statement -> Slides 2-3: Tactical breakdown with simple Telugu-English mix; why=Disproves a common myth (motivation) and replaces it with a logical, actionable framework (momentum).; REBUILD: write your own Telugu version",
-  "PROVEN FORMULA (apply to my content): PATTERN: Call out a painful reality about wasted time -> FOR ME: 6 months gadippoyayi, kani nee bank balance ikkade undha?",
-  "PROVEN FORMULA (apply to my content): PATTERN: Myth vs Truth about success -> FOR ME: Motivation temporary... online income lo success permanent discipline valle.",
-  "PROVEN FORMULA (apply to my content): PATTERN: Ancient wisdom / Philosophy hook -> FOR ME: Money mindset lo telusukovalsina peddala mata!",
-  "PROVEN FORMULA (apply to my content): PATTERN: Direct challenge to the viewer's excuses -> FOR ME: 'Time ledhu' anukune varu ee chinna truth chadavandi.",
-  "PROVEN FORMULA (apply to my content): PATTERN: Emotional self-worth trigger -> FOR ME: Nee value ekkada undho teliyakapothe ee post chudu.",
-  "COMPETITOR LESSON: Keep text under 5 seconds with a bold, centered hook that instantly triggers a realization.",
-  "COMPETITOR LESSON: Address the viewer directly using relatable Telugu words related to daily struggles and online income mindsets.",
-  "COMPETITOR LESSON: Maintain high pacing with clean typography and zero clutter to ensure instant readability.",
-  "COMPETITOR LESSON: End with an actionable thought or subtle engagement bait that fits the self-growth niche.",
-  "HOT TOPIC idea (adapt in your own way): Why your daily online hustle isn't showing results yet.",
-  "HOT TOPIC idea (adapt in your own way): The hidden mindset shifts required to build wealth from home in AP & Telangana.",
-  "HOT TOPIC idea (adapt in your own way): How overthinking your career and money choices is keeping you stuck.",
-  "HOT TOPIC idea (adapt in your own way): Ancient Telugu wisdom applied to modern online earning and discipline.",
-  "HOT TOPIC idea (adapt in your own way): The danger of temporary motivation vs. daily execution for students and job holders.",
-  "HOT TOPIC idea (adapt in your own way): Why financial independence starts with changing your inner circle, not just your skills."
+  "FORMAT BLUEPRINT (words + structure only): hook=Direct callout to ambition: 'Prathi purushుడు నేర్చుకోవాల్సిన విషయాలు'; points=4 progressive slides building a core self-improvement philosophy; flow=Hook cover -> Core mindset shift -> Actionable execution -> Final reality check; why=Taps into male aspiration and the desire for high-status self-mastery; REBUILD: write your own Telugu version",
+  "FORMAT BLUEPRINT (words + structure only): hook=Direct contrast statement: 'Overthinking kaadhu, Deepthinking cheyi.'; points=Numbered step-by-step framework (Observe, Question) with 4 bullets each; flow=Hook -> Definition shift -> Step 1 breakdown -> Step 2 breakdown; why=Transforms a negative mental loop into a structured, intellectual strategy; REBUILD: write your own Telugu version",
+  "FORMAT BLUEPRINT (words + structure only): hook=Philosophical truth bomb: 'Geeta saaramsham: Nee avasaram moosina chota...'; points=Deep aphorisms focused on self-respect, detachment, and personal power; flow=Atmospheric cover -> Core philosophical lesson -> Expansion of the principle; why=Combines cultural roots with high-status emotional detachment and self-worth; REBUILD: write your own Telugu version",
+  "FORMAT BLUEPRINT (words + structure only): hook=Urgency and time-check: 'Nuvvu maarina maarakapoyina 6 months kachithanga gadichipothayi.'; points=Deep reflective questions challenging current inaction and comfort zones; flow=Time tracker cover -> Brutal reality check -> Accountability questions -> Final choice; why=Triggers immediate anxiety about wasted time and forces long-term reflection; REBUILD: write your own Telugu version",
+  "PROVEN FORMULA (apply to my content): PATTERN: Bold counter-intuitive statement -> FOR ME: 'Overthinking waste kaadhu, kani danini correct direction lo pettalsindi ila...'",
+  "PROVEN FORMULA (apply to my content): PATTERN: Harsh time-check reality -> FOR ME: 'Ee year kuda half aipoindi, nuvvu inka akkade unnav...'",
+  "PROVEN FORMULA (apply to my content): PATTERN: Ancient wisdom reframed for modern status -> FOR ME: 'Chanakya cheppina dark secret: evariki ekkuva value ivvakudadhu...'",
+  "PROVEN FORMULA (apply to my content): PATTERN: Debunking motivation vs. execution -> FOR ME: 'Motivation kosam wait chesthunnav ante, nuvvu odipovatanki ready ainatte...'",
+  "PROVEN FORMULA (apply to my content): PATTERN: Direct masculine/status callout -> FOR ME: 'Prathi young person telusukovalsina body language signs...'",
+  "PROVEN FORMULA (apply to my content): PATTERN: Step-by-step psychological framework -> FOR ME: 'Evaraina ninnu manipulaet chesthunnaro ledo telusukovadaniki 3 steps...'",
+  "COMPETITOR LESSON: Keep sentences under 5 seconds of reading time with rapid-fire pacing.",
+  "COMPETITOR LESSON: Address the viewer directly using 'Nuvvu' or 'Nee' to create personal resonance.",
+  "COMPETITOR LESSON: End with a hard-hitting psychological truth or status-driven question.",
+  "HOT TOPIC idea (adapt in your own way): Subtle body language signs that instantly reveal a fake friend or manipulator",
+  "HOT TOPIC idea (adapt in your own way): The dark psychology of money: why poor mindsets keep you trapped in the middle class",
+  "HOT TOPIC idea (adapt in your own way): How high-status men and women command respect without saying a single word",
+  "HOT TOPIC idea (adapt in your own way): Overcoming overthinking through ruthless personal accountability and execution",
+  "HOT TOPIC idea (adapt in your own way): Ancient Telugu wisdom and modern psychological triggers for building unstoppable grit",
+  "HOT TOPIC idea (adapt in your own way): Why being too nice destroys your respect and how to set unbreakable boundaries"
  ],
- "market_date": "2026-12-14",
- "layout_hint": [
-  "statement"
- ],
+ "market_date": "2026-12-17",
+ "layout_hint": [],
  "winner_formulas": [
   "title = harsh institutional truth + hidden cost; points = systemic reality then personal consequence",
   "title = direct behavioral callout + negative outcome; points = relatable pain then harsh wake-up call",
