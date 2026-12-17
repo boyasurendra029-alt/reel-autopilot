@@ -50,13 +50,13 @@
     "views": 12954.0,
     "reach": 12954.0
    },
-   "age_hours": 203,
+   "age_hours": 219,
    "powers": {
-    "reach": 3.91,
-    "value": 0.57
+    "reach": 5,
+    "value": 0.48
    },
-   "viral_score": 2.622,
-   "hook_score": 2.237
+   "viral_score": 3.262,
+   "hook_score": 2.741
   },
   {
    "id": "20261209-1621A",
@@ -114,13 +114,13 @@
     "views": 18677.0,
     "reach": 18677.0
    },
-   "age_hours": 178,
+   "age_hours": 195,
    "powers": {
     "reach": 5,
-    "value": 1.3
+    "value": 1.1
    },
-   "viral_score": 3.576,
-   "hook_score": 3.149
+   "viral_score": 3.499,
+   "hook_score": 3.048
   },
   {
    "id": "20261209-1704A",
@@ -178,13 +178,13 @@
     "views": 5282.0,
     "reach": 5282.0
    },
-   "age_hours": 178,
+   "age_hours": 194,
    "powers": {
-    "reach": 1.59,
-    "value": 0.8
+    "reach": 2.23,
+    "value": 0.67
    },
-   "viral_score": 1.287,
-   "hook_score": 1.195
+   "viral_score": 1.63,
+   "hook_score": 1.45
   },
   {
    "id": "20261209-1708A",
@@ -239,16 +239,16 @@
    "metrics": {
     "likes": 18.0,
     "comments": 1.0,
-    "views": 8374.0,
-    "reach": 8374.0
+    "views": 8385.0,
+    "reach": 8385.0
    },
-   "age_hours": 178,
+   "age_hours": 194,
    "powers": {
-    "reach": 2.52,
-    "value": 2.27
+    "reach": 3.53,
+    "value": 1.91
    },
-   "viral_score": 2.425,
-   "hook_score": 2.395
+   "viral_score": 2.91,
+   "hook_score": 2.723
   },
   {
    "id": "20261209-1832A",
@@ -359,17 +359,17 @@
    "metrics": {
     "likes": 3.0,
     "comments": 0,
-    "views": 2367.0,
-    "reach": 2367.0
+    "views": 2372.0,
+    "reach": 2372.0
    },
-   "age_hours": 168,
+   "age_hours": 184,
    "video_id": "BSkVGe-2a8g",
    "powers": {
-    "reach": 0.71,
-    "value": 1.34
+    "reach": 1.0,
+    "value": 1.13
    },
-   "viral_score": 0.953,
-   "hook_score": 1.025
+   "viral_score": 1.048,
+   "hook_score": 1.063
   },
   {
    "id": "20261210-0856B",
@@ -431,7 +431,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 162,
+   "age_hours": 178,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -500,13 +500,13 @@
     "views": 4267.0,
     "reach": 4267.0
    },
-   "age_hours": 142,
+   "age_hours": 158,
    "powers": {
-    "reach": 1.29,
-    "value": 0.74
+    "reach": 1.8,
+    "value": 0.63
    },
-   "viral_score": 1.077,
-   "hook_score": 1.014
+   "viral_score": 1.348,
+   "hook_score": 1.212
   },
   {
    "id": "20261211-1022A",
@@ -565,16 +565,16 @@
    "metrics": {
     "likes": 63.0,
     "comments": 0,
-    "views": 48090.0,
-    "reach": 48090.0
+    "views": 48116.0,
+    "reach": 48116.0
    },
-   "age_hours": 136,
+   "age_hours": 153,
    "powers": {
     "reach": 5,
-    "value": 1.38
+    "value": 1.17
    },
-   "viral_score": 3.608,
-   "hook_score": 3.19
+   "viral_score": 3.525,
+   "hook_score": 3.083
   },
   {
    "id": "20261212-0520A",
@@ -639,13 +639,13 @@
     "views": 89.0,
     "reach": 89.0
    },
-   "age_hours": 117,
+   "age_hours": 134,
    "powers": {
-    "reach": 0.03,
+    "reach": 0.04,
     "value": 0.0
    },
-   "viral_score": 0.017,
-   "hook_score": 0.013
+   "viral_score": 0.023,
+   "hook_score": 0.019
   },
   {
    "id": "20261212-1130B",
@@ -708,16 +708,16 @@
    "metrics": {
     "likes": 4.0,
     "comments": 0,
-    "views": 2312.0,
-    "reach": 2312.0
+    "views": 2316.0,
+    "reach": 2316.0
    },
-   "age_hours": 111,
+   "age_hours": 128,
    "powers": {
-    "reach": 0.7,
-    "value": 1.82
+    "reach": 0.98,
+    "value": 1.54
    },
-   "viral_score": 1.13,
-   "hook_score": 1.26
+   "viral_score": 1.192,
+   "hook_score": 1.257
   },
   {
    "id": "20261213-0406A",
@@ -787,7 +787,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 95,
+   "age_hours": 111,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -853,18 +853,18 @@
    "published_at": "2026-12-13T10:18:25.825623+05:30",
    "video_id": "CsMvJWXd7oU",
    "metrics": {
-    "likes": 21.0,
+    "likes": 22.0,
     "comments": 0,
-    "views": 18413.0,
-    "reach": 18413.0
+    "views": 19585.0,
+    "reach": 19585.0
    },
-   "age_hours": 88,
+   "age_hours": 105,
    "powers": {
     "reach": 5,
-    "value": 1.2
+    "value": 1.0
    },
-   "viral_score": 3.539,
-   "hook_score": 3.101
+   "viral_score": 3.462,
+   "hook_score": 3.0
   },
   {
    "id": "20261214-0334A",
@@ -928,16 +928,16 @@
    "metrics": {
     "likes": 2.0,
     "comments": 0,
-    "views": 247.0,
-    "reach": 247.0
+    "views": 248.0,
+    "reach": 248.0
    },
-   "age_hours": 71,
+   "age_hours": 88,
    "powers": {
-    "reach": 0.07,
+    "reach": 0.1,
     "value": 5
    },
-   "viral_score": 1.969,
-   "hook_score": 2.537
+   "viral_score": 1.987,
+   "hook_score": 2.552
   },
   {
    "id": "20261214-0924B",
@@ -1002,7 +1002,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 65,
+   "age_hours": 82,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1072,10 +1072,16 @@
    "metrics": {
     "likes": 4.0,
     "comments": 0,
-    "views": 1787.0,
-    "reach": 1787.0
+    "views": 1962.0,
+    "reach": 1962.0
    },
-   "age_hours": 35
+   "age_hours": 51,
+   "powers": {
+    "reach": 0.83,
+    "value": 1.81
+   },
+   "viral_score": 1.207,
+   "hook_score": 1.321
   },
   {
    "id": "20261216-0802A",
@@ -1143,7 +1149,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 19
+   "age_hours": 35
   },
   {
    "id": "20261216-1133B",
@@ -1209,7 +1215,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 15
+   "age_hours": 32
   },
   {
    "id": "20261217-0248B",
@@ -1270,7 +1276,72 @@
    "folder": "youtube/posts/20261217-0248B",
    "published": true,
    "buffer_id": "6b230280d3b1d000f9e4582b",
-   "published_at": "2026-12-17T02:58:34.695713+05:30"
+   "published_at": "2026-12-17T02:58:34.695713+05:30",
+   "video_id": "P4_8WuqRsEY",
+   "metrics": {
+    "likes": 4.0,
+    "comments": 0,
+    "views": 1920.0,
+    "reach": 1920.0
+   },
+   "age_hours": 16
+  },
+  {
+   "id": "20261217-1908A",
+   "reel": "A",
+   "topic": "Ratriపూట illu tudusthe daridram antaru, elders cheppe ee 4 rules miss aithe financial problems pakka.",
+   "title": "చీపురును ఇలా వాడితే ఇంట్లో **లక్ష్మీదేవి** నిలవదు",
+   "points": [
+    "రాత్రిపూట ఇంటిని ఊడ్చితే లక్ష్మీదేవి వెళ్ళిపోతుందని నమ్ముతారు.",
+    "అర్జెంట్ అయితే చెత్తను బయట పారేయకుండా మూలన పెట్టాలి.",
+    "చీపురును ఎప్పుడూ నిలబెట్టి ఉంచకూడదని పెద్దలు చెబుతారు.",
+    "కాళ్లతో చీపురును పొరపాటున కూడా తన్నకూడదు.",
+    "సూర్యాస్తమయం తర్వాత ఇతరులకు ఉప్పు దానం చేయకూడదు.",
+    "గుమ్మం ముందు చెత్తను ఎప్పుడూ పోగుచేయరాదు.",
+    "శుక్రవారం రాత్రి ఇల్లు కడగడం మంచిది కాదంటారు.",
+    "ఈ చిన్న నియమాలు ఇంట్లో పాజిటివ్ ఎనర్జీ తెస్తాయి."
+   ],
+   "yt_title": "రాత్రి చీపురు వాడేటప్పుడు పెద్దలు చెప్పే నమ్మకాలు #shorts",
+   "description": "రాత్రి వేళ ఇల్లు ఊడ్చేటప్పుడు పెద్దలు చెప్పే ఆచారాలు, నమ్మకాల గురించి తెలుసుకోండి. ఇంట్లో మంచి జరగడానికి ఇవి ఎంతో పాటిస్తారు.\nనచ్చితే మీ వారితో షేర్ చేసి సబ్స్క్రైబ్ చేయండి.\n\n#shorts #telugu #telugubeliefs #traditionalhabits #vastutipstelugu",
+   "tags": [
+    "telugu beliefs",
+    "traditional habits",
+    "vastu tips telugu",
+    "telugu culture",
+    "చీపురు నియమాలు",
+    "పెద్దల మాట",
+    "telugu shorts",
+    "telugu podcast",
+    "telugu one originals",
+    "think telugu podcast",
+    "yuva tv telugu",
+    "telugu",
+    "తెలుగు"
+   ],
+   "labels": {
+    "niche": "beliefs_traits",
+    "format": "signs_beliefs",
+    "look": "torn",
+    "accent": "#E65100",
+    "title_style": "మీకు తెలుసా? comparison with numbers",
+    "photos": "1",
+    "hook_type": "curiosity",
+    "title_len": "medium (6-8 words)",
+    "has_number": "no",
+    "is_question": "no"
+   },
+   "why": {
+    "why_niche": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_title_len": "proven winner",
+    "why_photos": "proven winner",
+    "why_format": "testing (new idea)",
+    "why_look": "testing (new idea)"
+   },
+   "music": "calm3.mp3",
+   "made_on": "2026-12-17",
+   "folder": "youtube/posts/20261217-1908A",
+   "published": false
   }
  ],
  "playbook": [
@@ -1283,8 +1354,8 @@
   "CONTENT: Craft concise points that directly deliver on the bold promise made in the title hook."
  ],
  "baseline": {
-  "reach": 3317.0,
-  "value": 0.949
+  "reach": 2372.0,
+  "value": 1.123
  },
  "last_report": "2026-12-13",
  "used_photos": [
@@ -1312,7 +1383,8 @@
   "usSwaEMQAzP_8",
   "us-zf6Y2mq0SQ",
   "us_-RYXBG7sdA",
-  "usrTgoXcqSM1U"
+  "usrTgoXcqSM1U",
+  "usRqO6kwm4tZY"
  ],
  "active_powers": [
   "reach",
