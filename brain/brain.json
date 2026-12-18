@@ -1876,17 +1876,60 @@
    "published": true,
    "buffer_id": "6b25406ad23ca1e3f1c33b57",
    "published_at": "2026-12-18T19:47:25.063703+05:30"
+  },
+  {
+   "id": "20261219-0005A",
+   "reel": "A",
+   "topic": "pakkavallu mimmalni chinna chupulu chustunnapudu silent ga valla mind ni ela control cheyyali",
+   "title": "ఎవడైనా చిన్నచూపు చూస్తే **మైండ్ కంట్రోల్** ఇలా!",
+   "points": [
+    "మాట్లాడేటప్పుడు **కళ్లలోకి నేరుగా చూస్తూ** ఒక్క మాట కూడా మాట్లాడకు.",
+    "వాళ్ళు ఏదైనా అంటుంటే **రెండు సెకన్లు మౌనంగా నవ్వి** ఊరుకో.",
+    "సమాధానం చెప్పకుండా **నిశ్శబ్దంగా వాళ్ళ వైపు** స్థిరంగా చూస్తూ ఉండు.",
+    "వాళ్ళ మాటలను పట్టించుకోకుండా **నీ పనులపైనే పూర్తిగా** దృష్టి పెట్టు.",
+    "కోపపడకుండా **నిదానంగా గంభీరమైన గొంతుతో** ఒక్క ముక్కలో తేల్చు.",
+    "వాళ్ళు పక్కన ఉన్నప్పుడు అసలు **ఎలాంటి రియాక్షన్ ఇవ్వకుండా** కూర్చो."
+   ],
+   "bridge": null,
+   "cta": null,
+   "caption": "ఎవరైనా నిన్ను తక్కువ చేసి మాట్లాడితే ఈ సైకాలజీ ట్రిక్ ట్రై చేయి, వాళ్ళే షాక్ అవుతారు.\n\nఈ సీక్రెట్ ట్రిక్ నచ్చితే వెంటనే సేవ్ చేసుకో, అలాగే నీ ఫ్రెండ్ కి షేర్ చేయి.\n\n#darkpsychology #telugureels #mindcontrol #selfrespect #status #nextversiontelugu",
+   "labels": {
+    "topic_category": "dark psychology and manipulation awareness (how people manipulate you and how to spot it)",
+    "title_style": "dark psychology: 'డార్క్ సైకాలజీ రహస్యాలు' / what she really means when she says X",
+    "n_points": 6,
+    "layout": "tag",
+    "pose": "pointing",
+    "char_style": "full",
+    "char_place": "middle-left",
+    "music_track": "WhatsApp Audio 2026-12-16 at 12.37.36 PM.mpeg",
+    "char_size": "medium",
+    "engage": "none"
+   },
+   "music": "WhatsApp Audio 2026-12-16 at 12.37.36 PM.mpeg",
+   "why": {
+    "why_topic": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_layout": "testing (new idea)",
+    "why_n": "testing (new idea)",
+    "why_track": "testing (new idea)",
+    "why_style": "your setting: mostly close-up",
+    "why_engage": "proven winner"
+   },
+   "made_on": "2026-12-19",
+   "folder": "posts/20261219-0005A",
+   "published": false
   }
  ],
  "playbook": [
-  "HOOK: Frame titles around severe corporate reality checks, hard truths, and invisible psychological triggers to capture massive reach and shares.",
-  "CONTENT: Focus core topics heavily on salary hard truths, corporate disillusionment, and hidden human behavior detection.",
+  "HOOK: Frame titles around intense corporate disillusionment, salary realities, and hidden human behavior detection to capture massive reach and shares.",
+  "CONTENT: Focus core topics on salary hard truths, corporate burnout, and psychological tricks that work on any person.",
   "CONTENT: Keep point structures hard-hitting, provocative, and emotionally charged for fast 5-second loop retention.",
   "CONTENT: Pair statements with a small or medium character placed middle-left or top-left for clean visual balance.",
   "SALES: Direct viewers to save or share in the caption on high-value psychological breakdowns to maximize algorithm score.",
   "AVOID: Avoid open-ended question titles ending in '...తప్సా?' or '...మొదలవుతుందా?' which tank share velocity.",
   "AVOID: Avoid large character sizes or bottom-right placements that block text clarity and drop viral power.",
-  "AVOID: Avoid generic motivational cliches and passive victimhood mindsets that fail to generate high engagement."
+  "AVOID: Avoid generic motivational cliches and passive victimhood mindsets that fail to generate high engagement.",
+  "CONTENT: Use clear layout structures like classic list or big-number formats with concise, punchy Telugu phrasing for rapid comprehension."
  ],
  "baseline": {
   "reach": 3607,
@@ -1919,10 +1962,10 @@
  "market_date": "2026-12-17",
  "layout_hint": [],
  "winner_formulas": [
-  "title = secret / hidden truth about corporate or people psychology + bold keyword; points = direct consequence on employee life or relationship sign",
-  "title = how to detect X without them knowing (తెలియకుండా X చదవడం ఎలా); points = step-by-step physical or psychological body language signs",
-  "title = harsh self-reliance callout; points = dismantling fake hopes, victimhood, and forcing aggressive personal accountability"
+  "title = secret or nobody tells you truth + corporate reality check; points = 5 direct consequence-driven statements about employment or self-reliance",
+  "title = secret ability: how to read or detect X without them knowing; points = 7 body-language or behavior-detection signs with bold keywords",
+  "title = N signs that someone is lying or likes you; points = 5 clear psychological or physical behavioral triggers"
  ],
- "insight": "Top-performing reels leverage hidden psychological truths, corporate disillusionment, and body-language signs with aggressive formatting. Avoid weak open-ended questions and passive victim mindsets that tank share velocity.",
- "learned_on": "2026-12-18"
+ "insight": "Reels succeed when they expose hidden corporate truths or psychological behavior patterns using high-impact, short-line points and a left-aligned character. Weak reels rely on passive questions, vague victim mindsets, or awkward layouts that destroy loop retention and shares.",
+ "learned_on": "2026-12-19"
 }
