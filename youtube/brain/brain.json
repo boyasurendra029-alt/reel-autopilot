@@ -1412,7 +1412,9 @@
    "music": "calm1.mp3",
    "made_on": "2026-12-18",
    "folder": "youtube/posts/20261218-1841A",
-   "published": false
+   "published": true,
+   "buffer_id": "6b2532393eb12fc3b6f49588",
+   "published_at": "2026-12-18T18:46:43.725403+05:30"
   }
  ],
  "playbook": [
