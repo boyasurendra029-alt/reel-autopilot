@@ -50,13 +50,14 @@
     "views": 12954.0,
     "reach": 12954.0
    },
-   "age_hours": 219,
+   "age_hours": 242,
    "powers": {
     "reach": 5,
-    "value": 0.48
+    "value": 0.71
    },
-   "viral_score": 3.262,
-   "hook_score": 2.741
+   "viral_score": 3.351,
+   "hook_score": 2.857,
+   "final": true
   },
   {
    "id": "20261209-1621A",
@@ -111,16 +112,16 @@
    "metrics": {
     "likes": 23.0,
     "comments": 0,
-    "views": 18677.0,
-    "reach": 18677.0
+    "views": 18681.0,
+    "reach": 18681.0
    },
-   "age_hours": 195,
+   "age_hours": 218,
    "powers": {
     "reach": 5,
-    "value": 1.1
+    "value": 1.63
    },
-   "viral_score": 3.499,
-   "hook_score": 3.048
+   "viral_score": 3.702,
+   "hook_score": 3.313
   },
   {
    "id": "20261209-1704A",
@@ -178,13 +179,13 @@
     "views": 5282.0,
     "reach": 5282.0
    },
-   "age_hours": 194,
+   "age_hours": 218,
    "powers": {
-    "reach": 2.23,
-    "value": 0.67
+    "reach": 2.28,
+    "value": 1.0
    },
-   "viral_score": 1.63,
-   "hook_score": 1.45
+   "viral_score": 1.788,
+   "hook_score": 1.64
   },
   {
    "id": "20261209-1708A",
@@ -239,16 +240,16 @@
    "metrics": {
     "likes": 18.0,
     "comments": 1.0,
-    "views": 8385.0,
-    "reach": 8385.0
+    "views": 8389.0,
+    "reach": 8389.0
    },
-   "age_hours": 194,
+   "age_hours": 218,
    "powers": {
-    "reach": 3.53,
-    "value": 1.91
+    "reach": 3.62,
+    "value": 2.83
    },
-   "viral_score": 2.91,
-   "hook_score": 2.723
+   "viral_score": 3.319,
+   "hook_score": 3.228
   },
   {
    "id": "20261209-1832A",
@@ -359,17 +360,17 @@
    "metrics": {
     "likes": 3.0,
     "comments": 0,
-    "views": 2372.0,
-    "reach": 2372.0
+    "views": 2381.0,
+    "reach": 2381.0
    },
-   "age_hours": 184,
+   "age_hours": 208,
    "video_id": "BSkVGe-2a8g",
    "powers": {
-    "reach": 1.0,
-    "value": 1.13
+    "reach": 1.03,
+    "value": 1.66
    },
-   "viral_score": 1.048,
-   "hook_score": 1.063
+   "viral_score": 1.273,
+   "hook_score": 1.346
   },
   {
    "id": "20261210-0856B",
@@ -431,7 +432,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 178,
+   "age_hours": 202,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -500,13 +501,13 @@
     "views": 4267.0,
     "reach": 4267.0
    },
-   "age_hours": 158,
+   "age_hours": 182,
    "powers": {
-    "reach": 1.8,
-    "value": 0.63
+    "reach": 1.84,
+    "value": 0.93
    },
-   "viral_score": 1.348,
-   "hook_score": 1.212
+   "viral_score": 1.491,
+   "hook_score": 1.385
   },
   {
    "id": "20261211-1022A",
@@ -565,16 +566,16 @@
    "metrics": {
     "likes": 63.0,
     "comments": 0,
-    "views": 48116.0,
-    "reach": 48116.0
+    "views": 48154.0,
+    "reach": 48154.0
    },
-   "age_hours": 153,
+   "age_hours": 176,
    "powers": {
     "reach": 5,
-    "value": 1.17
+    "value": 1.73
    },
-   "viral_score": 3.525,
-   "hook_score": 3.083
+   "viral_score": 3.741,
+   "hook_score": 3.364
   },
   {
    "id": "20261212-0520A",
@@ -639,12 +640,12 @@
     "views": 89.0,
     "reach": 89.0
    },
-   "age_hours": 134,
+   "age_hours": 157,
    "powers": {
     "reach": 0.04,
     "value": 0.0
    },
-   "viral_score": 0.023,
+   "viral_score": 0.024,
    "hook_score": 0.019
   },
   {
@@ -711,13 +712,13 @@
     "views": 2316.0,
     "reach": 2316.0
    },
-   "age_hours": 128,
+   "age_hours": 151,
    "powers": {
-    "reach": 0.98,
-    "value": 1.54
+    "reach": 1.0,
+    "value": 2.28
    },
-   "viral_score": 1.192,
-   "hook_score": 1.257
+   "viral_score": 1.493,
+   "hook_score": 1.64
   },
   {
    "id": "20261213-0406A",
@@ -787,7 +788,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 111,
+   "age_hours": 135,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -855,16 +856,16 @@
    "metrics": {
     "likes": 22.0,
     "comments": 0,
-    "views": 19585.0,
-    "reach": 19585.0
+    "views": 19610.0,
+    "reach": 19610.0
    },
-   "age_hours": 105,
+   "age_hours": 128,
    "powers": {
     "reach": 5,
-    "value": 1.0
+    "value": 1.48
    },
-   "viral_score": 3.462,
-   "hook_score": 3.0
+   "viral_score": 3.647,
+   "hook_score": 3.241
   },
   {
    "id": "20261214-0334A",
@@ -928,16 +929,16 @@
    "metrics": {
     "likes": 2.0,
     "comments": 0,
-    "views": 248.0,
-    "reach": 248.0
+    "views": 258.0,
+    "reach": 258.0
    },
-   "age_hours": 88,
+   "age_hours": 111,
    "powers": {
-    "reach": 0.1,
+    "reach": 0.11,
     "value": 5
    },
-   "viral_score": 1.987,
-   "hook_score": 2.552
+   "viral_score": 1.992,
+   "hook_score": 2.556
   },
   {
    "id": "20261214-0924B",
@@ -1002,7 +1003,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 82,
+   "age_hours": 105,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1072,16 +1073,16 @@
    "metrics": {
     "likes": 4.0,
     "comments": 0,
-    "views": 1962.0,
-    "reach": 1962.0
+    "views": 2026.0,
+    "reach": 2026.0
    },
-   "age_hours": 51,
+   "age_hours": 75,
    "powers": {
-    "reach": 0.83,
-    "value": 1.81
+    "reach": 0.87,
+    "value": 2.61
    },
-   "viral_score": 1.207,
-   "hook_score": 1.321
+   "viral_score": 1.541,
+   "hook_score": 1.741
   },
   {
    "id": "20261216-0802A",
@@ -1149,7 +1150,13 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 35
+   "age_hours": 59,
+   "powers": {
+    "reach": 0.0,
+    "value": 0.0
+   },
+   "viral_score": 0.0,
+   "hook_score": 0.0
   },
   {
    "id": "20261216-1133B",
@@ -1215,7 +1222,13 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 32
+   "age_hours": 55,
+   "powers": {
+    "reach": 0.0,
+    "value": 0.0
+   },
+   "viral_score": 0.0,
+   "hook_score": 0.0
   },
   {
    "id": "20261217-0248B",
@@ -1279,12 +1292,12 @@
    "published_at": "2026-12-17T02:58:34.695713+05:30",
    "video_id": "P4_8WuqRsEY",
    "metrics": {
-    "likes": 4.0,
+    "likes": 11.0,
     "comments": 0,
-    "views": 1920.0,
-    "reach": 1920.0
+    "views": 6878.0,
+    "reach": 6878.0
    },
-   "age_hours": 16
+   "age_hours": 40
   },
   {
    "id": "20261217-1908A",
@@ -1344,20 +1357,77 @@
    "published": true,
    "manual": true,
    "published_at": "2026-12-17T19:15:54.095986+05:30"
+  },
+  {
+   "id": "20261218-1841A",
+   "reel": "A",
+   "topic": "Love psychology facts telugu: Crush ni first time kalisinappudu valla kalloki chusi matladamante, picha fida ayye 4 body language secrets.",
+   "title": "క్రష్ ముందు ఈ **తప్పులు** అసలు చేయకండి!",
+   "points": [
+    "నేల వైపు చూస్తూ మాట్లాడితే కాన్ఫిడెన్స్ లేదనుకుంటారు.",
+    "కళ్లలోకి నాలుగు సెకన్లు చూసి చిన్న నవ్వు ఇవ్వండి.",
+    "ఫోన్ పదే పదే చూస్తే వాళ్లకి చిరాకు వస్తుంది.",
+    "వాళ్లు మాట్లాడుతున్నప్పుడు తల ఊపుతూ శ్రద్ధగా వినండి.",
+    "చేతులు కట్టుకోకుండా రిలాక్స్డ్‌గా నిలబడి మాట్లాడండి."
+   ],
+   "yt_title": "క్రష్‌తో మాట్లాడేటప్పుడు ఈ తప్పులు అస్సలు చేయకండి #shorts",
+   "description": "మొదటిసారి క్రష్‌తో మాట్లాడేటప్పుడు మీ బాడీ లాంగ్వేజ్ ఎంతో ముఖ్యం. చిన్న తప్పులు చేస్తే ఇంప్రెషన్ పూర్తిగా పోతుంది.\n\nఈ సీక్రెట్స్ నచ్చితే వీడియోని షేర్ చేసి, మన ఛానల్ ని సబ్‌స్క్రైబ్ చేసుకోండి!\n\n#shorts #telugu #Lovepsychologytelugu #crushbodylanguage #క్రష్ఇంప్రెషన్టిప్స్",
+   "tags": [
+    "Love psychology telugu",
+    "crush body language",
+    "క్రష్ ఇంప్రెషన్ టిప్స్",
+    "Telugu relationship tips",
+    "eye contact psychology",
+    "బాడీ లాంగ్వేజ్",
+    "Telugu shorts",
+    "nextversion telugu",
+    "dark psychology facts telugu",
+    "love psychology facts telugu",
+    "girls psychology facts telugu",
+    "sumantv psychology facts in telugu",
+    "telugu",
+    "telugu shorts",
+    "తెలుగు"
+   ],
+   "labels": {
+    "niche": "psychology",
+    "format": "problems_if",
+    "look": "torn_yellow",
+    "accent": "#D11A1A",
+    "title_style": "మీకు తెలుసా? comparison with numbers",
+    "photos": "1",
+    "hook_type": "truth",
+    "title_len": "medium (6-8 words)",
+    "has_number": "no",
+    "is_question": "no"
+   },
+   "why": {
+    "why_niche": "proven winner",
+    "why_title": "testing (new idea)",
+    "why_title_len": "proven winner",
+    "why_photos": "proven winner",
+    "why_format": "testing (new idea)",
+    "why_look": "proven winner"
+   },
+   "music": "calm1.mp3",
+   "made_on": "2026-12-18",
+   "folder": "youtube/posts/20261218-1841A",
+   "published": false
   }
  ],
  "playbook": [
-  "NICHE: Focus heavily on relationships, psychology, and belief-trait niches as they consistently outperform money growth topics.",
+  "NICHE: Focus heavily on psychology, relationships, and business ideas as they consistently outperform belief and money topics.",
   "CONTENT: Use exactly 1 photo per Short, as single-photo layouts massively outperform 2-photo setups.",
-  "CONTENT: Keep titles concise using medium (6-8 words) or short (3-4 words) lengths, strictly avoiding long (9-12 words) titles.",
-  "HOOK: Use truth or curiosity hook types and strictly avoid shock or question-based hooks.",
-  "AVOID: Avoid long titles exceeding 8 words and question-answer formats which consistently yield lower viewer engagement.",
-  "AVOID: Do not use dark or cluttered visual looks like torn_dark; stick to high-performing styles like torn or torn_yellow.",
+  "CONTENT: Keep titles concise using short (3-4 words) or medium (5-8 words) lengths, strictly avoiding long (9-12 words) titles.",
+  "HOOK: Use truth or curiosity hook types and strictly avoid shock hooks which lead to zero engagement.",
+  "AVOID: Avoid long titles exceeding 8 words and heavy dark visual themes like torn_dark.",
+  "CONTENT: Adopt high-performing title styles like nobody tells you, hard truth, and do these at age N / N signs.",
+  "AVOID: Do not use 2-photo setups since they pull down overall viewership and value scores.",
   "CONTENT: Craft concise points that directly deliver on the bold promise made in the title hook."
  ],
  "baseline": {
-  "reach": 2372.0,
-  "value": 1.123
+  "reach": 2316.0,
+  "value": 0.757
  },
  "last_report": "2026-12-13",
  "used_photos": [
@@ -1386,17 +1456,18 @@
   "us-zf6Y2mq0SQ",
   "us_-RYXBG7sdA",
   "usrTgoXcqSM1U",
-  "usRqO6kwm4tZY"
+  "usRqO6kwm4tZY",
+  "usvXnztAbJmxU"
  ],
  "active_powers": [
   "reach",
   "value"
  ],
  "winner_formulas": [
-  "Hard truth title (6-8 words) + 1 photo + 3 straightforward descriptive points on human relationships",
-  "Nobody tells you / N signs title style + 1 photo + truth hook targeting psychological triggers",
-  "Problem-if format + 1 photo + medium title length delivering belief or fortune insights"
+  "[Title: Short/Medium hook about human behavior or relationships] + [1 Photo layout] + [Truth or Curiosity Hook] + [3 Direct actionable points]",
+  "[Title: Hard truth or nobody tells you style] + [1 Photo layout] + [Bright torn or torn_yellow visual] + [3 Psychological points]",
+  "[Title: Problem or hidden signs revelation] + [1 Photo] + [Medium length 5-8 words] + [3 Straightforward advice points]"
  ],
- "insight": "Data shows that single-photo Shorts with medium lengths (6-8 words) focused on relationships and psychology achieve the highest viral scores. Conversely, long titles (9-12 words) and two-photo layouts completely tank viewer engagement and reach zero distribution.",
- "learned_on": "2026-12-17"
+ "insight": "Data shows that short-to-medium titles paired with a single photo and truth-based hooks drive the highest viral reach and value. Long titles, shock hooks, and 2-photo layouts severely tank viewer retention and should be entirely avoided.",
+ "learned_on": "2026-12-18"
 }
