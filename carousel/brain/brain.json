@@ -1126,18 +1126,18 @@
    "ig_code": "DgvGteeFNc4",
    "ig_url": "https://www.instagram.com/p/DgvGteeFNc4/",
    "metrics": {
-    "reach": 1398,
-    "views": 2976,
-    "likes": 24,
+    "reach": 1476,
+    "views": 3122,
+    "likes": 25,
     "comments": 0,
-    "shares": 25,
-    "saved": 38,
-    "follows": 2,
+    "shares": 27,
+    "saved": 40,
+    "follows": 4,
     "avg_watch_sec": 0,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 182,
+   "age_hours": 206,
    "reach_24h": 355,
    "powers": {
     "reach": 1.34,
@@ -1146,7 +1146,8 @@
     "follow": 2.3,
     "sales": 0.0
    },
-   "viral_score": 1.986
+   "viral_score": 1.986,
+   "final": true
   },
   {
    "id": "20261210-1122A",
@@ -1212,8 +1213,8 @@
    "ig_code": "Dgwcz2wEZjq",
    "ig_url": "https://www.instagram.com/p/Dgwcz2wEZjq/",
    "metrics": {
-    "reach": 534,
-    "views": 1382,
+    "reach": 552,
+    "views": 1426,
     "likes": 7,
     "comments": 0,
     "shares": 4,
@@ -1223,7 +1224,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 170,
+   "age_hours": 193,
    "reach_24h": 314,
    "powers": {
     "reach": 0.55,
@@ -1232,7 +1233,8 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.763
+   "viral_score": 0.763,
+   "final": true
   },
   {
    "id": "20261211-1314A",
@@ -1298,8 +1300,8 @@
    "ig_code": "DgzOWulEXEX",
    "ig_url": "https://www.instagram.com/p/DgzOWulEXEX/",
    "metrics": {
-    "reach": 500,
-    "views": 1327,
+    "reach": 516,
+    "views": 1362,
     "likes": 8,
     "comments": 0,
     "shares": 1,
@@ -1309,7 +1311,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 144,
+   "age_hours": 167,
    "reach_24h": 305,
    "powers": {
     "reach": 0.47,
@@ -1680,8 +1682,8 @@
    "ig_code": "Dg9_-1zkVIB",
    "ig_url": "https://www.instagram.com/p/Dg9_-1zkVIB/",
    "metrics": {
-    "reach": 551,
-    "views": 1303,
+    "reach": 623,
+    "views": 1487,
     "likes": 4,
     "comments": 0,
     "shares": 1,
@@ -1691,7 +1693,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 43,
+   "age_hours": 67,
    "reach_24h": 374
   }
  ],

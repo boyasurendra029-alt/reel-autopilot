@@ -735,18 +735,18 @@
    "ig_code": "DgvrNXshmEh",
    "ig_url": "https://www.instagram.com/reel/DgvrNXshmEh/",
    "metrics": {
-    "reach": 6891,
-    "views": 17415,
+    "reach": 6932,
+    "views": 17656,
     "likes": 205,
     "comments": 0,
-    "shares": 48,
-    "saved": 143,
+    "shares": 49,
+    "saved": 144,
     "follows": 0,
-    "avg_watch_sec": 11.65,
+    "avg_watch_sec": 11.61,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 177,
+   "age_hours": 200,
    "powers": {
     "reach": 2.03,
     "spread": 2.03,
@@ -754,7 +754,8 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.739
+   "viral_score": 1.739,
+   "final": true
   },
   {
    "id": "20261210-1023A",
@@ -795,18 +796,18 @@
    "ig_code": "DgwV2gThtRU",
    "ig_url": "https://www.instagram.com/reel/DgwV2gThtRU/",
    "metrics": {
-    "reach": 2130,
-    "views": 3890,
-    "likes": 13,
+    "reach": 2164,
+    "views": 3978,
+    "likes": 14,
     "comments": 0,
     "shares": 2,
-    "saved": 9,
+    "saved": 10,
     "follows": 0,
-    "avg_watch_sec": 6.34,
+    "avg_watch_sec": 6.32,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 171,
+   "age_hours": 194,
    "reach_24h": 1345,
    "powers": {
     "reach": 0.62,
@@ -815,7 +816,8 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.377
+   "viral_score": 0.377,
+   "final": true
   },
   {
    "id": "20261211-0558A",
@@ -856,18 +858,18 @@
    "ig_code": "DgycVAjB5-G",
    "ig_url": "https://www.instagram.com/reel/DgycVAjB5-G/",
    "metrics": {
-    "reach": 6949,
-    "views": 18079,
-    "likes": 121,
+    "reach": 7020,
+    "views": 18255,
+    "likes": 124,
     "comments": 4,
     "shares": 58,
-    "saved": 76,
+    "saved": 78,
     "follows": 0,
     "avg_watch_sec": 10.43,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 151,
+   "age_hours": 174,
    "reach_24h": 5252,
    "powers": {
     "reach": 2.03,
@@ -917,18 +919,18 @@
    "ig_code": "DgzIwh8KXIw",
    "ig_url": "https://www.instagram.com/reel/DgzIwh8KXIw/",
    "metrics": {
-    "reach": 1512,
-    "views": 2752,
+    "reach": 1554,
+    "views": 2831,
     "likes": 17,
     "comments": 0,
     "shares": 7,
-    "saved": 8,
+    "saved": 9,
     "follows": 0,
-    "avg_watch_sec": 5.54,
+    "avg_watch_sec": 5.6,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 145,
+   "age_hours": 168,
    "reach_24h": 996,
    "powers": {
     "reach": 0.44,
@@ -978,18 +980,18 @@
    "ig_code": "Dg1CslBhHED",
    "ig_url": "https://www.instagram.com/reel/Dg1CslBhHED/",
    "metrics": {
-    "reach": 3672,
-    "views": 7467,
-    "likes": 51,
+    "reach": 3720,
+    "views": 7578,
+    "likes": 52,
     "comments": 0,
     "shares": 13,
-    "saved": 32,
+    "saved": 33,
     "follows": 0,
-    "avg_watch_sec": 7.5,
+    "avg_watch_sec": 7.55,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 127,
+   "age_hours": 150,
    "reach_24h": 2950,
    "powers": {
     "reach": 1.08,
@@ -1039,18 +1041,18 @@
    "ig_code": "Dg1tYKBSmTM",
    "ig_url": "https://www.instagram.com/reel/Dg1tYKBSmTM/",
    "metrics": {
-    "reach": 1630,
-    "views": 3321,
+    "reach": 1698,
+    "views": 3435,
     "likes": 14,
     "comments": 0,
     "shares": 3,
     "saved": 14,
     "follows": 0,
-    "avg_watch_sec": 6.65,
+    "avg_watch_sec": 6.66,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 121,
+   "age_hours": 144,
    "reach_24h": 1044,
    "powers": {
     "reach": 0.46,
@@ -1100,18 +1102,18 @@
    "ig_code": "Dg3duKNhVJ9",
    "ig_url": "https://www.instagram.com/reel/Dg3duKNhVJ9/",
    "metrics": {
-    "reach": 4795,
-    "views": 11854,
-    "likes": 127,
+    "reach": 4957,
+    "views": 12105,
+    "likes": 130,
     "comments": 0,
     "shares": 17,
     "saved": 55,
     "follows": 0,
-    "avg_watch_sec": 10.56,
+    "avg_watch_sec": 10.53,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 104,
+   "age_hours": 128,
    "powers": {
     "reach": 1.41,
     "spread": 0.97,
@@ -1160,18 +1162,18 @@
    "ig_code": "Dg4IluzBYFL",
    "ig_url": "https://www.instagram.com/reel/Dg4IluzBYFL/",
    "metrics": {
-    "reach": 9454,
-    "views": 25909,
-    "likes": 208,
+    "reach": 9808,
+    "views": 26732,
+    "likes": 212,
     "comments": 1,
-    "shares": 216,
-    "saved": 113,
+    "shares": 219,
+    "saved": 116,
     "follows": 0,
-    "avg_watch_sec": 11.33,
+    "avg_watch_sec": 11.32,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 98,
+   "age_hours": 121,
    "reach_24h": 6413,
    "powers": {
     "reach": 2.54,
@@ -1221,18 +1223,18 @@
    "ig_code": "Dg6Ap6YsZOp",
    "ig_url": "https://www.instagram.com/reel/Dg6Ap6YsZOp/",
    "metrics": {
-    "reach": 3201,
-    "views": 7112,
+    "reach": 3264,
+    "views": 7225,
     "likes": 26,
     "comments": 0,
     "shares": 4,
     "saved": 12,
     "follows": 0,
-    "avg_watch_sec": 7.85,
+    "avg_watch_sec": 7.82,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 81,
+   "age_hours": 104,
    "powers": {
     "reach": 0.92,
     "spread": 0.28,
@@ -1319,18 +1321,18 @@
    "ig_code": "Dg9HSnLMzig",
    "ig_url": "https://www.instagram.com/reel/Dg9HSnLMzig/",
    "metrics": {
-    "reach": 2689,
-    "views": 6574,
-    "likes": 55,
+    "reach": 2835,
+    "views": 7007,
+    "likes": 58,
     "comments": 0,
     "shares": 3,
-    "saved": 17,
+    "saved": 18,
     "follows": 0,
-    "avg_watch_sec": 9.67,
+    "avg_watch_sec": 9.72,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 52,
+   "age_hours": 75,
    "reach_24h": 2319
   },
   {
@@ -1372,18 +1374,18 @@
    "ig_code": "Dg95CCdKQqR",
    "ig_url": "https://www.instagram.com/reel/Dg95CCdKQqR/",
    "metrics": {
-    "reach": 3455,
-    "views": 6773,
-    "likes": 37,
+    "reach": 3607,
+    "views": 7179,
+    "likes": 40,
     "comments": 0,
     "shares": 7,
     "saved": 13,
     "follows": 0,
-    "avg_watch_sec": 7.09,
+    "avg_watch_sec": 7.18,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 44,
+   "age_hours": 68,
    "reach_24h": 2774
   },
   {
@@ -1429,18 +1431,18 @@
    "ig_code": "Dg-EJjHhQoa",
    "ig_url": "https://www.instagram.com/reel/Dg-EJjHhQoa/",
    "metrics": {
-    "reach": 19657,
-    "views": 58469,
-    "likes": 203,
+    "reach": 20585,
+    "views": 60635,
+    "likes": 213,
     "comments": 0,
-    "shares": 65,
-    "saved": 155,
+    "shares": 66,
+    "saved": 164,
     "follows": 0,
-    "avg_watch_sec": 12.87,
+    "avg_watch_sec": 12.91,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 43,
+   "age_hours": 66,
    "reach_24h": 12859
   },
   {
@@ -1484,18 +1486,18 @@
    "ig_code": "Dg_mVltoPwv",
    "ig_url": "https://www.instagram.com/reel/Dg_mVltoPwv/",
    "metrics": {
-    "reach": 43397,
-    "views": 131163,
-    "likes": 347,
+    "reach": 45938,
+    "views": 138686,
+    "likes": 380,
     "comments": 2,
-    "shares": 127,
-    "saved": 208,
+    "shares": 141,
+    "saved": 225,
     "follows": 0,
-    "avg_watch_sec": 12.27,
+    "avg_watch_sec": 12.34,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 28,
+   "age_hours": 52,
    "reach_24h": 43397
   },
   {
@@ -1539,18 +1541,18 @@
    "ig_code": "DhAAvzEzxt3",
    "ig_url": "https://www.instagram.com/reel/DhAAvzEzxt3/",
    "metrics": {
-    "reach": 57577,
-    "views": 167582,
-    "likes": 333,
-    "comments": 1,
-    "shares": 66,
-    "saved": 276,
+    "reach": 61987,
+    "views": 179970,
+    "likes": 399,
+    "comments": 2,
+    "shares": 79,
+    "saved": 309,
     "follows": 0,
-    "avg_watch_sec": 14.18,
+    "avg_watch_sec": 14.32,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 25,
+   "age_hours": 48,
    "reach_24h": 57577
   },
   {
@@ -1598,18 +1600,18 @@
    "ig_code": "DhAD51ehPkZ",
    "ig_url": "https://www.instagram.com/reel/DhAD51ehPkZ/",
    "metrics": {
-    "reach": 5256,
-    "views": 13171,
-    "likes": 60,
+    "reach": 6181,
+    "views": 15229,
+    "likes": 73,
     "comments": 0,
-    "shares": 11,
-    "saved": 35,
+    "shares": 17,
+    "saved": 49,
     "follows": 0,
-    "avg_watch_sec": 11.39,
+    "avg_watch_sec": 11.64,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 24,
+   "age_hours": 47,
    "reach_24h": 5256
   },
   {
@@ -1657,18 +1659,18 @@
    "ig_code": "DhAMQBAp97g",
    "ig_url": "https://www.instagram.com/reel/DhAMQBAp97g/",
    "metrics": {
-    "reach": 8293,
-    "views": 19916,
-    "likes": 43,
+    "reach": 9220,
+    "views": 22715,
+    "likes": 51,
     "comments": 0,
-    "shares": 13,
-    "saved": 39,
+    "shares": 16,
+    "saved": 42,
     "follows": 0,
-    "avg_watch_sec": 9.61,
+    "avg_watch_sec": 9.73,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 23,
+   "age_hours": 46,
    "reach_24h": 8293
   },
   {
@@ -1718,18 +1720,19 @@
    "ig_code": "DhBO9YhCP27",
    "ig_url": "https://www.instagram.com/reel/DhBO9YhCP27/",
    "metrics": {
-    "reach": 1679,
-    "views": 5162,
-    "likes": 30,
+    "reach": 5457,
+    "views": 15598,
+    "likes": 77,
     "comments": 0,
-    "shares": 6,
-    "saved": 24,
+    "shares": 23,
+    "saved": 45,
     "follows": 0,
-    "avg_watch_sec": 13.45,
+    "avg_watch_sec": 12.98,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 13
+   "age_hours": 37,
+   "reach_24h": 5457
   },
   {
    "id": "20261217-0330A",
@@ -1776,18 +1779,19 @@
    "ig_code": "DhBo0FPhR6H",
    "ig_url": "https://www.instagram.com/reel/DhBo0FPhR6H/",
    "metrics": {
-    "reach": 1626,
-    "views": 4756,
-    "likes": 64,
-    "comments": 0,
-    "shares": 3,
-    "saved": 25,
+    "reach": 5169,
+    "views": 13516,
+    "likes": 176,
+    "comments": 1,
+    "shares": 27,
+    "saved": 75,
     "follows": 0,
-    "avg_watch_sec": 11.53,
+    "avg_watch_sec": 11.18,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 9
+   "age_hours": 33,
+   "reach_24h": 5169
   }
  ],
  "playbook": [
