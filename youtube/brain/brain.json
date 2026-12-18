@@ -1478,7 +1478,9 @@
    "music": "calm5.mp3",
    "made_on": "2026-12-18",
    "folder": "youtube/posts/20261218-2317B",
-   "published": false
+   "published": true,
+   "manual": true,
+   "published_at": "2026-12-18T23:28:43.224475+05:30"
   }
  ],
  "playbook": [
