@@ -444,13 +444,13 @@
    },
    "age_hours": 208,
    "powers": {
-    "reach": 0.87,
-    "spread": 0.63,
-    "value": 0.6,
+    "reach": 0.63,
+    "spread": 0.61,
+    "value": 0.53,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.569,
+   "viral_score": 0.478,
    "final": true
   },
   {
@@ -503,13 +503,13 @@
    },
    "age_hours": 201,
    "powers": {
-    "reach": 0.53,
-    "spread": 0.51,
-    "value": 0.49,
+    "reach": 0.39,
+    "spread": 0.49,
+    "value": 0.43,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.411,
+   "viral_score": 0.351,
    "final": true
   },
   {
@@ -564,13 +564,13 @@
    },
    "age_hours": 200,
    "powers": {
-    "reach": 1.37,
-    "spread": 1.32,
-    "value": 1.15,
+    "reach": 1.0,
+    "spread": 1.29,
+    "value": 1.0,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.037,
+   "viral_score": 0.886,
    "final": true
   },
   {
@@ -625,13 +625,13 @@
    },
    "age_hours": 204,
    "powers": {
-    "reach": 0.98,
-    "spread": 2.95,
-    "value": 2.01,
+    "reach": 0.72,
+    "spread": 2.87,
+    "value": 1.74,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.581,
+   "viral_score": 1.425,
    "final": true
   },
   {
@@ -687,13 +687,13 @@
    "age_hours": 199,
    "reach_24h": 1668,
    "powers": {
-    "reach": 0.63,
-    "spread": 0.72,
-    "value": 0.7,
+    "reach": 0.46,
+    "spread": 0.7,
+    "value": 0.6,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.544,
+   "viral_score": 0.469,
    "final": true
   },
   {
@@ -748,13 +748,13 @@
    },
    "age_hours": 200,
    "powers": {
-    "reach": 1.92,
-    "spread": 2.3,
-    "value": 3.27,
+    "reach": 1.41,
+    "spread": 2.24,
+    "value": 2.84,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.922,
+   "viral_score": 1.662,
    "final": true
   },
   {
@@ -810,13 +810,13 @@
    "age_hours": 194,
    "reach_24h": 1345,
    "powers": {
-    "reach": 0.6,
-    "spread": 0.3,
-    "value": 0.73,
+    "reach": 0.44,
+    "spread": 0.29,
+    "value": 0.63,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.416,
+   "viral_score": 0.346,
    "final": true
   },
   {
@@ -872,13 +872,13 @@
    "age_hours": 198,
    "reach_24h": 5252,
    "powers": {
-    "reach": 1.95,
-    "spread": 2.69,
-    "value": 1.75,
+    "reach": 1.44,
+    "spread": 2.59,
+    "value": 1.5,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.741,
+   "viral_score": 1.509,
    "final": true
   },
   {
@@ -934,13 +934,13 @@
    "age_hours": 192,
    "reach_24h": 996,
    "powers": {
-    "reach": 0.43,
-    "spread": 1.47,
-    "value": 0.91,
+    "reach": 0.32,
+    "spread": 1.39,
+    "value": 0.77,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.752
+   "viral_score": 0.669
   },
   {
    "id": "20261212-0611A",
@@ -995,13 +995,13 @@
    "age_hours": 174,
    "reach_24h": 2950,
    "powers": {
-    "reach": 1.03,
-    "spread": 1.14,
-    "value": 1.4,
+    "reach": 0.77,
+    "spread": 1.09,
+    "value": 1.19,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.93
+   "viral_score": 0.795
   },
   {
    "id": "20261212-1224A",
@@ -1056,13 +1056,13 @@
    "age_hours": 168,
    "reach_24h": 1044,
    "powers": {
-    "reach": 0.47,
-    "spread": 0.58,
-    "value": 1.3,
+    "reach": 0.36,
+    "spread": 0.54,
+    "value": 1.09,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.574
+   "viral_score": 0.489
   },
   {
    "id": "20261213-0446A",
@@ -1116,13 +1116,13 @@
    },
    "age_hours": 151,
    "powers": {
-    "reach": 1.37,
+    "reach": 1.03,
     "spread": 1.12,
-    "value": 1.75,
+    "value": 1.56,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.097
+   "viral_score": 0.958
   },
   {
    "id": "20261213-1100A",
@@ -1177,13 +1177,13 @@
    "age_hours": 145,
    "reach_24h": 6413,
    "powers": {
-    "reach": 2.72,
+    "reach": 2.07,
     "spread": 5,
-    "value": 1.86,
+    "value": 1.59,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 2.688
+   "viral_score": 2.437
   },
   {
    "id": "20261214-0429A",
@@ -1237,13 +1237,13 @@
    },
    "age_hours": 128,
    "powers": {
-    "reach": 0.9,
-    "spread": 0.4,
-    "value": 0.58,
+    "reach": 0.68,
+    "spread": 0.38,
+    "value": 0.49,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.507
+   "viral_score": 0.416
   },
   {
    "id": "20261214-1017A",
@@ -1336,13 +1336,13 @@
    "age_hours": 99,
    "reach_24h": 2319,
    "powers": {
-    "reach": 0.79,
-    "spread": 0.34,
-    "value": 1.0,
+    "reach": 0.61,
+    "spread": 0.73,
+    "value": 0.82,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.539
+   "viral_score": 0.567
   },
   {
    "id": "20261215-1640A",
@@ -1397,13 +1397,13 @@
    "age_hours": 92,
    "reach_24h": 2774,
    "powers": {
-    "reach": 1.0,
-    "spread": 0.63,
-    "value": 0.57,
+    "reach": 0.79,
+    "spread": 0.57,
+    "value": 0.49,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.603
+   "viral_score": 0.507
   },
   {
    "id": "20261215-1813A",
@@ -1462,13 +1462,13 @@
    "age_hours": 90,
    "reach_24h": 12859,
    "powers": {
-    "reach": 5,
-    "spread": 1.04,
-    "value": 1.25,
+    "reach": 4.31,
+    "spread": 1.0,
+    "value": 1.08,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 2.064
+   "viral_score": 1.809
   },
   {
    "id": "20261216-0835A",
@@ -1526,12 +1526,12 @@
    "reach_24h": 43397,
    "powers": {
     "reach": 5,
-    "spread": 1.0,
-    "value": 0.77,
+    "spread": 1.04,
+    "value": 0.67,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.954
+   "viral_score": 1.948
   },
   {
    "id": "20261216-1226A",
@@ -1589,12 +1589,12 @@
    "reach_24h": 57577,
    "powers": {
     "reach": 5,
-    "spread": 0.42,
-    "value": 0.79,
+    "spread": 0.41,
+    "value": 0.7,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.782
+   "viral_score": 1.763
   },
   {
    "id": "20261216-1253A",
@@ -1653,7 +1653,15 @@
     "source": "buffer"
    },
    "age_hours": 71,
-   "reach_24h": 5256
+   "reach_24h": 5256,
+   "powers": {
+    "reach": 1.37,
+    "spread": 0.8,
+    "value": 1.03,
+    "follow": 0.0,
+    "sales": 0.0
+   },
+   "viral_score": 0.857
   },
   {
    "id": "20261216-1406A",
@@ -1712,7 +1720,15 @@
     "source": "buffer"
    },
    "age_hours": 70,
-   "reach_24h": 8293
+   "reach_24h": 8293,
+   "powers": {
+    "reach": 2.07,
+    "spread": 0.56,
+    "value": 0.63,
+    "follow": 0.0,
+    "sales": 0.0
+   },
+   "viral_score": 0.915
   },
   {
    "id": "20261216-2343A",
@@ -1773,7 +1789,15 @@
     "source": "buffer"
    },
    "age_hours": 60,
-   "reach_24h": 5457
+   "reach_24h": 5457,
+   "powers": {
+    "reach": 1.42,
+    "spread": 1.09,
+    "value": 1.23,
+    "follow": 0.0,
+    "sales": 0.0
+   },
+   "viral_score": 0.998
   },
   {
    "id": "20261217-0330A",
@@ -1832,7 +1856,15 @@
     "source": "buffer"
    },
    "age_hours": 57,
-   "reach_24h": 5169
+   "reach_24h": 5169,
+   "powers": {
+    "reach": 1.32,
+    "spread": 1.61,
+    "value": 1.98,
+    "follow": 0.0,
+    "sales": 0.0
+   },
+   "viral_score": 1.275
   },
   {
    "id": "20261218-1943A",
@@ -1951,6 +1983,47 @@
     "source": "buffer"
    },
    "age_hours": 12
+  },
+  {
+   "id": "20261219-1856A",
+   "reel": "A",
+   "topic": "evaraina abaddam cheptunte vaalla kallu and hand movements chusi ela kanipedtharo telusa",
+   "title": "అబద్ధాలు చెప్పేవారు బయటపడే **5 శరీర సంకేతాలు**",
+   "points": [
+    "మాట్లాడేటప్పుడు వాళ్ళ **శ్వాస వేగం** ఒక్కసారిగా మారిపోతుంది.",
+    "నిజం దాచడానికి వెంటనే కాళ్ళను **తలుపు వైపు** మళ్లిస్తారు.",
+    "అడిగిన వెంటనే సమాధానం చెప్పకుండా వేళ్ళతో **గోర్లను గీరుకుంటారు**.",
+    "పెద్ద ప్రశ్న ఎదురైనప్పుడు పెదవులను **గట్టిగా బిగించి** పట్టుకుంటారు.",
+    "కళ్లలోకి చూడకుండా చేతితో మెడను **వెనక్కి రుద్దుకుంటారు**."
+   ],
+   "bridge": null,
+   "cta": null,
+   "caption": "ఎవరైనా నీ ముందు అబద్ధం ఆడుతుంటే ఈ చిన్న బాడీ లాంగ్వేజ్ సైన్స్ ద్వారా ఈజీగా పట్టుకోవచ్చు. ఈ సైకాలజీ ట్రిక్ ని మర్చిపోకుండా ఇప్పుడే సేవ్ చేసుకోండి.\n\n➕ రోజుకో 'నెక్స్ట్ వెర్షన్' కోసం @nextversion_telugu ని ఫాలో అవ్వండి.\n\n#bodylanguagetricks #psychologyfacts #telugufacts #mindreadingskills #statusmindset #nextversiontelugu",
+   "labels": {
+    "topic_category": "signs of attraction and liking (signs she likes you, signs you look attractive, what her behaviour means)",
+    "title_style": "N hard truths (కఠినమైన నిజాలు) nobody tells you",
+    "n_points": 5,
+    "layout": "poster",
+    "pose": "explaining",
+    "char_style": "closeup",
+    "char_place": "top-left",
+    "music_track": "WhatsApp Audio 2026-12-16 at 12.37.37 PM.mpeg",
+    "char_size": "small",
+    "engage": "follow"
+   },
+   "music": "WhatsApp Audio 2026-12-16 at 12.37.37 PM.mpeg",
+   "why": {
+    "why_topic": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_layout": "testing (new idea)",
+    "why_n": "proven winner",
+    "why_track": "testing (new idea)",
+    "why_style": "your setting: mostly close-up",
+    "why_engage": "testing (new idea)"
+   },
+   "made_on": "2026-12-19",
+   "folder": "posts/20261219-1856A",
+   "published": false
   }
  ],
  "playbook": [
@@ -1965,9 +2038,9 @@
   "CONTENT: Use clear layout structures like classic list or big-number formats with concise, punchy Telugu phrasing for rapid comprehension."
  ],
  "baseline": {
-  "reach": 3607,
-  "spread": 3.069,
-  "value": 6.349,
+  "reach": 4924,
+  "spread": 3.156,
+  "value": 7.311,
   "follow": 0.0
  },
  "last_report": "2026-12-13",
