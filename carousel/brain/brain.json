@@ -1311,7 +1311,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 191,
+   "age_hours": 215,
    "reach_24h": 305,
    "powers": {
     "reach": 0.47,
@@ -1320,7 +1320,8 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.433
+   "viral_score": 0.433,
+   "final": true
   },
   {
    "id": "20261212-1317A",
@@ -1693,7 +1694,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 91,
+   "age_hours": 115,
    "reach_24h": 374
   }
  ],
