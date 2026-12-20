@@ -366,14 +366,15 @@
     "views": 2388.0,
     "reach": 2388.0
    },
-   "age_hours": 236,
+   "age_hours": 255,
    "video_id": "BSkVGe-2a8g",
    "powers": {
     "reach": 1.01,
     "value": 1.41
    },
    "viral_score": 1.165,
-   "hook_score": 1.21
+   "hook_score": 1.21,
+   "final": true
   },
   {
    "id": "20261210-0856B",
@@ -435,13 +436,14 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 230,
+   "age_hours": 249,
    "powers": {
     "reach": 0.0,
     "value": 0.0
    },
    "viral_score": 0.0,
-   "hook_score": 0.0
+   "hook_score": 0.0,
+   "final": true
   },
   {
    "id": "20261211-0449A",
@@ -504,7 +506,7 @@
     "views": 4275.0,
     "reach": 4275.0
    },
-   "age_hours": 210,
+   "age_hours": 229,
    "powers": {
     "reach": 1.82,
     "value": 0.79
@@ -572,7 +574,7 @@
     "views": 48175.0,
     "reach": 48175.0
    },
-   "age_hours": 204,
+   "age_hours": 224,
    "powers": {
     "reach": 5,
     "value": 1.46
@@ -643,7 +645,7 @@
     "views": 89.0,
     "reach": 89.0
    },
-   "age_hours": 185,
+   "age_hours": 205,
    "powers": {
     "reach": 0.04,
     "value": 0.0
@@ -715,7 +717,7 @@
     "views": 2319.0,
     "reach": 2319.0
    },
-   "age_hours": 179,
+   "age_hours": 199,
    "powers": {
     "reach": 0.99,
     "value": 1.93
@@ -791,7 +793,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 163,
+   "age_hours": 182,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -862,7 +864,7 @@
     "views": 19615.0,
     "reach": 19615.0
    },
-   "age_hours": 156,
+   "age_hours": 176,
    "powers": {
     "reach": 5,
     "value": 1.25
@@ -935,7 +937,7 @@
     "views": 266.0,
     "reach": 266.0
    },
-   "age_hours": 139,
+   "age_hours": 159,
    "powers": {
     "reach": 0.11,
     "value": 5
@@ -1006,7 +1008,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 133,
+   "age_hours": 153,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1079,7 +1081,7 @@
     "views": 2060.0,
     "reach": 2060.0
    },
-   "age_hours": 103,
+   "age_hours": 123,
    "powers": {
     "reach": 0.88,
     "value": 2.17
@@ -1153,7 +1155,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 87,
+   "age_hours": 106,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1225,7 +1227,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 83,
+   "age_hours": 103,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1300,7 +1302,7 @@
     "views": 13586.0,
     "reach": 13586.0
    },
-   "age_hours": 68,
+   "age_hours": 87,
    "powers": {
     "reach": 5,
     "value": 1.15
@@ -1431,7 +1433,7 @@
     "views": 1718.0,
     "reach": 1718.0
    },
-   "age_hours": 28
+   "age_hours": 47
   },
   {
    "id": "20261218-2317B",
@@ -1560,7 +1562,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 4
+   "age_hours": 24
   },
   {
    "id": "20261219-2243B",
@@ -1617,23 +1619,89 @@
    "folder": "youtube/posts/20261219-2243B",
    "published": true,
    "buffer_id": "6b26bc24ba690c34a1e94f32",
-   "published_at": "2026-12-19T22:47:26.366141+05:30"
+   "published_at": "2026-12-19T22:47:26.366141+05:30",
+   "video_id": "ZJdrB4gvNdM",
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "reach": 0
+   },
+   "age_hours": 19
+  },
+  {
+   "id": "20261220-1815A",
+   "reel": "A",
+   "topic": "Intlo peddalu cheppe mata: Ratri putta tinte lakshmi dooram avutundi antaru, enduko telusa? 4 scientific & traditional reasons: 1. Health ki daridram, 2. Money waste avvadam, 3. Negative energy attract avvadam, 4. Peace pothundi.",
+   "title": "పెద్దల మాట వెనుక దాగున్న అసలు **నిజం**!",
+   "points": [
+    "పెద్దలు చెప్పే ఈ మాట వెనుక పెద్ద ఆరోగ్య రహస్యమే ఉంది",
+    "రాత్రి పూట జీర్ణశక్తి మందగించి శరీరంలో కొవ్వు పెరుగుతుంది",
+    "ఆహారం వృధా చేయడం వల్ల మన ఇంట్లో డబ్బు నిలవదని నమ్ముతారు",
+    "సమయానికి తినకపోతే శరీరంలో నెగటివ్ ఎనర్జీ పెరుగుతుంది",
+    "రాత్రి పూట ఎక్కువ తింటే నిద్రలేమి సమస్యలు వస్తాయి",
+    "ఈ అలవాటు మార్చుకుంటే ఇంట్లో ప్రశాంతత లభిస్తుంది"
+   ],
+   "yt_title": "రాత్రి పూట తింటే లక్ష్మీదేవి దూరమవుతుందా? #shorts",
+   "description": "రాత్రి పూట తినడం వల్ల కలిగే నష్టాలు మరియు పెద్దల నమ్మకాల గురించి ఈ వీడియోలో చూద్దాం. ఈ వీడియో నచ్చితే లైక్ చేసి షేర్ చేయండి.\n\nమరిన్ని ఆసక్తికరమైన విషయాల కోసం మన ఛానల్ ని సబ్స్క్రైబ్ చేసుకోండి.\n\n#shorts #telugu #telugushorts #believers #healthtipstelugu",
+   "tags": [
+    "telugu shorts",
+    "believers",
+    "health tips telugu",
+    "night eating habits",
+    "vastu tips telugu",
+    "traditional beliefs",
+    "nextversion telugu",
+    "telugu podcast",
+    "telugu one originals",
+    "think telugu podcast",
+    "telugu channel",
+    "telugu",
+    "తెలుగు"
+   ],
+   "labels": {
+    "niche": "beliefs_traits",
+    "format": "signs_beliefs",
+    "look": "torn",
+    "accent": "#2E7D32",
+    "title_style": "problems after / if you...",
+    "photos": "1",
+    "hook_type": "truth",
+    "title_len": "medium (6-8 words)",
+    "has_number": "no",
+    "is_question": "no"
+   },
+   "why": {
+    "why_niche": "testing (new idea)",
+    "why_title": "proven winner",
+    "why_title_len": "proven winner",
+    "why_photos": "proven winner",
+    "why_format": "testing (new idea)",
+    "why_look": "testing (new idea)"
+   },
+   "music": "calm4.mp3",
+   "made_on": "2026-12-20",
+   "folder": "youtube/posts/20261220-1815A",
+   "published": false
   }
  ],
  "playbook": [
-  "HOOK: Lead strictly with truth or curiosity hooks, completely avoiding shock hooks which result in zero engagement.",
+  "HOOK: Lead strictly with truth or curiosity hooks, completely avoiding shock hooks which kill performance.",
   "CONTENT: Use exactly 1 photo per Short, as single-photo layouts vastly outperform 2-photo setups.",
   "CONTENT: Keep title lengths concise between 3 to 8 words and strictly avoid long titles exceeding 8 words.",
-  "NICHE: Focus content heavily on psychology and beliefs_traits niches which consistently drive the highest viewer retention.",
+  "NICHE: Focus content heavily on psychology and beliefs_traits niches which consistently drive strong viewer retention.",
   "CONTENT: Adopt high-performing title styles like nobody tells you, hard truth, and do these at age N / N signs.",
   "AVOID: Avoid heavy dark visual themes like torn_dark and complex 2-photo arrangements that depress reach scores.",
-  "CONTENT: Craft actionable, direct points that immediately deliver on the bold promise made in the title hook."
+  "CONTENT: Craft actionable, direct points that immediately deliver on the bold promise made in the title hook.",
+  "CONTENT: Avoid using numbers in titles when possible, as non-numbered titles show significantly higher average power.",
+  "HOOK: Utilize natural truth-based phrasing instead of clickbait numbers or forced questions in the hook type.",
+  "AVOID: Do not write long titles exceeding 8 words, as they completely fail to capture viewer attention."
  ],
  "baseline": {
   "reach": 2353.5,
   "value": 0.894
  },
- "last_report": "2026-12-13",
+ "last_report": "2026-12-20",
  "used_photos": [
   "usNoeq3LzHPRI",
   "us43SxbLawFig",
@@ -1665,17 +1733,18 @@
   "us_pvrWLmPdjg",
   "usGbNGmQaL1RY",
   "usRDFnpTprLw8",
-  "usd6FMypfF70k"
+  "usd6FMypfF70k",
+  "uslvaZJDGRJ5c"
  ],
  "active_powers": [
   "reach",
   "value"
  ],
  "winner_formulas": [
-  "Title with hard truth style + 1 photo + medium length (6-8 words) + truth hook",
-  "Title style nobody tells you + 1 photo + short length (3-4 words) + truth hook",
-  "Problems/signs format + 1 photo + torn or torn_yellow look + medium length title"
+  "Title (3-8 words, Hard Truth/Nobody Tells You style) + 1 Photo + 3 Direct Actionable Points in Psychology or Beliefs Niche",
+  "Title with Curiosity/Truth Hook + 1 Photo (Torn or Torn Yellow style) + Bullet Points addressing daily life or traits",
+  "Short direct title without numbers + 1 Photo + Clear value-driven list of 3 behavioral observations"
  ],
- "insight": "Analysis of recent Telugu YouTube Shorts proves that single-photo layouts combined with concise, truth-driven titles under 8 words generate the highest reach and viewer engagement. Conversely, long titles over 9 words, heavy dark visual themes, and 2-photo setups consistently cause total performance failure.",
- "learned_on": "2026-12-19"
+ "insight": "Data shows that single-photo layouts, concise titles under 8 words, and truth-based psychology or belief niches are the primary drivers of massive reach. Conversely, long titles, heavy dark visuals, and shock hooks completely fail to generate engagement.",
+ "learned_on": "2026-12-20"
 }
