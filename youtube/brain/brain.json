@@ -53,10 +53,10 @@
    "age_hours": 242,
    "powers": {
     "reach": 5,
-    "value": 0.6
+    "value": 0.71
    },
-   "viral_score": 3.309,
-   "hook_score": 2.802,
+   "viral_score": 3.351,
+   "hook_score": 2.857,
    "final": true
   },
   {
@@ -118,10 +118,10 @@
    "age_hours": 242,
    "powers": {
     "reach": 5,
-    "value": 1.38
+    "value": 1.63
    },
-   "viral_score": 3.607,
-   "hook_score": 3.189,
+   "viral_score": 3.702,
+   "hook_score": 3.313,
    "final": true
   },
   {
@@ -182,11 +182,11 @@
    },
    "age_hours": 241,
    "powers": {
-    "reach": 2.24,
-    "value": 0.85
+    "reach": 2.21,
+    "value": 1.0
    },
-   "viral_score": 1.707,
-   "hook_score": 1.546,
+   "viral_score": 1.746,
+   "hook_score": 1.606,
    "final": true
   },
   {
@@ -247,11 +247,11 @@
    },
    "age_hours": 241,
    "powers": {
-    "reach": 3.57,
-    "value": 2.4
+    "reach": 3.51,
+    "value": 2.83
    },
-   "viral_score": 3.117,
-   "hook_score": 2.983,
+   "viral_score": 3.252,
+   "hook_score": 3.173,
    "final": true
   },
   {
@@ -369,11 +369,11 @@
    "age_hours": 255,
    "video_id": "BSkVGe-2a8g",
    "powers": {
-    "reach": 1.01,
-    "value": 1.41
+    "reach": 1.0,
+    "value": 1.66
    },
-   "viral_score": 1.165,
-   "hook_score": 1.21,
+   "viral_score": 1.253,
+   "hook_score": 1.329,
    "final": true
   },
   {
@@ -503,16 +503,16 @@
    "metrics": {
     "likes": 3.0,
     "comments": 0,
-    "views": 4275.0,
-    "reach": 4275.0
+    "views": 4280.0,
+    "reach": 4280.0
    },
-   "age_hours": 229,
+   "age_hours": 234,
    "powers": {
-    "reach": 1.82,
-    "value": 0.79
+    "reach": 1.79,
+    "value": 0.93
    },
-   "viral_score": 1.42,
-   "hook_score": 1.301
+   "viral_score": 1.459,
+   "hook_score": 1.359
   },
   {
    "id": "20261211-1022A",
@@ -571,16 +571,16 @@
    "metrics": {
     "likes": 63.0,
     "comments": 0,
-    "views": 48175.0,
-    "reach": 48175.0
+    "views": 48189.0,
+    "reach": 48189.0
    },
-   "age_hours": 224,
+   "age_hours": 229,
    "powers": {
     "reach": 5,
-    "value": 1.46
+    "value": 1.73
    },
-   "viral_score": 3.64,
-   "hook_score": 3.231
+   "viral_score": 3.741,
+   "hook_score": 3.363
   },
   {
    "id": "20261212-0520A",
@@ -642,10 +642,10 @@
    "metrics": {
     "likes": 0,
     "comments": 0,
-    "views": 89.0,
-    "reach": 89.0
+    "views": 91.0,
+    "reach": 91.0
    },
-   "age_hours": 205,
+   "age_hours": 210,
    "powers": {
     "reach": 0.04,
     "value": 0.0
@@ -714,16 +714,16 @@
    "metrics": {
     "likes": 4.0,
     "comments": 0,
-    "views": 2319.0,
-    "reach": 2319.0
+    "views": 2322.0,
+    "reach": 2322.0
    },
-   "age_hours": 199,
+   "age_hours": 203,
    "powers": {
-    "reach": 0.99,
-    "value": 1.93
+    "reach": 0.97,
+    "value": 2.27
    },
-   "viral_score": 1.349,
-   "hook_score": 1.457
+   "viral_score": 1.473,
+   "hook_score": 1.624
   },
   {
    "id": "20261213-0406A",
@@ -793,7 +793,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 182,
+   "age_hours": 187,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -861,16 +861,16 @@
    "metrics": {
     "likes": 22.0,
     "comments": 0,
-    "views": 19615.0,
-    "reach": 19615.0
+    "views": 19646.0,
+    "reach": 19646.0
    },
-   "age_hours": 176,
+   "age_hours": 181,
    "powers": {
     "reach": 5,
-    "value": 1.25
+    "value": 1.48
    },
-   "viral_score": 3.56,
-   "hook_score": 3.127
+   "viral_score": 3.646,
+   "hook_score": 3.239
   },
   {
    "id": "20261214-0334A",
@@ -934,10 +934,10 @@
    "metrics": {
     "likes": 2.0,
     "comments": 0,
-    "views": 266.0,
-    "reach": 266.0
+    "views": 271.0,
+    "reach": 271.0
    },
-   "age_hours": 159,
+   "age_hours": 163,
    "powers": {
     "reach": 0.11,
     "value": 5
@@ -1008,7 +1008,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 153,
+   "age_hours": 157,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1078,16 +1078,16 @@
    "metrics": {
     "likes": 4.0,
     "comments": 0,
-    "views": 2060.0,
-    "reach": 2060.0
+    "views": 2078.0,
+    "reach": 2078.0
    },
-   "age_hours": 123,
+   "age_hours": 127,
    "powers": {
-    "reach": 0.88,
-    "value": 2.17
+    "reach": 0.87,
+    "value": 2.54
    },
-   "viral_score": 1.374,
-   "hook_score": 1.524
+   "viral_score": 1.513,
+   "hook_score": 1.706
   },
   {
    "id": "20261216-0802A",
@@ -1155,7 +1155,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 106,
+   "age_hours": 111,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1227,7 +1227,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 103,
+   "age_hours": 107,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1297,18 +1297,18 @@
    "published_at": "2026-12-17T02:58:34.695713+05:30",
    "video_id": "P4_8WuqRsEY",
    "metrics": {
-    "likes": 14.0,
+    "likes": 13.0,
     "comments": 0,
-    "views": 13586.0,
-    "reach": 13586.0
+    "views": 13822.0,
+    "reach": 13822.0
    },
-   "age_hours": 87,
+   "age_hours": 92,
    "powers": {
     "reach": 5,
-    "value": 1.15
+    "value": 1.24
    },
-   "viral_score": 3.52,
-   "hook_score": 3.076
+   "viral_score": 3.555,
+   "hook_score": 3.121
   },
   {
    "id": "20261217-1908A",
@@ -1428,12 +1428,18 @@
    "published_at": "2026-12-18T18:46:43.725403+05:30",
    "video_id": "_QzQmuzDxTE",
    "metrics": {
-    "likes": 1.0,
+    "likes": 4.0,
     "comments": 0,
-    "views": 1718.0,
-    "reach": 1718.0
+    "views": 8709.0,
+    "reach": 8709.0
    },
-   "age_hours": 47
+   "age_hours": 52,
+   "powers": {
+    "reach": 3.65,
+    "value": 0.61
+   },
+   "viral_score": 2.478,
+   "hook_score": 2.127
   },
   {
    "id": "20261218-2317B",
@@ -1562,7 +1568,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 24
+   "age_hours": 29
   },
   {
    "id": "20261219-2243B",
@@ -1622,12 +1628,12 @@
    "published_at": "2026-12-19T22:47:26.366141+05:30",
    "video_id": "ZJdrB4gvNdM",
    "metrics": {
-    "likes": 0,
+    "likes": 1.0,
     "comments": 0,
-    "views": 0,
-    "reach": 0
+    "views": 117.0,
+    "reach": 117.0
    },
-   "age_hours": 19
+   "age_hours": 24
   },
   {
    "id": "20261220-1815A",
@@ -1686,7 +1692,72 @@
    "buffer_id": "6b27ce1b425e7504c4a5bc81",
    "published_at": "2026-12-20T18:16:26.200215+05:30",
    "buffer_error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-   "manual": true
+   "manual": true,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "reach": 0
+   },
+   "age_hours": 5
+  },
+  {
+   "id": "20261220-2257B",
+   "reel": "B",
+   "topic": "Intlo chepala tank east side pedithe wealth perugutundi antaru, vastu telugu lo 4 rules.",
+   "title": "ఇంట్లో ఈ దిశలో **చేపల ట్యాంక్** పెట్టండి",
+   "points": [
+    "తూర్పు లేదా ఈశాన్య మూలన ట్యాంక్ అమర్చాలి",
+    "ఇంటి ప్రధాన హాల్ లో ఇది ఉంచడం మంచిది",
+    "చేపలు చురుగ్గా తిరుగుతూ ఉండాలి",
+    "ఎప్పుడూ ఆక్సిజన్ పంప్ పనిచేసేలా చూడాలి",
+    "వస్తువుల అమరిక సానుకూలత ఇస్తుంది అంటారు",
+    "ఆఫీస్ డెస్క్ పై చిన్న ట్యాంక్ కూడా మంచిదే",
+    "కుటుంబంలో గొడవలు తగ్గుతాయని నమ్ముతారు",
+    "ఈ నమ్మకం తరతరాలుగా వస్తున్నది",
+    "ఈ చిన్న మార్పు మీ ఇంట్లో ప్రయత్నించి చూడండి"
+   ],
+   "yt_title": "ఇంట్లో వాస్తు ప్రకారం చేపల ట్యాంక్ రూల్స్ #shorts",
+   "description": "ఇంట్లో చేపల ట్యాంక్ ఉంచేటప్పుడు పాటించాల్సిన ముఖ్యమైన పద్ధతులు. ఈ వీడియో నచ్చితే లైక్ చేసి షేర్ చేయండి.\n\n#shorts #telugu #vastutipsintelugu #fishaquariumvastu #vasturulestelugu",
+   "tags": [
+    "vastu tips in telugu",
+    "fish aquarium vastu",
+    "vastu rules telugu",
+    "home vastu",
+    "vastu secrets",
+    "vaastu",
+    "telugu podcast",
+    "telugu one originals",
+    "think telugu podcast",
+    "telugu channel",
+    "telugu",
+    "telugu shorts",
+    "తెలుగు"
+   ],
+   "labels": {
+    "niche": "beliefs_traits",
+    "format": "signs_beliefs",
+    "look": "torn_big",
+    "accent": "#1565C0",
+    "title_style": "do these at age N / N signs / N mistakes",
+    "photos": "1",
+    "hook_type": "truth",
+    "title_len": "medium (6-8 words)",
+    "has_number": "no",
+    "is_question": "no"
+   },
+   "why": {
+    "why_niche": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_title_len": "proven winner",
+    "why_photos": "proven winner",
+    "why_format": "testing (new idea)",
+    "why_look": "testing (new idea)"
+   },
+   "music": "calm2.mp3",
+   "made_on": "2026-12-20",
+   "folder": "youtube/posts/20261220-2257B",
+   "published": false
   }
  ],
  "playbook": [
@@ -1702,8 +1773,8 @@
   "AVOID: Do not write long titles exceeding 8 words, as they completely fail to capture viewer attention."
  ],
  "baseline": {
-  "reach": 2353.5,
-  "value": 0.894
+  "reach": 2388.0,
+  "value": 0.757
  },
  "last_report": "2026-12-20",
  "used_photos": [
@@ -1738,7 +1809,8 @@
   "usGbNGmQaL1RY",
   "usRDFnpTprLw8",
   "usd6FMypfF70k",
-  "uslvaZJDGRJ5c"
+  "uslvaZJDGRJ5c",
+  "usYeJcgp3cgws"
  ],
  "active_powers": [
   "reach",
