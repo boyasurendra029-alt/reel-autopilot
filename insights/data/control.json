@@ -1,8 +1,12 @@
 {
+ "yt_competitors": [],
+ "yt_goal": "balanced",
+ "goal": "balanced",
  "competitors": [],
  "formula_pages": [],
- "sales": false,
- "sales_on_date": "2026-12-21",
+ "sales": true,
+ "carousel": false,
+ "sales_on_date": null,
  "paused": false,
  "last_update": 851366045,
  "started": "2026-12-07"
