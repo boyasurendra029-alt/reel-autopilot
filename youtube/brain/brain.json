@@ -1757,7 +1757,9 @@
    "music": "calm2.mp3",
    "made_on": "2026-12-20",
    "folder": "youtube/posts/20261220-2257B",
-   "published": false
+   "published": true,
+   "buffer_id": "6b2810380a2e7b2b42840567",
+   "published_at": "2026-12-20T22:58:26.450263+05:30"
   }
  ],
  "playbook": [
