@@ -1682,7 +1682,11 @@
    "music": "calm4.mp3",
    "made_on": "2026-12-20",
    "folder": "youtube/posts/20261220-1815A",
-   "published": false
+   "published": true,
+   "buffer_id": "6b27ce1b425e7504c4a5bc81",
+   "published_at": "2026-12-20T18:16:26.200215+05:30",
+   "buffer_error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+   "manual": true
   }
  ],
  "playbook": [
