@@ -2074,18 +2074,57 @@
    "buffer_id": "6b26c6ca544619e160b0f414",
    "published_at": "2026-12-19T23:33:00.781889+05:30",
    "buffer_error": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling."
+  },
+  {
+   "id": "20261220-2337A",
+   "reel": "A",
+   "topic": "manushula asalu rangunu bayatapette 6 situations",
+   "title": "నీ అలవాట్లే నీ **భవిష్యత్తును** నిర్ణయిస్తాయి",
+   "points": [
+    "ఎవరు లేనప్పుడు కూడా **నీ గదిని** నీట్ గా ఉంచుకోవడం.",
+    "ఎవరి సహాయం అడగకుండా **నిజం ఒప్పుకోవడం** ఒక ధైర్యం.",
+    "ఎలాంటి సిట్యువేషన్ లోనైనా **నిద్ర లేచే** సమయం మార్చకపోవడం.",
+    "ఎదుటివారు కోపంలో ఉన్నప్పుడు **మౌనంగా ఉండి** గెలవడం.",
+    "ఎవరి కోసం నీ విలువలను **ఎప్పటికీ మార్చుకోకపోవడం**."
+   ],
+   "bridge": null,
+   "cta": null,
+   "caption": "మనుషుల అసలు రంగులను గుర్తించే చిన్న సైకాలజీ ట్రిక్స్ ఇవి. ఈ రీల్ ని సేవ్ చేసుకొని నీ ఫ్రెండ్స్ కి షేర్ చేయి.\n\n➕ రోజుకో 'నెక్స్ట్ వెర్షన్' కోసం @nextversion_telugu ని ఫాలో అవ్వండి.\n\n#telugupsychology #bodylanguage #mindset #telugureels #nextversiontelugu #selfimprovement",
+   "labels": {
+    "topic_category": "hard truths about life and people (8 harsh truths, fake friends, why people change)",
+    "title_style": "your habits decide your future: 'నీ అలవాట్లే నీ భవిష్యత్తును నిర్ణయిస్తాయి' (rich habit vs poor habit)",
+    "n_points": 5,
+    "layout": "classic",
+    "pose": "stressed",
+    "char_style": "full",
+    "char_place": "bottom-left",
+    "music_track": "WhatsApp Audio 2026-12-16 at 12.37.37 PM (2).mpeg",
+    "char_size": "medium",
+    "engage": "follow"
+   },
+   "music": "WhatsApp Audio 2026-12-16 at 12.37.37 PM (2).mpeg",
+   "why": {
+    "why_topic": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_layout": "experiment",
+    "why_n": "proven winner",
+    "why_track": "testing (new idea)",
+    "why_style": "your setting: mostly close-up",
+    "why_engage": "testing (new idea)"
+   },
+   "made_on": "2026-12-20",
+   "folder": "posts/20261220-2337A",
+   "published": false
   }
  ],
  "playbook": [
-  "HOOK: Frame titles around intense corporate disillusionment, salary realities, and hidden human behavior detection to capture massive reach and shares.",
-  "CONTENT: Focus core topics on salary hard truths, corporate burnout, and psychological tricks that work on any person.",
-  "CONTENT: Keep point structures hard-hitting, provocative, and emotionally charged for fast 5-second loop retention.",
-  "CONTENT: Pair statements with a small or medium character placed middle-left or top-left for clean visual balance.",
+  "HOOK: Frame titles around high-status corporate truths, hidden human detection, and aggressive psychological callouts.",
+  "CONTENT: Focus core topics on salary realities, power dynamics, and sharp body-language pattern reading.",
+  "CONTENT: Keep point structures hard-hitting, concise, and focused on active self-reliance instead of passive victimhood.",
   "SALES: Direct viewers to save or share in the caption on high-value psychological breakdowns to maximize algorithm score.",
   "AVOID: Avoid open-ended question titles ending in '...తప్సా?' or '...మొదలవుతుందా?' which tank share velocity.",
   "AVOID: Avoid large character sizes or bottom-right placements that block text clarity and drop viral power.",
-  "AVOID: Avoid generic motivational cliches and passive victimhood mindsets that fail to generate high engagement.",
-  "CONTENT: Use clear layout structures like classic list or big-number formats with concise, punchy Telugu phrasing for rapid comprehension."
+  "AVOID: Avoid generic motivational cliches and helpless rants that fail to generate high engagement."
  ],
  "baseline": {
   "reach": 4924,
@@ -2093,7 +2132,7 @@
   "value": 7.311,
   "follow": 0.0
  },
- "last_report": "2026-12-13",
+ "last_report": "2026-12-20",
  "market_rules": [
   "FORMAT BLUEPRINT (words + structure only): hook=Direct callout to ambition: 'Prathi purushుడు నేర్చుకోవాల్సిన విషయాలు'; points=4 progressive slides building a core self-improvement philosophy; flow=Hook cover -> Core mindset shift -> Actionable execution -> Final reality check; why=Taps into male aspiration and the desire for high-status self-mastery; REBUILD: write your own Telugu version",
   "FORMAT BLUEPRINT (words + structure only): hook=Direct contrast statement: 'Overthinking kaadhu, Deepthinking cheyi.'; points=Numbered step-by-step framework (Observe, Question) with 4 bullets each; flow=Hook -> Definition shift -> Step 1 breakdown -> Step 2 breakdown; why=Transforms a negative mental loop into a structured, intellectual strategy; REBUILD: write your own Telugu version",
@@ -2118,10 +2157,10 @@
  "market_date": "2026-12-17",
  "layout_hint": [],
  "winner_formulas": [
-  "title = secret or nobody tells you truth + corporate reality check; points = 5 direct consequence-driven statements about employment or self-reliance",
-  "title = secret ability: how to read or detect X without them knowing; points = 7 body-language or behavior-detection signs with bold keywords",
-  "title = N signs that someone is lying or likes you; points = 5 clear psychological or physical behavioral triggers"
+  "title = secret human truth + nobody tells you; points = direct observation of hidden behavior or corporate reality",
+  "title = sharp sign list for reading people; points = physical cue + psychological meaning",
+  "title = corporate or societal disillusionment; points = brutal workplace reality + lack of emotional loyalty"
  ],
- "insight": "Reels succeed when they expose hidden corporate truths or psychological behavior patterns using high-impact, short-line points and a left-aligned character. Weak reels rely on passive questions, vague victim mindsets, or awkward layouts that destroy loop retention and shares.",
- "learned_on": "2026-12-19"
+ "insight": "The data shows that reels focusing on hidden psychological truths, corporate reality checks, and body-language detection achieve massive reach and shares. Conversely, complaining about personal stagnation, low salaries, or asking passive questions destroys viral momentum.",
+ "learned_on": "2026-12-20"
 }
