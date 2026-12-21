@@ -1928,7 +1928,15 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 65
+   "age_hours": 65,
+   "powers": {
+    "reach": 5,
+    "spread": 0.6,
+    "value": 0.75,
+    "follow": 0.0,
+    "sales": 0.0
+   },
+   "viral_score": 1.83
   },
   {
    "id": "20261219-0005A",
@@ -1988,7 +1996,15 @@
     "source": "buffer"
    },
    "age_hours": 61,
-   "reach_24h": 2118
+   "reach_24h": 2118,
+   "powers": {
+    "reach": 0.43,
+    "spread": 1.05,
+    "value": 1.55,
+    "follow": 0.0,
+    "sales": 0.0
+   },
+   "viral_score": 0.753
   },
   {
    "id": "20261219-1856A",
@@ -2121,16 +2137,59 @@
    "buffer_id": "6b2819931ade8fa540b2ef00",
    "published_at": "2026-12-20T23:38:29.931318+05:30",
    "buffer_error": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling."
+  },
+  {
+   "id": "20261221-2230A",
+   "reel": "A",
+   "topic": "Group discussion lo andari focus ni mee vaipu thippe 5 pro-tips",
+   "title": "గ్రూప్‌లో అందరి ఫోకస్ లాగేసే **సైకాలజీ ట్రిక్స్**",
+   "points": [
+    "ఎవరినైనా సంబోధించేటప్పుడు ముందుగా **వారి పేరును స్పష్టంగా** పలకండి",
+    "ముఖ్యమైన పాయింట్ చెప్పేటప్పుడు **టేబుల్ వైపు కొద్దిగా ముందుకు** వంగండి",
+    "అందరూ గందరగోళం చేస్తున్నప్పుడు **అరచేతిని నెమ్మదిగా కిందకు** చూపించండి",
+    "ఎదుటి వ్యక్తి చెప్పిన **చివరి పదాలను రిపీట్ చేసి** మొదలుపెట్టండి",
+    "పెన్ను లేదా పేపర్లతో ఆడకుండా **చేతులను స్థిరంగా టేబుల్‌పై** ఉంచండి"
+   ],
+   "bridge": null,
+   "cta": null,
+   "caption": "గ్రూప్ డిస్కషన్ లో అందరూ మాట్లాడతారు, కానీ ఫోకస్ ని తమ వైపు తిప్పుకునేవారే లీడర్ అవుతారు.\nఈ ప్రూవెన్ సైకాలజీ ట్రిక్స్ మీకు ఎంతో ఉపయోగపడతాయి.\nఇలాంటి మరిన్ని ట్రిక్స్ కోసం ఇప్పుడే సేవ్ చేసి షేర్ చేయండి.\n\n📤 మీ ఫ్రెండ్‌కి ఇది తప్పకుండా కావాలి — షేర్ చేయండి.\n\n#psychologytelugu #groupdiscussion #communicationtips #bodylanguagetricks #personalitydevelopment #telugumotivation",
+   "labels": {
+    "topic_category": "women psychology and mens psychology (what she really means, what men hide)",
+    "title_style": "psychology tricks: 'సైకాలజీ ట్రిక్స్' that work on anyone",
+    "n_points": 5,
+    "layout": "poster",
+    "pose": "shock",
+    "char_style": "closeup",
+    "char_place": "bottom-right",
+    "music_track": "WhatsApp Audio 2026-12-16 at 12.37.36 PM.mpeg",
+    "char_size": "small",
+    "engage": "share"
+   },
+   "music": "WhatsApp Audio 2026-12-16 at 12.37.36 PM.mpeg",
+   "why": {
+    "why_topic": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_layout": "testing (new idea)",
+    "why_n": "proven winner",
+    "why_track": "testing (new idea)",
+    "why_style": "your setting: mostly close-up",
+    "why_engage": "experiment"
+   },
+   "made_on": "2026-12-21",
+   "folder": "posts/20261221-2230A",
+   "published": false
   }
  ],
  "playbook": [
-  "HOOK: Frame titles around high-status corporate truths, hidden human detection, and aggressive psychological callouts.",
-  "CONTENT: Focus core topics on salary realities, power dynamics, and sharp body-language pattern reading.",
-  "CONTENT: Keep point structures hard-hitting, concise, and focused on active self-reliance instead of passive victimhood.",
-  "SALES: Direct viewers to save or share in the caption on high-value psychological breakdowns to maximize algorithm score.",
-  "AVOID: Avoid open-ended question titles ending in '...తప్సా?' or '...మొదలవుతుందా?' which tank share velocity.",
-  "AVOID: Avoid large character sizes or bottom-right placements that block text clarity and drop viral power.",
-  "AVOID: Avoid generic motivational cliches and helpless rants that fail to generate high engagement."
+  "HOOK: Use high-status, aggressive callouts that promise a 'hidden' or 'secret' psychological advantage (e.g., 'How to read X without them knowing').",
+  "HOOK: Frame titles as 'Hard Truths' or 'Corporate Realities' rather than passive questions to drive higher reach.",
+  "CONTENT: Use 5-7 punchy, single-line points that focus on active observation or behavioral shifts.",
+  "CONTENT: Ensure the mannequin character is small or medium-sized and placed in the middle-left or middle-right to keep text readable.",
+  "CONTENT: Prioritize 'Body Language' and 'Psychology Tricks' topics over 'Motivational Rants' to increase save/share rates.",
+  "SALES: Use 'Save' as the primary CTA for educational/psychological content and 'Share' for relatable hard-truth content.",
+  "AVOID: Avoid titles that end in questions (e.g., '...తప్సా?', '...మొదలవుతుందా?') as they significantly lower share velocity.",
+  "AVOID: Avoid 'Stressed' or 'Sad' poses; use 'Thinking', 'Serious', or 'Explaining' poses to maintain a high-status, authoritative tone.",
+  "AVOID: Avoid long, victim-mentality rants about middle-class struggles; focus instead on how to escape those struggles through mindset."
  ],
  "baseline": {
   "reach": 4924,
@@ -2163,10 +2222,10 @@
  "market_date": "2026-12-17",
  "layout_hint": [],
  "winner_formulas": [
-  "title = secret human truth + nobody tells you; points = direct observation of hidden behavior or corporate reality",
-  "title = sharp sign list for reading people; points = physical cue + psychological meaning",
-  "title = corporate or societal disillusionment; points = brutal workplace reality + lack of emotional loyalty"
+  "Title: 'Secret Ability' (How to do X without them knowing) + Points: 5-7 observable physical signs + CTA: Share.",
+  "Title: 'Shock Truth' (Corporate/Salary reality) + Points: 5 hard truths about the system + CTA: Save.",
+  "Title: 'Any Room Control' (Psychology trick) + Points: 5-6 step-by-step behavioral actions + CTA: Save."
  ],
- "insight": "The data shows that reels focusing on hidden psychological truths, corporate reality checks, and body-language detection achieve massive reach and shares. Conversely, complaining about personal stagnation, low salaries, or asking passive questions destroys viral momentum.",
- "learned_on": "2026-12-20"
+ "insight": "Success is driven by shifting from 'passive complaining' to 'active observation'. Reels that teach the viewer how to detect lies, read body language, or master corporate dynamics perform significantly better than those that simply vent about life's difficulties.",
+ "learned_on": "2026-12-21"
 }
