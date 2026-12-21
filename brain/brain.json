@@ -2177,7 +2177,9 @@
    },
    "made_on": "2026-12-21",
    "folder": "posts/20261221-2230A",
-   "published": false
+   "published": true,
+   "buffer_id": "6b295ccb187740d85a363e10",
+   "published_at": "2026-12-21T22:37:34.305057+05:30"
   }
  ],
  "playbook": [
