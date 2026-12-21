@@ -53,10 +53,10 @@
    "age_hours": 242,
    "powers": {
     "reach": 5,
-    "value": 0.71
+    "value": 0.74
    },
-   "viral_score": 3.351,
-   "hook_score": 2.857,
+   "viral_score": 3.362,
+   "hook_score": 2.871,
    "final": true
   },
   {
@@ -118,10 +118,10 @@
    "age_hours": 242,
    "powers": {
     "reach": 5,
-    "value": 1.63
+    "value": 1.69
    },
-   "viral_score": 3.702,
-   "hook_score": 3.313,
+   "viral_score": 3.726,
+   "hook_score": 3.344,
    "final": true
   },
   {
@@ -182,11 +182,11 @@
    },
    "age_hours": 241,
    "powers": {
-    "reach": 2.21,
-    "value": 1.0
+    "reach": 2.24,
+    "value": 1.04
    },
-   "viral_score": 1.746,
-   "hook_score": 1.606,
+   "viral_score": 1.78,
+   "hook_score": 1.641,
    "final": true
   },
   {
@@ -247,11 +247,11 @@
    },
    "age_hours": 241,
    "powers": {
-    "reach": 3.51,
-    "value": 2.83
+    "reach": 3.56,
+    "value": 2.94
    },
-   "viral_score": 3.252,
-   "hook_score": 3.173,
+   "viral_score": 3.324,
+   "hook_score": 3.253,
    "final": true
   },
   {
@@ -369,11 +369,11 @@
    "age_hours": 255,
    "video_id": "BSkVGe-2a8g",
    "powers": {
-    "reach": 1.0,
-    "value": 1.66
+    "reach": 1.01,
+    "value": 1.72
    },
-   "viral_score": 1.253,
-   "hook_score": 1.329,
+   "viral_score": 1.287,
+   "hook_score": 1.369,
    "final": true
   },
   {
@@ -506,13 +506,14 @@
     "views": 4280.0,
     "reach": 4280.0
    },
-   "age_hours": 234,
+   "age_hours": 257,
    "powers": {
-    "reach": 1.79,
-    "value": 0.93
+    "reach": 1.82,
+    "value": 0.96
    },
-   "viral_score": 1.459,
-   "hook_score": 1.359
+   "viral_score": 1.488,
+   "hook_score": 1.389,
+   "final": true
   },
   {
    "id": "20261211-1022A",
@@ -574,13 +575,14 @@
     "views": 48189.0,
     "reach": 48189.0
    },
-   "age_hours": 229,
+   "age_hours": 251,
    "powers": {
     "reach": 5,
-    "value": 1.73
+    "value": 1.79
    },
-   "viral_score": 3.741,
-   "hook_score": 3.363
+   "viral_score": 3.767,
+   "hook_score": 3.397,
+   "final": true
   },
   {
    "id": "20261212-0520A",
@@ -645,12 +647,12 @@
     "views": 91.0,
     "reach": 91.0
    },
-   "age_hours": 210,
+   "age_hours": 232,
    "powers": {
     "reach": 0.04,
     "value": 0.0
    },
-   "viral_score": 0.023,
+   "viral_score": 0.024,
    "hook_score": 0.019
   },
   {
@@ -717,13 +719,13 @@
     "views": 2322.0,
     "reach": 2322.0
    },
-   "age_hours": 203,
+   "age_hours": 226,
    "powers": {
-    "reach": 0.97,
-    "value": 2.27
+    "reach": 0.99,
+    "value": 2.36
    },
-   "viral_score": 1.473,
-   "hook_score": 1.624
+   "viral_score": 1.515,
+   "hook_score": 1.674
   },
   {
    "id": "20261213-0406A",
@@ -793,7 +795,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 187,
+   "age_hours": 209,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -864,13 +866,13 @@
     "views": 19646.0,
     "reach": 19646.0
    },
-   "age_hours": 181,
+   "age_hours": 203,
    "powers": {
     "reach": 5,
-    "value": 1.48
+    "value": 1.54
    },
-   "viral_score": 3.646,
-   "hook_score": 3.239
+   "viral_score": 3.668,
+   "hook_score": 3.268
   },
   {
    "id": "20261214-0334A",
@@ -937,13 +939,13 @@
     "views": 271.0,
     "reach": 271.0
    },
-   "age_hours": 163,
+   "age_hours": 186,
    "powers": {
-    "reach": 0.11,
+    "reach": 0.12,
     "value": 5
    },
-   "viral_score": 1.993,
-   "hook_score": 2.557
+   "viral_score": 1.994,
+   "hook_score": 2.558
   },
   {
    "id": "20261214-0924B",
@@ -1008,7 +1010,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 157,
+   "age_hours": 180,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1081,13 +1083,13 @@
     "views": 2078.0,
     "reach": 2078.0
    },
-   "age_hours": 127,
+   "age_hours": 150,
    "powers": {
-    "reach": 0.87,
-    "value": 2.54
+    "reach": 0.88,
+    "value": 2.64
    },
-   "viral_score": 1.513,
-   "hook_score": 1.706
+   "viral_score": 1.558,
+   "hook_score": 1.761
   },
   {
    "id": "20261216-0802A",
@@ -1155,7 +1157,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 111,
+   "age_hours": 133,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1227,7 +1229,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 107,
+   "age_hours": 130,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1302,13 +1304,13 @@
     "views": 13822.0,
     "reach": 13822.0
    },
-   "age_hours": 92,
+   "age_hours": 114,
    "powers": {
     "reach": 5,
-    "value": 1.24
+    "value": 1.29
    },
-   "viral_score": 3.555,
-   "hook_score": 3.121
+   "viral_score": 3.573,
+   "hook_score": 3.145
   },
   {
    "id": "20261217-1908A",
@@ -1433,13 +1435,13 @@
     "views": 8709.0,
     "reach": 8709.0
    },
-   "age_hours": 52,
+   "age_hours": 75,
    "powers": {
-    "reach": 3.65,
-    "value": 0.61
+    "reach": 3.7,
+    "value": 0.63
    },
-   "viral_score": 2.478,
-   "hook_score": 2.127
+   "viral_score": 2.518,
+   "hook_score": 2.164
   },
   {
    "id": "20261218-2317B",
@@ -1568,7 +1570,13 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 29
+   "age_hours": 51,
+   "powers": {
+    "reach": 0.0,
+    "value": 0.0
+   },
+   "viral_score": 0.0,
+   "hook_score": 0.0
   },
   {
    "id": "20261219-2243B",
@@ -1633,7 +1641,7 @@
     "views": 117.0,
     "reach": 117.0
    },
-   "age_hours": 24
+   "age_hours": 47
   },
   {
    "id": "20261220-1815A",
@@ -1699,7 +1707,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 5
+   "age_hours": 27
   },
   {
    "id": "20261220-2257B",
@@ -1759,7 +1767,71 @@
    "folder": "youtube/posts/20261220-2257B",
    "published": true,
    "buffer_id": "6b2810380a2e7b2b42840567",
-   "published_at": "2026-12-20T22:58:26.450263+05:30"
+   "published_at": "2026-12-20T22:58:26.450263+05:30",
+   "video_id": "LXO9rGfHziI",
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "reach": 0
+   },
+   "age_hours": 22
+  },
+  {
+   "id": "20261221-2128A",
+   "reel": "A",
+   "topic": "Sumantv psychology facts in telugu: Naluguru lo goppa ga undevaru follow ayye 4 high-status personality rules.",
+   "title": "ఈ **గుణాలు** ఉంటే మీరే అసలైన **లీడర్**",
+   "points": [
+    "అనవసరమైన విషయాలకు సోషల్ మీడియాలో స్పందించకండి",
+    "తప్పు చేసినప్పుడు మొహమాటం లేకుండా క్షమాపణ చెప్పండి",
+    "మీ గోల్స్ గురించి అందరికీ చెప్పుకుంటూ తిరగకండి",
+    "నలుగురిలో ఉన్నప్పుడు మీ ఫోన్ పక్కన పెట్టండి",
+    "ఎదుటివారి పర్సనల్ విషయాల్లో జోక్యం చేసుకోకండి",
+    "క్లిష్ట పరిస్థితుల్లో కూడా చిరునవ్వుతో ఉండండి",
+    "మీ మాటపై మీకు కచ్చితమైన గౌరవం ఉండాలి"
+   ],
+   "yt_title": "హై స్టేటస్ వ్యక్తులు ఇలాగే ఉంటారు #shorts",
+   "description": "సమాజంలో గౌరవం పెరగాలంటే ఈ చిన్న మార్పులు చాలు.\nమరిన్ని వీడియోల కోసం సబ్స్క్రైబ్ చేసుకోండి.\n\n#shorts #telugu #highstatuspersonality #respect #psychology",
+   "tags": [
+    "high status personality",
+    "respect",
+    "psychology",
+    "telugu videos",
+    "personality traits",
+    "life tips",
+    "dark psychology facts telugu",
+    "love psychology facts telugu",
+    "girls psychology facts telugu",
+    "sumantv psychology facts in telugu",
+    "telugu",
+    "telugu shorts",
+    "తెలుగు"
+   ],
+   "labels": {
+    "niche": "psychology",
+    "format": "self_challenge",
+    "look": "torn_dark",
+    "accent": "#D11A1A",
+    "title_style": "do these at age N / N signs / N mistakes",
+    "photos": "1",
+    "hook_type": "truth",
+    "title_len": "medium (6-8 words)",
+    "has_number": "no",
+    "is_question": "no"
+   },
+   "why": {
+    "why_niche": "proven winner",
+    "why_title": "testing (new idea)",
+    "why_title_len": "proven winner",
+    "why_photos": "proven winner",
+    "why_format": "testing (new idea)",
+    "why_look": "experiment"
+   },
+   "music": "calm5.mp3",
+   "made_on": "2026-12-21",
+   "folder": "youtube/posts/20261221-2128A",
+   "published": false
   }
  ],
  "playbook": [
@@ -1775,8 +1847,8 @@
   "AVOID: Do not write long titles exceeding 8 words, as they completely fail to capture viewer attention."
  ],
  "baseline": {
-  "reach": 2388.0,
-  "value": 0.757
+  "reach": 2355.0,
+  "value": 0.729
  },
  "last_report": "2026-12-20",
  "used_photos": [
@@ -1812,17 +1884,18 @@
   "usRDFnpTprLw8",
   "usd6FMypfF70k",
   "uslvaZJDGRJ5c",
-  "usYeJcgp3cgws"
+  "usYeJcgp3cgws",
+  "us7ijNaKTWm5c"
  ],
  "active_powers": [
   "reach",
   "value"
  ],
  "winner_formulas": [
-  "Title (3-8 words, Hard Truth/Nobody Tells You style) + 1 Photo + 3 Direct Actionable Points in Psychology or Beliefs Niche",
-  "Title with Curiosity/Truth Hook + 1 Photo (Torn or Torn Yellow style) + Bullet Points addressing daily life or traits",
-  "Short direct title without numbers + 1 Photo + Clear value-driven list of 3 behavioral observations"
+  "Short 3-8 word title with truth hook + 1 photo + 3 direct psychological or belief-based takeaway points",
+  "Hard truth title style + bright torn/torn_yellow visual style + single photo layout",
+  "Beliefs or psychology niche + no-number title phrasing + 3 concise actionable list points"
  ],
- "insight": "Data shows that single-photo layouts, concise titles under 8 words, and truth-based psychology or belief niches are the primary drivers of massive reach. Conversely, long titles, heavy dark visuals, and shock hooks completely fail to generate engagement.",
- "learned_on": "2026-12-20"
+ "insight": "Data shows that Telugu YouTube Shorts perform best when utilizing concise, truth-based titles under 8 words paired with a single photo and bright visual themes. Complex two-photo layouts, long titles over 9 words, and shock hooks consistently fail to retain viewer attention.",
+ "learned_on": "2026-12-21"
 }
