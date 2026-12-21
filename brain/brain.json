@@ -2180,18 +2180,63 @@
    "published": true,
    "buffer_id": "6b295ccb187740d85a363e10",
    "published_at": "2026-12-21T22:37:34.305057+05:30"
+  },
+  {
+   "id": "20261222-0326B",
+   "reel": "B",
+   "topic": "evaraina mimmalni ignore chestunte vaalla daggara ela behave cheyyali",
+   "title": "ఇగ్నోర్ చేసినవారికి తెలియకుండా **పాఠం నేర్పే** పవర్!",
+   "points": [
+    "వాళ్ళు మెసేజ్ లేట్ చేస్తే నువ్వు కూడా **వెంటనే రిప్లై ఇవ్వడం ఆపు**.",
+    "గ్రూప్‌లో నీ మాట కట్ చేస్తే **వేరొకరి వైపు చూస్తూ ముగించు**.",
+    "వారు పలకరించకపోతే కంగారు పడకుండా **నీ ఫోకస్ వేరే పనిపై పెట్టు**.",
+    "ఎదురుపడినప్పుడు వివరణలు అడగకుండా **కూల్‌గా చిరునవ్వుతో దాటి వెళ్లు**."
+   ],
+   "bridge": [
+    "రోజుకి 1 గంట ఫోన్ వాడి సామాన్యులు కూడా ఆన్‌లైన్‌లో సంపాదిస్తున్నారు.",
+    "రెండో ఇన్‌కమ్ ఉంటే ఫ్యామిలీకి మంచి లైఫ్, సమాజంలో తిరుగులేని గౌరవం దక్కుతాయి."
+   ],
+   "cta": "నీకూ రెండో ఇన్‌కమ్ కావాలా? కామెంట్‌లో START అని టైప్ చేయ్.",
+   "caption": "ఎవరైనా మిమ్మల్ని తక్కువగా చూసినప్పుడు గొడవ పడటం కాదు, మీ స్థాయి పెంచుకోవాలి.\nసొంతంగా సంపాదిస్తూ ఎదిగినప్పుడే సమాజంలో నిజమైన విలువ దక్కుతుంది.\nComment START to get the details.\n\n#telugumotivation #psychologytelugu #mindset #selfrespect #telugustatus #nextversion",
+   "labels": {
+    "topic_category": "habits and choices that decide your future (rich habits vs poor habits, small choices that shape life)",
+    "title_style": "secret ability: 'తెలియకుండా X చదవడం / గుర్తించడం ఎలా' (how to do X without them knowing)",
+    "n_points": 4,
+    "layout": "statement",
+    "pose": "thinking",
+    "char_style": "closeup",
+    "char_place": "top-right",
+    "music_track": "WhatsApp Audio 2026-12-16 at 12.37.37 PM.mpeg",
+    "char_size": "small",
+    "bridge_type": "easy earning path: with just a phone and 1 hour a day ordinary people now earn online every month",
+    "cta_type": "question: want a second income? comment KEYWORD"
+   },
+   "music": "WhatsApp Audio 2026-12-16 at 12.37.37 PM.mpeg",
+   "why": {
+    "why_topic": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_layout": "experiment",
+    "why_n": "testing (new idea)",
+    "why_track": "testing (new idea)",
+    "why_style": "your setting: mostly close-up",
+    "why_bridge": "testing (new idea)",
+    "why_cta": "testing"
+   },
+   "made_on": "2026-12-22",
+   "folder": "posts/20261222-0326B",
+   "published": false
   }
  ],
  "playbook": [
-  "HOOK: Use high-status, aggressive callouts that promise a 'hidden' or 'secret' psychological advantage (e.g., 'How to read X without them knowing').",
-  "HOOK: Frame titles as 'Hard Truths' or 'Corporate Realities' rather than passive questions to drive higher reach.",
-  "CONTENT: Use 5-7 punchy, single-line points that focus on active observation or behavioral shifts.",
-  "CONTENT: Ensure the mannequin character is small or medium-sized and placed in the middle-left or middle-right to keep text readable.",
-  "CONTENT: Prioritize 'Body Language' and 'Psychology Tricks' topics over 'Motivational Rants' to increase save/share rates.",
-  "SALES: Use 'Save' as the primary CTA for educational/psychological content and 'Share' for relatable hard-truth content.",
-  "AVOID: Avoid titles that end in questions (e.g., '...తప్సా?', '...మొదలవుతుందా?') as they significantly lower share velocity.",
-  "AVOID: Avoid 'Stressed' or 'Sad' poses; use 'Thinking', 'Serious', or 'Explaining' poses to maintain a high-status, authoritative tone.",
-  "AVOID: Avoid long, victim-mentality rants about middle-class struggles; focus instead on how to escape those struggles through mindset."
+  "HOOK: Use sharp psychological callouts and hidden truths (e.g., 'ఎవడూ లెక్కచేయని నీరులాంటి హై స్టేటస్ మనుషులు') to drive maximum reach and high status appeal.",
+  "HOOK: Avoid question-based titles and passive emotional rants; frame titles as bold statements or hard-hitting revelations.",
+  "CONTENT: Focus core topics heavily on body language, psychology tricks, and high-status behavioral traits rather than helpless middle-class financial victimhood.",
+  "CONTENT: Use 5 to 7 punchy, single-line points with bold keyword highlights to maximize readability and retention in 5-second formats.",
+  "CONTENT: Pair the mannequin character with serious, thinking, or explaining poses (avoiding stressed or sad poses) to preserve an authoritative tone.",
+  "SALES: Use 'Save' as the primary CTA for high-value educational posts and 'Share' for hard-hitting relatable psychological truths.",
+  "AVOID: Avoid long, depressing rants about unemployment or job stress that trigger low reach and drop engagement metrics to near zero.",
+  "AVOID: Avoid weak or generic sign lists that fail to spark shares or viral reach.",
+  "AVOID: Avoid 'Stressed' or 'Sad' character poses that project weakness; stick to 'Thinking' or 'Serious' expressions."
  ],
  "baseline": {
   "reach": 4924,
@@ -2224,10 +2269,10 @@
  "market_date": "2026-12-17",
  "layout_hint": [],
  "winner_formulas": [
-  "Title: 'Secret Ability' (How to do X without them knowing) + Points: 5-7 observable physical signs + CTA: Share.",
-  "Title: 'Shock Truth' (Corporate/Salary reality) + Points: 5 hard truths about the system + CTA: Save.",
-  "Title: 'Any Room Control' (Psychology trick) + Points: 5-6 step-by-step behavioral actions + CTA: Save."
+  "title = secret/hard truth + bold adjective; points = direct behavioral observation + consequence",
+  "title = N signs / methods for hidden skill; points = specific micro-action + physical reaction cue",
+  "title = high status personality contrast; points = what they never do vs how they react silently"
  ],
- "insight": "Success is driven by shifting from 'passive complaining' to 'active observation'. Reels that teach the viewer how to detect lies, read body language, or master corporate dynamics perform significantly better than those that simply vent about life's difficulties.",
- "learned_on": "2026-12-21"
+ "insight": "The data clearly shows that high-status psychology tricks, body-language analysis, and sharp behavioral truths dominate reach and shares, while depressing financial rants and question-based titles consistently fail. To win under the balanced goal, the writer must focus on empowering self-mastery frameworks rather than passive middle-class victimhood.",
+ "learned_on": "2026-12-22"
 }
