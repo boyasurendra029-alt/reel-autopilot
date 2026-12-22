@@ -1240,7 +1240,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 177,
+   "age_hours": 201,
    "powers": {
     "reach": 0.68,
     "spread": 0.38,
@@ -1248,7 +1248,8 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.416
+   "viral_score": 0.416,
+   "final": true
   },
   {
    "id": "20261214-1017A",
@@ -1338,7 +1339,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 148,
+   "age_hours": 172,
    "reach_24h": 2319,
    "powers": {
     "reach": 0.61,
@@ -1399,7 +1400,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 140,
+   "age_hours": 165,
    "reach_24h": 2774,
    "powers": {
     "reach": 0.79,
@@ -1464,7 +1465,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 139,
+   "age_hours": 163,
    "reach_24h": 12859,
    "powers": {
     "reach": 4.31,
@@ -1527,7 +1528,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 125,
+   "age_hours": 149,
    "reach_24h": 43397,
    "powers": {
     "reach": 5,
@@ -1590,7 +1591,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 121,
+   "age_hours": 145,
    "reach_24h": 57577,
    "powers": {
     "reach": 5,
@@ -1657,7 +1658,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 120,
+   "age_hours": 144,
    "reach_24h": 5256,
    "powers": {
     "reach": 1.37,
@@ -1724,7 +1725,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 119,
+   "age_hours": 143,
    "reach_24h": 8293,
    "powers": {
     "reach": 2.07,
@@ -1793,7 +1794,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 109,
+   "age_hours": 133,
    "reach_24h": 5457,
    "powers": {
     "reach": 1.42,
@@ -1860,7 +1861,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 106,
+   "age_hours": 130,
    "reach_24h": 5169,
    "powers": {
     "reach": 1.32,
@@ -1928,7 +1929,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 65,
+   "age_hours": 89,
    "powers": {
     "reach": 5,
     "spread": 0.6,
@@ -1995,7 +1996,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 61,
+   "age_hours": 85,
    "reach_24h": 2118,
    "powers": {
     "reach": 0.43,
@@ -2179,7 +2180,8 @@
    "folder": "posts/20261221-2230A",
    "published": true,
    "buffer_id": "6b295ccb187740d85a363e10",
-   "published_at": "2026-12-21T22:37:34.305057+05:30"
+   "published_at": "2026-12-21T22:37:34.305057+05:30",
+   "buffer_error": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling."
   },
   {
    "id": "20261222-0326B",
@@ -2226,7 +2228,8 @@
    "folder": "posts/20261222-0326B",
    "published": true,
    "buffer_id": "6b29a125715798936f7ea819",
-   "published_at": "2026-12-22T03:29:02.237945+05:30"
+   "published_at": "2026-12-22T03:29:02.237945+05:30",
+   "buffer_error": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling."
   }
  ],
  "playbook": [
