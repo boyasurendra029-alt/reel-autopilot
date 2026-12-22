@@ -53,10 +53,10 @@
    "age_hours": 242,
    "powers": {
     "reach": 5,
-    "value": 0.71
+    "value": 0.74
    },
-   "viral_score": 3.351,
-   "hook_score": 2.857,
+   "viral_score": 3.362,
+   "hook_score": 2.871,
    "final": true
   },
   {
@@ -118,10 +118,10 @@
    "age_hours": 242,
    "powers": {
     "reach": 5,
-    "value": 1.63
+    "value": 1.69
    },
-   "viral_score": 3.702,
-   "hook_score": 3.313,
+   "viral_score": 3.726,
+   "hook_score": 3.344,
    "final": true
   },
   {
@@ -182,11 +182,11 @@
    },
    "age_hours": 241,
    "powers": {
-    "reach": 2.27,
-    "value": 1.0
+    "reach": 2.4,
+    "value": 1.04
    },
-   "viral_score": 1.784,
-   "hook_score": 1.637,
+   "viral_score": 1.874,
+   "hook_score": 1.717,
    "final": true
   },
   {
@@ -247,11 +247,11 @@
    },
    "age_hours": 241,
    "powers": {
-    "reach": 3.61,
-    "value": 2.83
+    "reach": 3.81,
+    "value": 2.94
    },
-   "viral_score": 3.313,
-   "hook_score": 3.223,
+   "viral_score": 3.474,
+   "hook_score": 3.374,
    "final": true
   },
   {
@@ -369,11 +369,11 @@
    "age_hours": 255,
    "video_id": "BSkVGe-2a8g",
    "powers": {
-    "reach": 1.03,
-    "value": 1.66
+    "reach": 1.08,
+    "value": 1.72
    },
-   "viral_score": 1.271,
-   "hook_score": 1.344,
+   "viral_score": 1.329,
+   "hook_score": 1.403,
    "final": true
   },
   {
@@ -508,11 +508,11 @@
    },
    "age_hours": 257,
    "powers": {
-    "reach": 1.84,
-    "value": 0.93
+    "reach": 1.94,
+    "value": 0.96
    },
-   "viral_score": 1.49,
-   "hook_score": 1.384,
+   "viral_score": 1.564,
+   "hook_score": 1.451,
    "final": true
   },
   {
@@ -578,10 +578,10 @@
    "age_hours": 251,
    "powers": {
     "reach": 5,
-    "value": 1.73
+    "value": 1.79
    },
-   "viral_score": 3.741,
-   "hook_score": 3.363,
+   "viral_score": 3.767,
+   "hook_score": 3.397,
    "final": true
   },
   {
@@ -647,13 +647,14 @@
     "views": 92.0,
     "reach": 92.0
    },
-   "age_hours": 237,
+   "age_hours": 255,
    "powers": {
     "reach": 0.04,
     "value": 0.0
    },
-   "viral_score": 0.024,
-   "hook_score": 0.02
+   "viral_score": 0.026,
+   "hook_score": 0.021,
+   "final": true
   },
   {
    "id": "20261212-1130B",
@@ -719,13 +720,14 @@
     "views": 2322.0,
     "reach": 2322.0
    },
-   "age_hours": 231,
+   "age_hours": 248,
    "powers": {
-    "reach": 1.0,
-    "value": 2.27
+    "reach": 1.05,
+    "value": 2.36
    },
-   "viral_score": 1.49,
-   "hook_score": 1.637
+   "viral_score": 1.557,
+   "hook_score": 1.708,
+   "final": true
   },
   {
    "id": "20261213-0406A",
@@ -795,7 +797,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 215,
+   "age_hours": 232,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -866,13 +868,13 @@
     "views": 19664.0,
     "reach": 19664.0
    },
-   "age_hours": 208,
+   "age_hours": 226,
    "powers": {
     "reach": 5,
-    "value": 1.48
+    "value": 1.53
    },
-   "viral_score": 3.645,
-   "hook_score": 3.239
+   "viral_score": 3.667,
+   "hook_score": 3.267
   },
   {
    "id": "20261214-0334A",
@@ -939,13 +941,13 @@
     "views": 271.0,
     "reach": 271.0
    },
-   "age_hours": 191,
+   "age_hours": 208,
    "powers": {
     "reach": 0.12,
     "value": 5
    },
-   "viral_score": 1.995,
-   "hook_score": 2.558
+   "viral_score": 1.999,
+   "hook_score": 2.561
   },
   {
    "id": "20261214-0924B",
@@ -1010,7 +1012,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 185,
+   "age_hours": 203,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1083,13 +1085,13 @@
     "views": 2088.0,
     "reach": 2088.0
    },
-   "age_hours": 155,
+   "age_hours": 172,
    "powers": {
-    "reach": 0.9,
-    "value": 2.53
+    "reach": 0.95,
+    "value": 2.63
    },
-   "viral_score": 1.526,
-   "hook_score": 1.714
+   "viral_score": 1.593,
+   "hook_score": 1.787
   },
   {
    "id": "20261216-0802A",
@@ -1157,7 +1159,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 139,
+   "age_hours": 156,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1229,7 +1231,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 135,
+   "age_hours": 152,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1304,13 +1306,13 @@
     "views": 13879.0,
     "reach": 13879.0
    },
-   "age_hours": 120,
+   "age_hours": 137,
    "powers": {
     "reach": 5,
-    "value": 1.24
+    "value": 1.28
    },
-   "viral_score": 3.553,
-   "hook_score": 3.118
+   "viral_score": 3.571,
+   "hook_score": 3.142
   },
   {
    "id": "20261217-1908A",
@@ -1435,13 +1437,13 @@
     "views": 14337.0,
     "reach": 14337.0
    },
-   "age_hours": 80,
+   "age_hours": 97,
    "powers": {
     "reach": 5,
-    "value": 0.64
+    "value": 0.67
    },
-   "viral_score": 3.325,
-   "hook_score": 2.822
+   "viral_score": 3.334,
+   "hook_score": 2.835
   },
   {
    "id": "20261218-2317B",
@@ -1570,7 +1572,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 56,
+   "age_hours": 74,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1641,13 +1643,13 @@
     "views": 284.0,
     "reach": 284.0
    },
-   "age_hours": 52,
+   "age_hours": 69,
    "powers": {
-    "reach": 0.12,
-    "value": 4.65
+    "reach": 0.13,
+    "value": 4.83
    },
-   "viral_score": 1.864,
-   "hook_score": 2.386
+   "viral_score": 1.937,
+   "hook_score": 2.479
   },
   {
    "id": "20261220-1815A",
@@ -1713,7 +1715,13 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 32
+   "age_hours": 50,
+   "powers": {
+    "reach": 0.0,
+    "value": 0.0
+   },
+   "viral_score": 0.0,
+   "hook_score": 0.0
   },
   {
    "id": "20261220-2257B",
@@ -1781,7 +1789,7 @@
     "views": 466.0,
     "reach": 466.0
    },
-   "age_hours": 28
+   "age_hours": 45
   },
   {
    "id": "20261221-2128A",
@@ -1848,7 +1856,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 5
+   "age_hours": 22
   },
   {
    "id": "20261222-0243B",
@@ -1906,7 +1914,70 @@
    "folder": "youtube/posts/20261222-0243B",
    "published": true,
    "buffer_id": "6b2997e1de49ca2bc5f69c40",
-   "published_at": "2026-12-22T02:49:31.905403+05:30"
+   "published_at": "2026-12-22T02:49:31.905403+05:30",
+   "video_id": "obrHZySUG0Y",
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "reach": 0
+   },
+   "age_hours": 17
+  },
+  {
+   "id": "20261222-2001A",
+   "reel": "A",
+   "topic": "Kallu adirite em jarugutundi? Peddalu cheppe 4 hidden omens: 1. Edam kannu, 2. Kudi kannu, 3. Future lo vache changes, 4. Immediate ga cheyyalsina pariharam.",
+   "title": "కన్ను అదరడం వెనుక ఉన్న **నిజం** ఇదే!",
+   "points": [
+    "పెద్దల నమ్మకం ప్రకారం కుడి కన్ను అదరితే శుభం",
+    "ఎడమ కన్ను అదరడం భవిష్యత్తు సూచన అని భావిస్తారు",
+    "కొన్నిసార్లు ఒత్తిడి వల్ల కూడా ఇలా జరగొచ్చు",
+    "కంటికి తగిన విశ్రాంతి ఇవ్వడం చాలా ముఖ్యం",
+    "అలసట తీరిపోతే ఈ సమస్య దానంతట అదే పోతుంది",
+    "ఎక్కువ రోజులు ఉంటే డాక్టర్ ని కలవడం మంచిది"
+   ],
+   "yt_title": "కళ్లు అదరడం వెనుక పెద్దలు చెప్పే రహస్యం ఇదే! #shorts",
+   "description": "కళ్లు అదరడం గురించిన నమ్మకాలు మరియు వాస్తవాలు తెలుసుకోండి.\nఈ వీడియో నచ్చితే షేర్ చేసి సబ్స్క్రైబ్ చేయండి.\n\n#shorts #telugu #eyetwitchingTelugu #kalluadirite #bodyomens",
+   "tags": [
+    "eye twitching Telugu",
+    "kallu adirite",
+    "body omens",
+    "పెద్దల నమ్మకాలు",
+    "telugu shorts",
+    "health tips telugu",
+    "omens and beliefs",
+    "telugu podcast",
+    "telugu one originals",
+    "think telugu podcast",
+    "yuva tv telugu",
+    "telugu",
+    "తెలుగు"
+   ],
+   "labels": {
+    "niche": "beliefs_traits",
+    "format": "signs_beliefs",
+    "look": "torn_yellow",
+    "accent": "#D11A1A",
+    "title_style": "99% people don't know",
+    "photos": "1",
+    "hook_type": "truth",
+    "title_len": "medium (6-8 words)",
+    "has_number": "no",
+    "is_question": "no"
+   },
+   "why": {
+    "why_niche": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_title_len": "proven winner",
+    "why_photos": "proven winner",
+    "why_format": "testing (new idea)",
+    "why_look": "proven winner"
+   },
+   "music": "calm1.mp3",
+   "made_on": "2026-12-22",
+   "folder": "youtube/posts/20261222-2001A",
+   "published": false
   }
  ],
  "playbook": [
@@ -1921,8 +1992,8 @@
   "CONTENT: Ensure bullet points deliver immediate relatable actions or observations rather than generic financial commands."
  ],
  "baseline": {
-  "reach": 2322.0,
-  "value": 0.757
+  "reach": 2205.0,
+  "value": 0.729
  },
  "last_report": "2026-12-20",
  "used_photos": [
@@ -1960,7 +2031,8 @@
   "uslvaZJDGRJ5c",
   "usYeJcgp3cgws",
   "us7ijNaKTWm5c",
-  "usmNiwYRn3el0"
+  "usmNiwYRn3el0",
+  "usFAdCXwJIqvI"
  ],
  "active_powers": [
   "reach",
