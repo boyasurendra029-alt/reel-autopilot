@@ -1977,7 +1977,9 @@
    "music": "calm1.mp3",
    "made_on": "2026-12-22",
    "folder": "youtube/posts/20261222-2001A",
-   "published": false
+   "published": true,
+   "manual": true,
+   "published_at": "2026-12-22T20:07:15.238654+05:30"
   }
  ],
  "playbook": [
