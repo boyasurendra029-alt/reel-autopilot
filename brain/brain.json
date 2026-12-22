@@ -2230,18 +2230,63 @@
    "buffer_id": "6b29a125715798936f7ea819",
    "published_at": "2026-12-22T03:29:02.237945+05:30",
    "buffer_error": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling."
+  },
+  {
+   "id": "20261223-0138B",
+   "reel": "B",
+   "topic": "evaraina mimmalni manipulate chestunnaru anadaniki 6 silent warning signs",
+   "title": "ఎవరు నీతో ఆడుకుంటున్నారో తెలిపే **6 రహస్యాలు**",
+   "points": [
+    "మాట్లాడేటప్పుడు నీ ప్రతి తప్పును పదే పదే **ఎత్తి చూపుతుంటారు**",
+    "నువ్వు లేనప్పుడు నీ సీక్రెట్స్ అన్నీ వేరే వాళ్లకు **చెప్పేస్తుంటారు**",
+    "వాళ్ళ పని అయిపోగానే నీ ఫోన్ కాల్స్ అన్నీ **ఇగ్నోర్ చేస్తారు**",
+    "నువ్వు సక్సెస్ అయితే మనసులో కుళ్లిపోయి పైకి **నటిస్తుంటారు**",
+    "నీ నిర్ణయాలన్నీ తప్పు అని నీలో నిత్యం **భయం పుట్టిస్తారు**"
+   ],
+   "bridge": [
+    "కేవలం ఒక ఫోన్ తో రోజుకి గంట పని చేసి ఇప్పుడు చాలా మంది ఆన్‌లైన్‌లో సంపాదిస్తున్నారు",
+    "ఈ సంపాదనతో మీ కుటుంబానికి మంచి భవిష్యత్తు, గౌరవం మరియు ఆర్థిక స్వేచ్ఛ దొరుకుతాయి"
+   ],
+   "cta": "want to know how to start earning from your phone? comment START",
+   "caption": "ఎవరు మీ శ్రేయోభిలాషి, ఎవరు మిమ్మల్ని వాడుకుంటున్నారో తెలుసుకోవడం చాలా ముఖ్యం.\n\nComment START\n\n#telugupsychology #bodylanguage #manipulation #lifeskills #selfimprovement #nextversiontelugu",
+   "labels": {
+    "topic_category": "power, status and respect (control any room, top 1 percent habits, how respected men behave)",
+    "title_style": "your habits decide your future: 'నీ అలవాట్లే నీ భవిష్యత్తును నిర్ణయిస్తాయి' (rich habit vs poor habit)",
+    "n_points": 5,
+    "layout": "bignum",
+    "pose": "pointing",
+    "char_style": "closeup",
+    "char_place": "top-left",
+    "music_track": "WhatsApp Audio 2026-12-16 at 12.37.37 PM (1).mpeg",
+    "char_size": "small",
+    "bridge_type": "easy earning path: with just a phone and 1 hour a day ordinary people now earn online every month",
+    "cta_type": "curiosity: want to know how to start earning from your phone? comment KEYWORD"
+   },
+   "music": "WhatsApp Audio 2026-12-16 at 12.37.37 PM (1).mpeg",
+   "why": {
+    "why_topic": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_layout": "testing (new idea)",
+    "why_n": "testing (new idea)",
+    "why_track": "testing (new idea)",
+    "why_style": "your setting: mostly close-up",
+    "why_bridge": "testing (new idea)",
+    "why_cta": "testing"
+   },
+   "made_on": "2026-12-23",
+   "folder": "posts/20261223-0138B",
+   "published": false
   }
  ],
  "playbook": [
-  "HOOK: Use sharp psychological callouts and hidden truths (e.g., 'ఎవడూ లెక్కచేయని నీరులాంటి హై స్టేటస్ మనుషులు') to drive maximum reach and high status appeal.",
-  "HOOK: Avoid question-based titles and passive emotional rants; frame titles as bold statements or hard-hitting revelations.",
-  "CONTENT: Focus core topics heavily on body language, psychology tricks, and high-status behavioral traits rather than helpless middle-class financial victimhood.",
+  "HOOK: Use bold psychological callouts, dark truths, or high-status behavioral traits to maximize reach and viral spread.",
+  "CONTENT: Focus core topics on body language, psychology tricks, and silent power dynamics rather than helpless financial victimhood or unemployment rants.",
   "CONTENT: Use 5 to 7 punchy, single-line points with bold keyword highlights to maximize readability and retention in 5-second formats.",
-  "CONTENT: Pair the mannequin character with serious, thinking, or explaining poses (avoiding stressed or sad poses) to preserve an authoritative tone.",
+  "CONTENT: Pair the mannequin character with serious, thinking, or explaining poses while completely avoiding stressed or sad expressions.",
   "SALES: Use 'Save' as the primary CTA for high-value educational posts and 'Share' for hard-hitting relatable psychological truths.",
-  "AVOID: Avoid long, depressing rants about unemployment or job stress that trigger low reach and drop engagement metrics to near zero.",
-  "AVOID: Avoid weak or generic sign lists that fail to spark shares or viral reach.",
-  "AVOID: Avoid 'Stressed' or 'Sad' character poses that project weakness; stick to 'Thinking' or 'Serious' expressions."
+  "AVOID: Avoid long, depressing rants about job stress, middle-class poverty, or unemployment that trigger low reach and dead engagement.",
+  "AVOID: Avoid 'Stressed' or 'Sad' character poses that project weakness; stick to 'Thinking' or 'Serious' expressions.",
+  "AVOID: Avoid weak question-based titles or passive emotional rants that fail to spark shares or viral reach."
  ],
  "baseline": {
   "reach": 4924,
@@ -2274,10 +2319,10 @@
  "market_date": "2026-12-17",
  "layout_hint": [],
  "winner_formulas": [
-  "title = secret/hard truth + bold adjective; points = direct behavioral observation + consequence",
-  "title = N signs / methods for hidden skill; points = specific micro-action + physical reaction cue",
-  "title = high status personality contrast; points = what they never do vs how they react silently"
+  "title = secret or hidden truth about a high-status trait; points = direct behavioral signs or psychological triggers with bold keywords",
+  "title = N signs that someone likes you or is reading you without them knowing; points = specific micro-actions (eyes, hands, voice) listed concisely",
+  "title = counter-intuitive bold statement on control or power; points = step-by-step silent reactions or mental discipline habits"
  ],
- "insight": "The data clearly shows that high-status psychology tricks, body-language analysis, and sharp behavioral truths dominate reach and shares, while depressing financial rants and question-based titles consistently fail. To win under the balanced goal, the writer must focus on empowering self-mastery frameworks rather than passive middle-class victimhood.",
- "learned_on": "2026-12-22"
+ "insight": "Data shows that reels focusing on empowering psychology tricks, body language, and high-status behaviors achieve massive reach (up to 5.0) and strong shares, whereas helpless financial victimhood and stress rants tank engagement. Keep mannequin poses strictly serious or thinking, and structure all text into sharp, single-line points with bold highlights.",
+ "learned_on": "2026-12-23"
 }
