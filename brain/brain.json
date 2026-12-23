@@ -450,7 +450,7 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.478,
+   "viral_score": 0.529,
    "final": true
   },
   {
@@ -509,7 +509,7 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.351,
+   "viral_score": 0.398,
    "final": true
   },
   {
@@ -570,7 +570,7 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.886,
+   "viral_score": 1.0,
    "final": true
   },
   {
@@ -631,7 +631,7 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.425,
+   "viral_score": 1.707,
    "final": true
   },
   {
@@ -693,7 +693,7 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.469,
+   "viral_score": 0.542,
    "final": true
   },
   {
@@ -754,7 +754,7 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.662,
+   "viral_score": 1.988,
    "final": true
   },
   {
@@ -816,7 +816,7 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.346,
+   "viral_score": 0.402,
    "final": true
   },
   {
@@ -878,7 +878,7 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.509,
+   "viral_score": 1.716,
    "final": true
   },
   {
@@ -940,7 +940,7 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.669,
+   "viral_score": 0.799,
    "final": true
   },
   {
@@ -1002,7 +1002,7 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.795,
+   "viral_score": 0.93,
    "final": true
   },
   {
@@ -1064,7 +1064,7 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.489,
+   "viral_score": 0.607,
    "final": true
   },
   {
@@ -1125,7 +1125,7 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.958,
+   "viral_score": 1.119,
    "final": true
   },
   {
@@ -1187,7 +1187,7 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 2.437,
+   "viral_score": 2.742,
    "final": true
   },
   {
@@ -1248,7 +1248,7 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.416,
+   "viral_score": 0.45,
    "final": true
   },
   {
@@ -1348,7 +1348,7 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.567,
+   "viral_score": 0.655,
    "final": true
   },
   {
@@ -1410,7 +1410,7 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.507
+   "viral_score": 0.545
   },
   {
    "id": "20261215-1813A",
@@ -1475,7 +1475,7 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.809
+   "viral_score": 1.751
   },
   {
    "id": "20261216-0835A",
@@ -1538,7 +1538,7 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.948
+   "viral_score": 1.817
   },
   {
    "id": "20261216-1226A",
@@ -1601,7 +1601,7 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.763
+   "viral_score": 1.603
   },
   {
    "id": "20261216-1253A",
@@ -1668,7 +1668,7 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.857
+   "viral_score": 0.931
   },
   {
    "id": "20261216-1406A",
@@ -1735,7 +1735,7 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.915
+   "viral_score": 0.902
   },
   {
    "id": "20261216-2343A",
@@ -1804,7 +1804,7 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.998
+   "viral_score": 1.104
   },
   {
    "id": "20261217-0330A",
@@ -1871,7 +1871,7 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.275
+   "viral_score": 1.488
   },
   {
    "id": "20261218-1943A",
@@ -1938,7 +1938,7 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.83
+   "viral_score": 1.685
   },
   {
    "id": "20261219-0005A",
@@ -2006,7 +2006,7 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.753
+   "viral_score": 0.939
   },
   {
    "id": "20261219-1856A",
@@ -2279,6 +2279,47 @@
    "published": true,
    "manual": true,
    "published_at": "2026-12-23T01:40:46.106917+05:30"
+  },
+  {
+   "id": "20261223-1431A",
+   "reel": "A",
+   "topic": "Evvaraina mee kalloki chustu matladutunte adi confidence ah leka attraction ah?",
+   "title": "కళ్లలోకి చూస్తూ మాట్లాడితే **అది నిజమైన ఆకర్షణేనా**",
+   "points": [
+    "మాట్లాడేటప్పుడు వాళ్ల **కనుపాపలు పెద్దవైతే** అది నూటికి నూరుపాళ్ల ఆకర్షణే",
+    "రెప్ప వేయకుండా **తీక్షణంగా చూస్తున్నారంటే** అక్కడ ఇంట్రెస్ట్ విపరీతంగా ఉన్నట్లే",
+    "చూపులు కలిసిన వెంటనే **సిగ్గుతో కిందకు చూడటం** లోతైన ఫీలింగ్ కి సైన్",
+    "మాట్లాడుతూ సడన్ గా **పెదవులపైకి చూడటం** వాళ్ల కోరికను బయటపెడుతుంది",
+    "నవ్వుతున్నప్పుడు కళ్ల చుట్టూ **చిన్న ముడతలు వస్తే** అది ప్యూర్ అట్రాక్షన్",
+    "ఎవరు లేని చోట కూడా **కంటిచూపు ఆపలేకపోతే** వాళ్లకు నువ్వంటే పిచ్చి"
+   ],
+   "bridge": null,
+   "cta": null,
+   "caption": "ఈ రీల్ ని ఈ విషయం కచ్చితంగా తెలుసుకోవాల్సిన ఫ్రెండ్ కి షేర్ చెయ్ 👇 సేవ్ చేసుకో.\n\n#telugupsychology #bodylanguage #attractiontips #telugufacts #mindreading #relationships",
+   "pinned_comment": "మీ కళ్లలోకి చూసి మాట్లాడేవాళ్ళు మీకు గుర్తుకొచ్చారా? కామెంట్ చెయ్ 👇",
+   "labels": {
+    "topic_category": "signs she or he likes you (eyes, hands, feet, voice, texting, how they behave around you, signs you look attractive)",
+    "title_style": "secret power: 'తెలియకుండా X చదవడం / గుర్తించడం ఎలా' (how to do X without them knowing)",
+    "n_points": 6,
+    "layout": "tag",
+    "pose": "explaining",
+    "char_style": "closeup",
+    "char_place": "middle-left",
+    "music_track": "WhatsApp Audio 2026-12-16 at 12.37.37 PM (2).mpeg",
+    "char_size": "medium"
+   },
+   "music": "WhatsApp Audio 2026-12-16 at 12.37.37 PM (2).mpeg",
+   "why": {
+    "why_topic": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_layout": "week test: this week every reel uses 'tag'",
+    "why_n": "testing (new idea)",
+    "why_track": "testing (new idea)",
+    "why_style": "fixed (one thing at a time)"
+   },
+   "made_on": "2026-12-23",
+   "folder": "posts/20261223-1431A",
+   "published": false
   }
  ],
  "playbook": [
