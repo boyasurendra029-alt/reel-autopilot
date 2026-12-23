@@ -2365,13 +2365,54 @@
    "published": true,
    "manual": true,
    "published_at": "2026-12-23T20:33:20.983878+05:30"
+  },
+  {
+   "id": "20261224-0116A",
+   "reel": "A",
+   "topic": "meeting lo evaraina mimmalni chudakapovadaniki asalu karanam valla interest a leda insecurity na",
+   "title": "వాళ్లు నిన్ను **చూడకపోవడానికి** అసలు కారణం!",
+   "points": [
+    "నువ్వు మాట్లాడుతుంటే వాళ్ళు **భుజాలను కాస్త కుదించుకుంటే** అభద్రతాభావం.",
+    "పదే పదే **పెన్నుతో శబ్దం చేస్తుంటే** వారికి అసలు ఆసక్తే లేదు.",
+    "నీ మాట వినగానే **గొంతు సర్దుకుంటే** నీ డామినెన్స్ చూసి బెదిరిపోయారు.",
+    "ఎదురుగా కాకుండా **గోడ గడియారం చూస్తుంటే** ఆ టాపిక్ బోర్ కొట్టినట్లే.",
+    "అనవసరంగా **డైరీలో రాసుకుంటున్నట్లు నటిస్తే** నీపై భయంతో కూడిన ఇన్ఫీరియారిటీ.",
+    "రూమ్ మొత్తం నవ్వినప్పుడు **దొంగచాటుగా పరిశీలిస్తే** నువ్వంటే విపరీతమైన భయం."
+   ],
+   "bridge": null,
+   "cta": null,
+   "caption": "మీటింగ్ లో మిమ్మల్ని కావాలనే చూడకుండా ఉండేవారి అసలు రంగు ఇదే.\nఈ డార్క్ సైకాలజీ నిజం తెలుసుకోవాల్సిన ఫ్రెండ్ కి షేర్ చెయ్ 👇 ఇప్పుడే సేవ్ చేసుకో!\n#psychologytelugu #bodylanguagetelugu #telugufacts #mindset #telugupodcast #darkpsychology",
+   "pinned_comment": "మీ ఆఫీస్ లో లేదా క్లాస్ లో ఇలాంటి వాళ్ళు ఎవరైనా ఉన్నారా? కామెంట్ చెయ్ 👇",
+   "labels": {
+    "topic_category": "catching lies and reading people (body language that exposes a liar, what eyes, hands and voice give away, how to read anyone without them knowing)",
+    "title_style": "what they really mean: 'ఆమె ఇలా అంటే అసలు అర్థం ఇదే' / 'మగవాళ్ల మాటల అసలు అర్థం'",
+    "n_points": 6,
+    "layout": "tag",
+    "pose": "shock",
+    "char_style": "closeup",
+    "char_place": "bottom-right",
+    "music_track": "WhatsApp Audio 2026-12-16 at 12.37.37 PM.mpeg",
+    "char_size": "small"
+   },
+   "music": "WhatsApp Audio 2026-12-16 at 12.37.37 PM.mpeg",
+   "why": {
+    "why_topic": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_layout": "week test: this week every reel uses 'tag'",
+    "why_n": "testing (new idea)",
+    "why_track": "testing (new idea)",
+    "why_style": "fixed (one thing at a time)"
+   },
+   "made_on": "2026-12-24",
+   "folder": "posts/20261224-0116A",
+   "published": false
   }
  ],
  "playbook": [
   "HOOK: Use bold psychological callouts, dark truths, or high-status behavioral traits to maximize reach and viral spread.",
-  "CONTENT: Focus core topics on body language, psychology tricks, and silent power dynamics rather than helpless financial victimhood or unemployment rants.",
+  "CONTENT: Focus core topics strictly on body language, psychology tricks, and silent power dynamics rather than helpless financial victimhood.",
   "CONTENT: Use 5 to 7 punchy, single-line points with bold keyword highlights to maximize readability and retention in 5-second formats.",
-  "CONTENT: Pair the mannequin character with serious, thinking, or explaining poses while completely avoiding stressed or sad expressions.",
+  "CONTENT: Pair the mannequin character exclusively with serious, thinking, or explaining poses while completely avoiding stressed or sad expressions.",
   "SALES: Use 'Save' as the primary CTA for high-value educational posts and 'Share' for hard-hitting relatable psychological truths.",
   "AVOID: Avoid long, depressing rants about job stress, middle-class poverty, or unemployment that trigger low reach and dead engagement.",
   "AVOID: Avoid 'Stressed' or 'Sad' character poses that project weakness; stick to 'Thinking' or 'Serious' expressions.",
@@ -2408,10 +2449,10 @@
  "market_date": "2026-12-17",
  "layout_hint": [],
  "winner_formulas": [
-  "title = secret or hidden truth about a high-status trait; points = direct behavioral signs or psychological triggers with bold keywords",
-  "title = N signs that someone likes you or is reading you without them knowing; points = specific micro-actions (eyes, hands, voice) listed concisely",
-  "title = counter-intuitive bold statement on control or power; points = step-by-step silent reactions or mental discipline habits"
+  "title = secret ability or dark truth with bold highlight; points = 5 to 7 body-language or behavioral signs with bold keyword phrases",
+  "title = high-status trait or control trick; points = step-by-step psychological actions using tag or poster layouts",
+  "title = counter-intuitive success mindset; points = direct cause-and-effect statements building self-reliance"
  ],
- "insight": "Data shows that reels focusing on empowering psychology tricks, body language, and high-status behaviors achieve massive reach (up to 5.0) and strong shares, whereas helpless financial victimhood and stress rants tank engagement. Keep mannequin poses strictly serious or thinking, and structure all text into sharp, single-line points with bold highlights.",
- "learned_on": "2026-12-23"
+ "insight": "Data shows that reels focusing on actionable psychology, body language, and high-status behaviors achieve massive reach (up to 5x) and high saves, whereas financial rants and stressed mannequin poses lead to algorithmic failure. Keeping characters in 'thinking' or 'serious' poses with bold keyword formatting inside short points drives the best balanced performance.",
+ "learned_on": "2026-12-24"
 }
