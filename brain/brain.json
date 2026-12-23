@@ -1339,7 +1339,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 172,
+   "age_hours": 196,
    "reach_24h": 2319,
    "powers": {
     "reach": 0.61,
@@ -1348,7 +1348,8 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.567
+   "viral_score": 0.567,
+   "final": true
   },
   {
    "id": "20261215-1640A",
@@ -1400,7 +1401,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 165,
+   "age_hours": 188,
    "reach_24h": 2774,
    "powers": {
     "reach": 0.79,
@@ -1465,7 +1466,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 163,
+   "age_hours": 187,
    "reach_24h": 12859,
    "powers": {
     "reach": 4.31,
@@ -1528,7 +1529,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 149,
+   "age_hours": 172,
    "reach_24h": 43397,
    "powers": {
     "reach": 5,
@@ -1591,7 +1592,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 145,
+   "age_hours": 169,
    "reach_24h": 57577,
    "powers": {
     "reach": 5,
@@ -1658,7 +1659,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 144,
+   "age_hours": 168,
    "reach_24h": 5256,
    "powers": {
     "reach": 1.37,
@@ -1725,7 +1726,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 143,
+   "age_hours": 167,
    "reach_24h": 8293,
    "powers": {
     "reach": 2.07,
@@ -1794,7 +1795,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 133,
+   "age_hours": 157,
    "reach_24h": 5457,
    "powers": {
     "reach": 1.42,
@@ -1861,7 +1862,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 130,
+   "age_hours": 154,
    "reach_24h": 5169,
    "powers": {
     "reach": 1.32,
@@ -1929,7 +1930,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 89,
+   "age_hours": 113,
    "powers": {
     "reach": 5,
     "spread": 0.6,
@@ -1996,7 +1997,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 85,
+   "age_hours": 109,
    "reach_24h": 2118,
    "powers": {
     "reach": 0.43,
