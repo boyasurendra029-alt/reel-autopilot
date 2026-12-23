@@ -2322,6 +2322,47 @@
    "published": true,
    "manual": true,
    "published_at": "2026-12-23T14:32:19.603094+05:30"
+  },
+  {
+   "id": "20261223-2031A",
+   "reel": "A",
+   "topic": "Conversations lo evaraina topic marustunnarante adi secret ga emaina dagutunnara?",
+   "title": "టాపిక్ మారుస్తున్నారా? **నిజం దాస్తున్నారని** ఇలా గుర్తుపట్టండి",
+   "points": [
+    "మాట్లాడేటప్పుడు అకస్మాత్తుగా **కనురెప్పలు వేగంగా** ఆడిస్తుంటే అది ఒత్తిడే.",
+    "సడన్ గా టాపిక్ మారిస్తూ **చూపును పక్కకు** తిప్పడం ఒక సంకేతం.",
+    "అడిగిన ప్రశ్నకు సమాధానం ఇవ్వకుండా **తిప్పి తిప్పి** మాట్లాడుతున్నారా?",
+    "వాళ్ల చేతులు తరచూ **ముఖం దగ్గరకు** వెళ్తున్నాయంటే అబద్ధం కావచ్చు.",
+    "ప్రశ్నించినప్పుడు **గొంతు స్వరంలో** మార్పు వస్తే అది కచ్చితంగా దాపరికమే.",
+    "చివరగా, వాళ్లు **ఉమ్మి మింగుతూ** కష్టంగా మాట్లాడుతున్నారంటే ఏదో సీక్రెట్ ఉంది."
+   ],
+   "bridge": null,
+   "cta": null,
+   "caption": "ప్రతి ఒక్కరూ తెలుసుకోవాల్సిన సైకాలజీ నిజాలు. ఈ రీల్ ని ఈ విషయం తెలియాల్సిన నీ ఫ్రెండ్ కి షేర్ చెయ్ మరియు సేవ్ చేసుకో. #psychologytelugu #bodylanguage #telugureels #mindreading #humanbehavior #nextversiontelugu",
+   "pinned_comment": "ఇలాంటి అనుభవం నీకు ఎప్పుడైనా ఎదురైందా? కామెంట్ చెయ్ 👇",
+   "labels": {
+    "topic_category": "what people mean when they say things (what she really means, what men's words mean, hidden meaning of common sentences and behaviours)",
+    "title_style": "secret power: 'తెలియకుండా X చదవడం / గుర్తించడం ఎలా' (how to do X without them knowing)",
+    "n_points": 6,
+    "layout": "tag",
+    "pose": "serious",
+    "char_style": "closeup",
+    "char_place": "middle-right",
+    "music_track": "WhatsApp Audio 2026-12-16 at 12.37.36 PM.mpeg",
+    "char_size": "small"
+   },
+   "music": "WhatsApp Audio 2026-12-16 at 12.37.36 PM.mpeg",
+   "why": {
+    "why_topic": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_layout": "week test: this week every reel uses 'tag'",
+    "why_n": "testing (new idea)",
+    "why_track": "testing (new idea)",
+    "why_style": "fixed (one thing at a time)"
+   },
+   "made_on": "2026-12-23",
+   "folder": "posts/20261223-2031A",
+   "published": false
   }
  ],
  "playbook": [
