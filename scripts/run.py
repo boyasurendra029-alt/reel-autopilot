@@ -7,7 +7,7 @@ python scripts/run.py preview A|B -> test design with sample text (no keys neede
 import shutil, sys
 from datetime import timedelta
 
-from common import POSTS, ROOT, load_brain, now, save_brain, telegram
+from common import CFG, POSTS, ROOT, load_brain, now, save_brain, telegram
 import brain as B
 import maker
 import sys as _s, pathlib as _p
@@ -36,6 +36,7 @@ SAMPLE = {
     "bridge": ["ఇవన్నీ తెలిసినా, సంపాదించే స్కిల్ లేకపోతే లైఫ్ మారదు.",
                "ఫోన్ తో రోజుకి 1 గంట నేర్చుకుంటే చాలు."],
     "cta": "ఫ్రీ రోడ్‌మ్యాప్ కావాలంటే 'START' అని కామెంట్ చేయండి",
+    "pinned_comment": "నీకు ఇందులో ఏది జరిగింది? కామెంట్ చెయ్ 👇",
     "caption": "ఇందులో నీకు ఎన్ని తెలుసు? 👇 Save చేసుకో, ఫ్రెండ్ కి షేర్ చెయ్.\n#telugu #psychology #bodylanguage #darkpsychology #selfimprovement #nextversion",
 }
 
@@ -55,8 +56,8 @@ def main():
                 print("🐢 Slow mode: skipping the morning reel today.")
                 save_brain(brain)
                 return
-            if reel == "B" and not ctl["sales"]:
-                print("⏸ Sales are OFF (Telegram): making a pure-value post instead of the sales post.")
+            if reel == "B" and (not ctl["sales"] or not CFG.get("sales_allowed", False)):
+                print("⏸ Sales are OFF (lock in config.yaml or Telegram): making a pure-value reel instead of the sales reel.")
                 reel = "A"
             plan = B.plan(brain, reel)
             print("📋 Plan:", plan)
@@ -73,7 +74,7 @@ def main():
             if reel == "A":
                 c.pop("bridge"); c.pop("cta")
             else:
-                c["points"] = c["points"][:4]
+                c["points"] = c["points"][:6]
             plan = {"reel": reel, "topic_category": "test", "title_style": "test",
                     "bridge_type": "test", "cta_type": "test",
                     "layout": __import__("os").environ.get("LAYOUT"), "n": len(c["points"])}

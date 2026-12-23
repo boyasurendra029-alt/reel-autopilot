@@ -31,7 +31,7 @@ def pick_topic(brain, category, avoid_today=()):
 Audience: {CFG['page']['audience']}.
 Topic family: {category}.
 This page's biggest reels (copy the FORMULA, never the words): {CFG.get('winners', [])}
-Ideas must be about OTHER PEOPLE, psychology, body language, attraction, power or hard truths: things a viewer can notice in a person today.
+Ideas must stay inside the topic family above (psychology of OTHER PEOPLE: signs of liking, catching lies and reading people, what people really mean): things a viewer can notice in a person today.
 NEVER about money, income, salary, side hustles, business or earning. Clean and respectful: nothing sexual.
 Write each topic as one short line in Tenglish (roman letters).
 Do NOT repeat or rephrase any of these already-used topics or old viral reels: {old_topics[-120:] + CFG.get('winners', [])}
@@ -146,15 +146,15 @@ def write_best(brain, plan, topic, feedback=""):
         view = [{"i": i, "title": d["title"], "points": d["points"]} for i, d in enumerate(valid)]
         res = gemini(f"""You are the harshest viral Instagram reel judge for a Telugu psychology page.
 The page's biggest reels (the winning formula): {CFG.get('winners', [])}
-Score each draft 1-10 on: hook (would a stranger stop scrolling?), specific (observable, testable today, not vague),
-fresh (nothing generic or already common), shareable (would he send or save it?).
+Score each draft 1-10 on: hook (would a stranger stop scrolling in the first 2 seconds? short question or secret power?), specific (observable, testable today, not vague),
+fresh (nothing generic or already common), shareable (would he send it to a friend or save it?), loop (is the LAST point the most surprising so people re-read?).
 Drafts: {json.dumps(view, ensure_ascii=False)}
-Return JSON: {{"scores": [{{"i": 0, "hook": 0, "specific": 0, "fresh": 0, "shareable": 0}}]}}""", temperature=0.2)
-        tot = {x["i"]: sum(x.get(m, 0) for m in ("hook", "specific", "fresh", "shareable")) for x in res.get("scores", [])
+Return JSON: {{"scores": [{{"i": 0, "hook": 0, "specific": 0, "fresh": 0, "shareable": 0, "loop": 0}}]}}""", temperature=0.2)
+        tot = {x["i"]: sum(x.get(m, 0) for m in ("hook", "specific", "fresh", "shareable", "loop")) for x in res.get("scores", [])
                if isinstance(x.get("i"), int) and 0 <= x["i"] < len(valid)}
         if tot:
             best = max(tot, key=tot.get)
-            print(f"  ⚖️ judge: {len(valid)} valid drafts, draft {best + 1} wins ({tot[best]}/40)")
+            print(f"  ⚖️ judge: {len(valid)} valid drafts, draft {best + 1} wins ({tot[best]}/50)")
             return valid[best]
     except Exception as e:
         print("  judge skipped:", e)
@@ -189,12 +189,16 @@ Write ONE text-image reel on the topic: "{topic}"
 Title style: {plan['title_style']}
 
 Structure:
-- TITLE: a secret-power or flattering hook, max 7 words, so it fits on two big lines. Wrap the 1-2 most powerful words in **double stars** (they become red).
+- TITLE = THE HOOK (the first 2 seconds decide everything): a short question or a secret power, MAX 6 words, readable in ONE second, so it fits on two big lines.
+  Wrap the 1-2 most powerful words in **double stars** (they become red).
 - {n} POINTS: each point is ONE short, confident, specific line of 7-11 words (never longer). Something the viewer can notice in a person or test today
   (a gesture, a sentence, a habit, a sign). Wrap the key phrase (2-4 words) of EVERY point in **double stars** (it becomes red).
-  Never write about money, income, salary, business or earning in the points.{sales}
+  Never write about money, income, salary, business or earning in the points.
+  LOOP RULE: the LAST point (number {n}) must be the most surprising, most useful sign of all, so people watch again to re-read it.
+  Never end with a weak summary.{sales}
 - pose: pick the character picture whose emotion best matches this reel, from {poses(plan.get('char_style')) or ["none"]}
-- caption: 2-3 short Telugu lines{' + "Comment ' + kw + '" line' if reel == 'B' else ' + ask to save/share'} + 6 hashtags.
+- caption: 2-3 short Telugu lines. One line MUST tell people to send it to a friend or save it (ex: "ఈ రీల్ ని ఈ విషయం తెలుసుకోవాల్సిన ఫ్రెండ్ కి షేర్ చెయ్ 👇" and "సేవ్ చేసుకో"){' + a "Comment ' + kw + '" line' if reel == 'B' else ''} + 6 hashtags.
+- pinned_comment: ONE short Telugu line that will be pinned as the first comment. A question that makes people answer (ex: "నీకు ఇందులో ఏది జరిగింది? కామెంట్ చెయ్ 👇").
 
 Lessons the brain learned from this page's real results (follow them):
 {rules}
@@ -203,7 +207,7 @@ Never use these words: {CFG['banned_words']}
 {avoid_block(brain)}
 {('FIX THESE PROBLEMS FROM YOUR LAST TRY: ' + feedback) if feedback else ''}
 
-Return JSON: {{"title": "...", "points": ["..."], "bridge": ["...", "..."], "cta": "...", "caption": "...", "pose": "..."}}
+Return JSON: {{"title": "...", "points": ["..."], "bridge": ["...", "..."], "cta": "...", "caption": "...", "pinned_comment": "...", "pose": "..."}}
 (bridge and cta only for this reel type: {'yes' if reel == 'B' else 'no, return empty'})"""
     return gemini(prompt)
 
@@ -223,8 +227,8 @@ def check(c, reel, n=None, brain=None):
     for w in CFG["banned_words"]:
         if w.lower() in text:
             problems.append(f"banned word used: {w}")
-    if len(c.get("title", "").split()) > 9:
-        problems.append("title too long (max 7 words)")
+    if len(c.get("title", "").split()) > 7:
+        problems.append("title too long: it must be readable in ONE second (max 6 words)")
     if "**" not in c.get("title", ""):
         problems.append("title has no **highlighted** word")
     pts = c.get("points", [])
@@ -249,6 +253,10 @@ def check(c, reel, n=None, brain=None):
             problems.append("bridge must be exactly 2 lines")
         if CFG["cta_keyword"].upper() not in (c.get("cta") or "").upper():
             problems.append(f"CTA must contain {CFG['cta_keyword']}")
+    if not re.search(r"షేర్|సేవ్|ఫ్రెండ్|స్నేహితు|share|save|send|పంపు", c.get("caption", ""), re.I):
+        problems.append("caption needs one line telling people to send this to a friend / save it")
+    if len((c.get("pinned_comment") or "").strip()) < 8:
+        problems.append("pinned_comment is missing (a short question that makes people comment)")
     if not re.search(r"[ఀ-౿]", c.get("title", "")):
         problems.append("title must be in Telugu script")
     if brain is not None:
@@ -474,12 +482,9 @@ def make_reel(brain, plan, content=None):
               "char_size": list(SIZES)[min(len(SIZES) - 1, list(SIZES).index(c["char_size"]) + fit.get("size", 0))]}
     if reel == "B":
         labels.update(bridge_type=plan["bridge_type"], cta_type=plan["cta_type"])
-    elif plan.get("engage"):
-        labels["engage"] = plan["engage"]
-        c["caption"] = boost.add_line(c["caption"], plan["engage"], CFG["page"]["handle"], lang="te")
     entry = {"id": stamp, "reel": reel, "topic": topic, "title": c["title"], "points": c["points"],
              "bridge": c.get("bridge") if reel == "B" else None, "cta": c.get("cta") if reel == "B" else None,
-             "caption": c["caption"], "labels": labels, "music": track or "silent",
+             "caption": c["caption"], "pinned_comment": (c.get("pinned_comment") or "").strip(), "labels": labels, "music": track or "silent",
              "why": {k: v for k, v in plan.items() if k.startswith("why_")},
              "made_on": now().strftime("%Y-%m-%d"), "folder": f"posts/{stamp}", "published": False}
     brain["posts"].append(entry)

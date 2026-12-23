@@ -65,6 +65,14 @@ def publish(brain):
     raise RuntimeError(f"Publishing failed: {last}")
 
 
+def pin_note(entry):
+    """Instagram does not let any tool pin a comment, so the comment is sent to you: paste, pin, reply fast."""
+    pc = (entry.get("pinned_comment") or "").strip()
+    if pc:
+        telegram("📌 PIN THIS COMMENT (first 10 minutes matter)\n1. Open the reel on Instagram -> comment this -> hold it -> Pin\n"
+                 "2. Reply to every comment in the first hour.\n\n" + pc)
+
+
 def send_to_telegram(entry):
     """TELEGRAM MODE: no Instagram token yet -> send the ready reel to you. You post it in 30 seconds."""
     kind = "Reel A (growth)" if entry["reel"] == "A" else "Reel B (sales, START)"
@@ -73,6 +81,7 @@ def send_to_telegram(entry):
                   f"4. Paste the caption from the next message → Share",
                   video=ROOT / entry["folder"] / "reel.mp4")
     ok = telegram(entry["caption"]) and ok  # separate message = easy to copy
+    pin_note(entry)
     if not ok:
         raise RuntimeError("Could not send the reel to Telegram. Check TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID secrets.")
     entry.update(published=True, manual=True, published_at=now().isoformat())
@@ -92,5 +101,6 @@ def send_to_buffer(entry):
     entry.update(published=True, buffer_id=pid, published_at=now().isoformat())
     telegram(f"✅ Reel {entry['reel']} sent to Buffer → posting on Instagram now\n"
              f"Topic: {entry['topic']}\nTesting: {entry['labels']}", photo=ROOT / entry["folder"] / "reel.jpg")
+    pin_note(entry)
     print(f"🚀 Sent reel {entry['reel']} to Buffer: {pid}")
     return entry

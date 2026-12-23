@@ -280,7 +280,12 @@ def plan(brain, reel):
     p["topic_category"], p["why_topic"] = choose(brain, "topic_category", CFG["topic_categories"], "viral_score",
                                                  avoid=recent_cats)       # never the same family 3 times in a row
     p["title_style"], p["why_title"] = choose(brain, "title_style", CFG["title_styles"], "viral_score")
-    p["layout"], p["why_layout"] = pick_layout(brain, LAYOUTS)
+    wk = (CFG.get("week_test") or {}).get("layouts")
+    if wk:   # ONE THING AT A TIME: the layout is fixed for the whole week (rotates weekly), so only the topic family is tested
+        p["layout"] = wk[now().isocalendar()[1] % len(wk)]
+        p["why_layout"] = f"week test: this week every reel uses '{p['layout']}'"
+    else:
+        p["layout"], p["why_layout"] = pick_layout(brain, LAYOUTS)
     lo, hi = (CFG["reels"][reel]["points"] if isinstance(CFG["reels"][reel]["points"], (list, tuple))
               else [CFG["reels"][reel]["points"]] * 2)
     p["n"], p["why_n"] = choose(brain, "n_points", list(range(lo, hi + 1)), "viral_score", reel)   # brain learns the best point count
@@ -294,15 +299,17 @@ def plan(brain, reel):
     styles = sorted(char_catalog())
     if styles:
         w = CFG.get("char_style_weights") or {}
-        if any(k in w for k in styles):     # fixed mix chosen by you: mostly close-up characters
+        fixed = CFG.get("fixed_char_style")
+        if fixed:                           # one thing at a time: the character style never changes
+            p["char_style"] = fixed if fixed in styles else styles[0]
+            p["why_style"] = "fixed (one thing at a time)"
+        elif any(k in w for k in styles):     # fixed mix chosen by you: mostly close-up characters
             p["char_style"] = random.choices(styles, weights=[max(float(w.get(k, 0.05)), 0.01) for k in styles])[0]
             p["why_style"] = "your setting: mostly close-up"
         else:                               # no fixed mix: the brain learns which one the audience likes
             p["char_style"], p["why_style"] = choose(brain, "char_style", styles, "viral_score")
     if reel == "B":
         p["bridge_type"], p["why_bridge"], p["cta_type"], p["why_cta"] = choose_pair(brain)
-    else:   # pure-value reels: test a soft caption line that asks for a save / share / follow
-        p["engage"], p["why_engage"] = choose(brain, "engage", ENGAGE_OPTIONS, "viral_score", "A")
     p["playbook"] = brain.get("playbook", [])
     p["winners"] = brain.get("winner_formulas", [])
     return p
