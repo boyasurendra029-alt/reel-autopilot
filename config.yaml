@@ -5,7 +5,7 @@
 
 page:
   handle: "@nextversion_telugu"
-  audience: "18-35 Telugu people (students, job holders, young men and women) in AP & Telangana who love psychology, body language, attraction, people-reading, power, status and self-improvement"
+  audience: "18-35 Telugu people (students, job holders, young men and women) in AP & Telangana who love psychology, body language, attraction, people-reading and what people really mean"
   language_style: >
     Spoken Telugu in Telugu script, like friends talk. Common English words are OK
     but write them in Telugu script (ex: జాబ్, సాలరీ, ఫోన్). Short, punchy, relatable, emotional.
@@ -32,30 +32,21 @@ banned_words:                   # these words will NEVER appear in a reel
 # ---------------- REELS ----------------
 # A = pure content (growth).  B = pure content + bridge + CTA (sales)
 reels:
-  A: { points: [5, 7] }         # viral reels had 5-7 points (7 signs, 6 points, 5 ways, 8 truths)
-  B: { points: [4, 5] }         # + 2 lines bridge + CTA
+  A: { points: [6, 6] }         # ONE-THING-AT-A-TIME test: fixed 6 points
+  B: { points: [6, 6] }         # + 2 lines bridge + CTA
 video_seconds: 5
 
-# Topic world: pure content that money-minded people love (NOT teaching the skills)
-topic_categories:               # families copied from the page's own viral reels (8.7M, 4.4M, 2.7M, 2.3M, 1.9M, 1.2M)
-  - how to read people without them knowing (body language, eyes, hands, voice, lies)
-  - signs of attraction and liking (signs she likes you, signs you look attractive, what her behaviour means)
-  - women psychology and mens psychology (what she really means, what men hide)
-  - dark psychology and manipulation awareness (how people manipulate you and how to spot it)
-  - power, status and respect (control any room, top 1 percent habits, how respected men behave)
-  - hard truths about life and people (8 harsh truths, fake friends, why people change)
-  - habits and choices that decide your future (rich habits vs poor habits, small choices that shape life)
-  - psychology tricks and facts (simple tricks that work on any person)
+# Topic world: PSYCHOLOGY ONLY (3 families). Your own grid showed these beat every corporate / job / fear / money / habit reel.
+topic_categories:
+  - signs she or he likes you (eyes, hands, feet, voice, texting, how they behave around you, signs you look attractive)
+  - catching lies and reading people (body language that exposes a liar, what eyes, hands and voice give away, how to read anyone without them knowing)
+  - what people mean when they say things (what she really means, what men's words mean, hidden meaning of common sentences and behaviours)
 
-title_styles:
-  - "secret ability: 'తెలియకుండా X చదవడం / గుర్తించడం ఎలా' (how to do X without them knowing)"
+title_styles:                   # the TITLE is the hook: a question or a secret power, max 6 words, readable in one second
+  - "secret power: 'తెలియకుండా X చదవడం / గుర్తించడం ఎలా' (how to do X without them knowing)"
   - "N signs (… సంకేతాలు): signs she likes you / you are attractive / someone is lying"
-  - "top 1 percent: 'టాప్ 1% లో ఉండాలంటే ఇలా చేయాలి'"
-  - "N hard truths (కఠినమైన నిజాలు) nobody tells you"
-  - "any room control: 'ఏ రూమ్ నైనా కంట్రోల్ చేసే N మార్గాలు'"
-  - "dark psychology: 'డార్క్ సైకాలజీ రహస్యాలు' / what she really means when she says X"
-  - "your habits decide your future: 'నీ అలవాట్లే నీ భవిష్యత్తును నిర్ణయిస్తాయి' (rich habit vs poor habit)"
-  - "psychology tricks: 'సైకాలజీ ట్రిక్స్' that work on anyone"
+  - "question hook: 'ఆమె నిన్ను ఇష్టపడుతోందా?' / 'అతను అబద్ధం చెబుతున్నాడా?' (one short question)"
+  - "what they really mean: 'ఆమె ఇలా అంటే అసలు అర్థం ఇదే' / 'మగవాళ్ల మాటల అసలు అర్థం'"
 
 bridge_types:                   # the bridge makes the viewer think about the BENEFIT OF EARNING MONEY
   - "extra income: people with one online skill earn a second income from the phone, while others stay stuck on one salary"
@@ -75,44 +66,34 @@ cta_types:
 # Views of the page's biggest reels. The writer copies the FORMULA (topic family + hook + structure), never the words.
 winners:
   - "8.7M  తెలియకుండా మనుషులను చదవడం ఎలా: (6 body-language signs, each one short line)"
-  - "4.4M  టాప్ 1% లో ఉండాలంటే ఇలా చేయాలి! (power / status habits)"
-  - "2.7M  ఏ రూమ్ నైనా కంట్రోల్ చేసే 5 మార్గాలు"
-  - "2.3M  సైకాలజీ ట్రిక్స్ (6 tricks that work on anyone)"
   - "1.9M  మగవాళ్ల మాటలు: (what men's words mean)"
   - "1.2M  మీరు ఆకర్షణీయంగా ఉన్నారనడానికి 7 సంకేతాలు"
   - "1.2M  స్త్రీల డార్క్ సైకాలజీ రహస్యాలు"
-  - "957K  8 కఠినమైన నిజాలు"
-  - "934K  నీ అలవాట్లే నీ భవిష్యత్తును నిర్ణయిస్తాయి (bad habits vs good habits)"
-weak_examples: "the automation's old reels (1.6K - 22K): corporate companies hide this truth, phone 7 hours, salary pain signs, money / income / side-hustle posts, rupee figures, comment START posts, long paragraph points. Never write like this."
+  - "192K  signs a girl likes you (the grid's best recent reel)"
+  - "147K  catching a lie (second best recent reel)"
+weak_examples: "the automation's old reels (1.6K - 22K): corporate / job / fear / habit / discipline posts (3K-28K views), money / income / side-hustle posts, rupee figures, comment START posts, long paragraph points. Never write like this."
 seed_rules:
-  - "PROVEN: topics about OTHER PEOPLE (reading people, attraction, what she/he means, manipulation, power, status) got 100x more views than money, salary, discipline or phone-time topics. Never write about earning, income, salary, side hustles or rupees."
-  - "PROVEN: the title promises a secret power or a flattering fact ('without them knowing', 'signs you are attractive', 'top 1%', 'control any room', 'hard truths'). Max 7 words, one or two key words in red."
+  - "PROVEN: topics about OTHER PEOPLE (reading people, attraction, what she/he means, manipulation, power, status) got 100x more views than money, salary, discipline or phone-time topics. Never write about earning, income, salary, side hustles or rupees. ONLY 3 families: signs she/he likes you, catching lies and reading people, what people mean when they say things."
+  - "PROVEN: the title promises a secret power or a flattering fact ('without them knowing', 'signs she likes you', 'is he lying?'). The title IS the hook: a question or a secret power, max 6 words, readable in ONE second, one or two key words in red."
   - "PROVEN: 5 to 7 points. Every point is ONE short, clear, confident line of 7 to 11 words with the key phrase highlighted. Big readable text beats long text."
   - "PROVEN: points are observable and specific (a gesture, a sentence, a habit) so the viewer can test it on someone today. Examples: eyes more than 3 seconds, crossed arms, voice drops at the end."
   - "PROVEN: the viewer gets power or insight about people and thinks 'I must save this' or 'I must send this to a friend'. Write for saves and shares."
+  - "LOOP: the LAST point is the most surprising or most useful sign of all, so viewers watch again to re-read it. Put your best idea last, never a weak summary."
+  - "SAVES AND SHARES: write so the viewer sends it to a friend or saves it. The caption has one line that tells them to (send this to the friend who needs it / save this for later)."
   - "PROVEN: no sales words, no price, no earning promise inside value reels."
 
 # Starting knowledge (expected viral score, 1.0 = normal). The brain starts from your real results instead of from zero,
 # then real results from new reels take over. Higher = tried more often at the start.
 priors:
   topic_category:
-    "how to read people without them knowing (body language, eyes, hands, voice, lies)": 3.0
-    "signs of attraction and liking (signs she likes you, signs you look attractive, what her behaviour means)": 2.6
-    "women psychology and mens psychology (what she really means, what men hide)": 2.6
-    "dark psychology and manipulation awareness (how people manipulate you and how to spot it)": 2.4
-    "power, status and respect (control any room, top 1 percent habits, how respected men behave)": 2.8
-    "hard truths about life and people (8 harsh truths, fake friends, why people change)": 1.8
-    "habits and choices that decide your future (rich habits vs poor habits, small choices that shape life)": 1.5
-    "psychology tricks and facts (simple tricks that work on any person)": 2.2
+    "signs she or he likes you (eyes, hands, feet, voice, texting, how they behave around you, signs you look attractive)": 3.0
+    "catching lies and reading people (body language that exposes a liar, what eyes, hands and voice give away, how to read anyone without them knowing)": 3.0
+    "what people mean when they say things (what she really means, what men's words mean, hidden meaning of common sentences and behaviours)": 2.6
   title_style:
-    "secret ability: 'తెలియకుండా X చదవడం / గుర్తించడం ఎలా' (how to do X without them knowing)": 3.0
-    "N signs (… సంకేతాలు): signs she likes you / you are attractive / someone is lying": 2.4
-    "top 1 percent: 'టాప్ 1% లో ఉండాలంటే ఇలా చేయాలి'": 2.8
-    "N hard truths (కఠినమైన నిజాలు) nobody tells you": 1.8
-    "any room control: 'ఏ రూమ్ నైనా కంట్రోల్ చేసే N మార్గాలు'": 2.6
-    "dark psychology: 'డార్క్ సైకాలజీ రహస్యాలు' / what she really means when she says X": 2.2
-    "your habits decide your future: 'నీ అలవాట్లే నీ భవిష్యత్తును నిర్ణయిస్తాయి' (rich habit vs poor habit)": 1.5
-    "psychology tricks: 'సైకాలజీ ట్రిక్స్' that work on anyone": 2.2
+    "secret power: 'తెలియకుండా X చదవడం / గుర్తించడం ఎలా' (how to do X without them knowing)": 3.0
+    "N signs (… సంకేతాలు): signs she likes you / you are attractive / someone is lying": 2.6
+    "question hook: 'ఆమె నిన్ను ఇష్టపడుతోందా?' / 'అతను అబద్ధం చెబుతున్నాడా?' (one short question)": 2.4
+    "what they really mean: 'ఆమె ఇలా అంటే అసలు అర్థం ఇదే' / 'మగవాళ్ల మాటల అసలు అర్థం'": 2.4
 
   layout:                       # poster / tag copy your biggest viral reels, so they start ahead
     poster: 2.0
@@ -121,11 +102,18 @@ priors:
     bignum: 1.2
     statement: 0.9
 
-# Character picture mix. closeup = head + shoulders, full = full body. 0.8 / 0.2 = 8 of 10 reels use the close-up.
-# To let the brain decide again, delete these 3 lines.
-char_style_weights:
-  closeup: 0.8
-  full: 0.2
+
+# ---------------- SALES LOCK ----------------
+# Sales stay OFF until your reels regularly reach 100K+. While false, every reel is pure value, even if Telegram says /sales on.
+# When you are ready: change false to true here (and send /sales on in Telegram).
+sales_allowed: false
+
+# ---------------- ONE THING AT A TIME ----------------
+# Each week ONLY the topic family (and title) changes. The layout is fixed for the whole week and rotates the next week,
+# the character style is always the same, 6 points every time. So a result can only come from the one thing you tested.
+week_test:
+  layouts: [poster, tag, classic]
+fixed_char_style: closeup       # close-up character on every reel (falls back to full if there is no close-up)
 
 # ---------------- LOOK ----------------
 theme:                          # only ONE background colour, text only black + red
@@ -146,6 +134,7 @@ brain:
   min_tries: 3                  # an idea must be tried 3 times before it can be called a winner
   score_after_hours: 48         # wait this long before judging a reel
   topic_similarity_limit: 0.78  # 0-1. lower = stricter "never repeat" (was 0.86)
+  weights: {reach: 0.25, spread: 0.35, value: 0.30, follow: 0.10}   # SAVES and SHARES count more than views
   drafts: 3                     # the writer makes 3 different drafts, repeats are thrown out, an AI judge picks the best
 
 # ---------------- AI (free) ----------------
