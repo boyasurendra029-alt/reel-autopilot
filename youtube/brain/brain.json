@@ -182,11 +182,11 @@
    },
    "age_hours": 241,
    "powers": {
-    "reach": 2.53,
+    "reach": 2.52,
     "value": 1.08
    },
-   "viral_score": 1.972,
-   "hook_score": 1.805,
+   "viral_score": 1.967,
+   "hook_score": 1.801,
    "final": true
   },
   {
@@ -247,11 +247,11 @@
    },
    "age_hours": 241,
    "powers": {
-    "reach": 4.02,
+    "reach": 4.01,
     "value": 3.06
    },
-   "viral_score": 3.65,
-   "hook_score": 3.54,
+   "viral_score": 3.642,
+   "hook_score": 3.533,
    "final": true
   },
   {
@@ -372,8 +372,8 @@
     "reach": 1.14,
     "value": 1.79
    },
-   "viral_score": 1.393,
-   "hook_score": 1.468,
+   "viral_score": 1.391,
+   "hook_score": 1.466,
    "final": true
   },
   {
@@ -508,11 +508,11 @@
    },
    "age_hours": 257,
    "powers": {
-    "reach": 2.05,
+    "reach": 2.04,
     "value": 1.0
    },
-   "viral_score": 1.646,
-   "hook_score": 1.525,
+   "viral_score": 1.642,
+   "hook_score": 1.521,
    "final": true
   },
   {
@@ -725,8 +725,8 @@
     "reach": 1.11,
     "value": 2.46
    },
-   "viral_score": 1.63,
-   "hook_score": 1.785,
+   "viral_score": 1.627,
+   "hook_score": 1.783,
    "final": true
   },
   {
@@ -797,13 +797,14 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 237,
+   "age_hours": 256,
    "powers": {
     "reach": 0.0,
     "value": 0.0
    },
    "viral_score": 0.0,
-   "hook_score": 0.0
+   "hook_score": 0.0,
+   "final": true
   },
   {
    "id": "20261213-1016B",
@@ -865,16 +866,17 @@
    "metrics": {
     "likes": 22.0,
     "comments": 0,
-    "views": 19664.0,
-    "reach": 19664.0
+    "views": 19698.0,
+    "reach": 19698.0
    },
-   "age_hours": 231,
+   "age_hours": 249,
    "powers": {
     "reach": 5,
-    "value": 1.6
+    "value": 1.59
    },
-   "viral_score": 3.691,
-   "hook_score": 3.298
+   "viral_score": 3.69,
+   "hook_score": 3.297,
+   "final": true
   },
   {
    "id": "20261214-0334A",
@@ -938,16 +940,16 @@
    "metrics": {
     "likes": 2.0,
     "comments": 0,
-    "views": 271.0,
-    "reach": 271.0
+    "views": 276.0,
+    "reach": 276.0
    },
-   "age_hours": 213,
+   "age_hours": 232,
    "powers": {
     "reach": 0.13,
     "value": 5
    },
-   "viral_score": 2.003,
-   "hook_score": 2.565
+   "viral_score": 2.004,
+   "hook_score": 2.566
   },
   {
    "id": "20261214-0924B",
@@ -1012,7 +1014,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 208,
+   "age_hours": 226,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1082,16 +1084,16 @@
    "metrics": {
     "likes": 4.0,
     "comments": 0,
-    "views": 2088.0,
-    "reach": 2088.0
+    "views": 2095.0,
+    "reach": 2095.0
    },
-   "age_hours": 177,
+   "age_hours": 196,
    "powers": {
     "reach": 1.0,
-    "value": 2.73
+    "value": 2.72
    },
-   "viral_score": 1.667,
-   "hook_score": 1.867
+   "viral_score": 1.663,
+   "hook_score": 1.862
   },
   {
    "id": "20261216-0802A",
@@ -1159,7 +1161,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 161,
+   "age_hours": 180,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1231,7 +1233,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 157,
+   "age_hours": 176,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1303,16 +1305,16 @@
    "metrics": {
     "likes": 13.0,
     "comments": 0,
-    "views": 13879.0,
-    "reach": 13879.0
+    "views": 13922.0,
+    "reach": 13922.0
    },
-   "age_hours": 142,
+   "age_hours": 161,
    "powers": {
     "reach": 5,
-    "value": 1.34
+    "value": 1.33
    },
-   "viral_score": 3.591,
-   "hook_score": 3.168
+   "viral_score": 3.589,
+   "hook_score": 3.166
   },
   {
    "id": "20261217-1908A",
@@ -1434,16 +1436,16 @@
    "metrics": {
     "likes": 7.0,
     "comments": 0,
-    "views": 14337.0,
-    "reach": 14337.0
+    "views": 14699.0,
+    "reach": 14699.0
    },
-   "age_hours": 102,
+   "age_hours": 121,
    "powers": {
     "reach": 5,
-    "value": 0.7
+    "value": 0.68
    },
-   "viral_score": 3.345,
-   "hook_score": 2.848
+   "viral_score": 3.338,
+   "hook_score": 2.84
   },
   {
    "id": "20261218-2317B",
@@ -1572,7 +1574,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 79,
+   "age_hours": 97,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1640,16 +1642,16 @@
    "metrics": {
     "likes": 1.0,
     "comments": 0,
-    "views": 284.0,
-    "reach": 284.0
+    "views": 324.0,
+    "reach": 324.0
    },
-   "age_hours": 74,
+   "age_hours": 93,
    "powers": {
-    "reach": 0.14,
-    "value": 5
+    "reach": 0.15,
+    "value": 4.4
    },
-   "viral_score": 2.007,
-   "hook_score": 2.568
+   "viral_score": 1.789,
+   "hook_score": 2.279
   },
   {
    "id": "20261220-1815A",
@@ -1715,7 +1717,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 55,
+   "age_hours": 73,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1786,16 +1788,16 @@
    "metrics": {
     "likes": 0,
     "comments": 0,
-    "views": 466.0,
-    "reach": 466.0
+    "views": 995.0,
+    "reach": 995.0
    },
-   "age_hours": 50,
+   "age_hours": 69,
    "powers": {
-    "reach": 0.22,
+    "reach": 0.47,
     "value": 0.0
    },
-   "viral_score": 0.137,
-   "hook_score": 0.112
+   "viral_score": 0.292,
+   "hook_score": 0.237
   },
   {
    "id": "20261221-2128A",
@@ -1862,7 +1864,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 27
+   "age_hours": 46
   },
   {
    "id": "20261222-0243B",
@@ -1923,12 +1925,12 @@
    "published_at": "2026-12-22T02:49:31.905403+05:30",
    "video_id": "obrHZySUG0Y",
    "metrics": {
-    "likes": 0,
-    "comments": 0,
-    "views": 0,
-    "reach": 0
+    "likes": 12.0,
+    "comments": 1.0,
+    "views": 15287.0,
+    "reach": 15287.0
    },
-   "age_hours": 22
+   "age_hours": 41
   },
   {
    "id": "20261222-2001A",
@@ -1986,6 +1988,62 @@
    "published": true,
    "manual": true,
    "published_at": "2026-12-22T20:07:15.238654+05:30"
+  },
+  {
+   "id": "20261223-1942A",
+   "reel": "A",
+   "topic": "Intlo 'Vastu' prakaram east face lo em unte lakshmi kataksham? Elders cheppe 4 secret vastu rules: 1. Entrance clean ga undali, 2. Tulasi chettu undali, 3. Bright light undali, 4. Heavy furniture voddu.",
+   "title": "తూర్పు దిశలో ఇవి ఉంటే **ధనలాభం** పక్కా!",
+   "points": [
+    "పెద్దల నమ్మకం ప్రకారం తూర్పు వైపు ఎప్పుడూ బరువు ఉండకూడదు",
+    "ఈ దిశలో భారీ సోఫాలు లేదా అల్మారాలు అస్సలు పెట్టకండి",
+    "గాలి, వెలుతురు ధారాళంగా వచ్చేలా కిటికీలు ఏర్పాటు చేయాలి",
+    "తులసి మొక్కను తూర్పు లేదా ఈశాన్యంలో ఉంచడం శ్రేయస్కరం",
+    "ఇంటికి వచ్చే సానుకూల శక్తి ఈ దిశ నుంచే ఎక్కువగా వస్తుంది",
+    "ఉదయం పూట వచ్చే సూర్యరశ్మి ఇంట్లోకి నేరుగా తగలాలి",
+    "ఈ వాస్తు సూత్రాలు పాటిస్తే ఆర్థిక ఇబ్బందులు తొలగిపోతాయి"
+   ],
+   "yt_title": "తూర్పు దిశలో ఈ తప్పులు అసలు చేయకండి! #shorts",
+   "description": "తూర్పు వైపు ఏది ఉంటే మంచిది? పెద్దలు చెప్పిన వాస్తు నియమాలు.\n\nఈ వీడియో నచ్చితే తప్పకుండా షేర్ చేయండి.\n\n#shorts #telugu #eastvastutips #vastuforwealth #teluguvaastu",
+   "tags": [
+    "east vastu tips",
+    "vastu for wealth",
+    "telugu vaastu",
+    "home decor vastu",
+    "positive energy tips",
+    "vastu beliefs",
+    "telugu podcast",
+    "telugu one originals",
+    "think telugu podcast",
+    "telugu channel",
+    "telugu",
+    "telugu shorts",
+    "తెలుగు"
+   ],
+   "labels": {
+    "niche": "beliefs_traits",
+    "format": "signs_beliefs",
+    "look": "torn",
+    "accent": "#E65100",
+    "title_style": "if you can't do these...",
+    "photos": "1",
+    "hook_type": "curiosity",
+    "title_len": "medium (6-8 words)",
+    "has_number": "no",
+    "is_question": "no"
+   },
+   "why": {
+    "why_niche": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_title_len": "proven winner",
+    "why_photos": "proven winner",
+    "why_format": "testing (new idea)",
+    "why_look": "experiment"
+   },
+   "music": "calm6.mp3",
+   "made_on": "2026-12-23",
+   "folder": "youtube/posts/20261223-1942A",
+   "published": false
   }
  ],
  "playbook": [
@@ -2003,7 +2061,7 @@
   "HOOK: Structure the initial frame to instantly trigger psychological validation or hidden curiosity."
  ],
  "baseline": {
-  "reach": 2088.0,
+  "reach": 2095.0,
   "value": 0.701
  },
  "last_report": "2026-12-20",
@@ -2043,7 +2101,8 @@
   "usYeJcgp3cgws",
   "us7ijNaKTWm5c",
   "usmNiwYRn3el0",
-  "usFAdCXwJIqvI"
+  "usFAdCXwJIqvI",
+  "usEleyBNnodCY"
  ],
  "active_powers": [
   "reach",
