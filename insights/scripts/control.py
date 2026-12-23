@@ -54,9 +54,8 @@ def load():
     except Exception:
         s = {}
     out = {**DEFAULT, **s}
-    if not out["started"]:  # first ever run: sales OFF for the first 14 days
+    if not out["started"]:  # first ever run
         out["started"] = now().date().isoformat()
-        out["sales_on_date"] = (now().date() + timedelta(days=14)).isoformat()
     return out
 
 
@@ -77,6 +76,7 @@ def tg_send(text):
 
 def auto_turn_on(s):
     """sales_on_date reached -> sales ON automatically."""
+    return False   # sales NEVER turn on by a date any more: only /sales on (and sales_allowed in config.yaml)
     d = s.get("sales_on_date")
     if d and not s["sales"] and now().date() >= datetime.fromisoformat(d).date():
         s["sales"], s["sales_on_date"] = True, None
@@ -190,7 +190,7 @@ def handle(s, text):
     if cmd == "/sales":
         if arg and arg[0] == "on":
             s["sales"], s["sales_on_date"] = True, None
-            return "💰 Sales posts ON. From the next B post: value + bridge + START."
+            return "💰 Sales switch ON. NOTE: reels stay pure value until sales_allowed is true in config.yaml (the 100K+ lock)."
         if arg and arg[0] == "off":
             days = int(arg[1]) if len(arg) > 1 and arg[1].isdigit() else 0
             s["sales"] = False
