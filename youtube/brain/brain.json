@@ -53,10 +53,10 @@
    "age_hours": 242,
    "powers": {
     "reach": 5,
-    "value": 0.77
+    "value": 0.87
    },
-   "viral_score": 3.373,
-   "hook_score": 2.885,
+   "viral_score": 3.412,
+   "hook_score": 2.935,
    "final": true
   },
   {
@@ -118,10 +118,10 @@
    "age_hours": 242,
    "powers": {
     "reach": 5,
-    "value": 1.76
+    "value": 1.98
    },
-   "viral_score": 3.752,
-   "hook_score": 3.378,
+   "viral_score": 3.84,
+   "hook_score": 3.492,
    "final": true
   },
   {
@@ -182,11 +182,11 @@
    },
    "age_hours": 241,
    "powers": {
-    "reach": 2.52,
-    "value": 1.08
+    "reach": 3.42,
+    "value": 1.22
    },
-   "viral_score": 1.967,
-   "hook_score": 1.801,
+   "viral_score": 2.573,
+   "hook_score": 2.319,
    "final": true
   },
   {
@@ -247,11 +247,11 @@
    },
    "age_hours": 241,
    "powers": {
-    "reach": 4.01,
-    "value": 3.06
+    "reach": 5,
+    "value": 3.46
    },
-   "viral_score": 3.642,
-   "hook_score": 3.533,
+   "viral_score": 4.406,
+   "hook_score": 4.228,
    "final": true
   },
   {
@@ -369,11 +369,11 @@
    "age_hours": 255,
    "video_id": "BSkVGe-2a8g",
    "powers": {
-    "reach": 1.14,
-    "value": 1.79
+    "reach": 1.55,
+    "value": 2.02
    },
-   "viral_score": 1.391,
-   "hook_score": 1.466,
+   "viral_score": 1.73,
+   "hook_score": 1.785,
    "final": true
   },
   {
@@ -508,11 +508,11 @@
    },
    "age_hours": 257,
    "powers": {
-    "reach": 2.04,
-    "value": 1.0
+    "reach": 2.77,
+    "value": 1.13
    },
-   "viral_score": 1.642,
-   "hook_score": 1.521,
+   "viral_score": 2.139,
+   "hook_score": 1.95,
    "final": true
   },
   {
@@ -578,10 +578,10 @@
    "age_hours": 251,
    "powers": {
     "reach": 5,
-    "value": 1.87
+    "value": 2.11
    },
-   "viral_score": 3.794,
-   "hook_score": 3.433,
+   "viral_score": 3.887,
+   "hook_score": 3.553,
    "final": true
   },
   {
@@ -649,11 +649,11 @@
    },
    "age_hours": 255,
    "powers": {
-    "reach": 0.04,
+    "reach": 0.06,
     "value": 0.0
    },
-   "viral_score": 0.027,
-   "hook_score": 0.022,
+   "viral_score": 0.037,
+   "hook_score": 0.03,
    "final": true
   },
   {
@@ -722,11 +722,11 @@
    },
    "age_hours": 248,
    "powers": {
-    "reach": 1.11,
-    "value": 2.46
+    "reach": 1.5,
+    "value": 2.78
    },
-   "viral_score": 1.627,
-   "hook_score": 1.783,
+   "viral_score": 1.992,
+   "hook_score": 2.139,
    "final": true
   },
   {
@@ -872,10 +872,10 @@
    "age_hours": 249,
    "powers": {
     "reach": 5,
-    "value": 1.59
+    "value": 1.8
    },
-   "viral_score": 3.69,
-   "hook_score": 3.297,
+   "viral_score": 3.769,
+   "hook_score": 3.4,
    "final": true
   },
   {
@@ -943,13 +943,13 @@
     "views": 276.0,
     "reach": 276.0
    },
-   "age_hours": 232,
+   "age_hours": 237,
    "powers": {
-    "reach": 0.13,
+    "reach": 0.18,
     "value": 5
    },
-   "viral_score": 2.004,
-   "hook_score": 2.566
+   "viral_score": 2.033,
+   "hook_score": 2.589
   },
   {
    "id": "20261214-0924B",
@@ -1014,7 +1014,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 226,
+   "age_hours": 231,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1087,13 +1087,13 @@
     "views": 2095.0,
     "reach": 2095.0
    },
-   "age_hours": 196,
+   "age_hours": 201,
    "powers": {
-    "reach": 1.0,
-    "value": 2.72
+    "reach": 1.36,
+    "value": 3.08
    },
-   "viral_score": 1.663,
-   "hook_score": 1.862
+   "viral_score": 2.018,
+   "hook_score": 2.216
   },
   {
    "id": "20261216-0802A",
@@ -1161,7 +1161,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 180,
+   "age_hours": 185,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1233,7 +1233,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 176,
+   "age_hours": 181,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1308,13 +1308,13 @@
     "views": 13922.0,
     "reach": 13922.0
    },
-   "age_hours": 161,
+   "age_hours": 166,
    "powers": {
     "reach": 5,
-    "value": 1.33
+    "value": 1.5
    },
-   "viral_score": 3.589,
-   "hook_score": 3.166
+   "viral_score": 3.656,
+   "hook_score": 3.252
   },
   {
    "id": "20261217-1908A",
@@ -1439,13 +1439,13 @@
     "views": 14699.0,
     "reach": 14699.0
    },
-   "age_hours": 121,
+   "age_hours": 126,
    "powers": {
     "reach": 5,
-    "value": 0.68
+    "value": 0.77
    },
-   "viral_score": 3.338,
-   "hook_score": 2.84
+   "viral_score": 3.372,
+   "hook_score": 2.884
   },
   {
    "id": "20261218-2317B",
@@ -1574,7 +1574,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 97,
+   "age_hours": 102,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1645,13 +1645,13 @@
     "views": 324.0,
     "reach": 324.0
    },
-   "age_hours": 93,
+   "age_hours": 98,
    "powers": {
-    "reach": 0.15,
-    "value": 4.4
+    "reach": 0.21,
+    "value": 4.97
    },
-   "viral_score": 1.789,
-   "hook_score": 2.279
+   "viral_score": 2.042,
+   "hook_score": 2.591
   },
   {
    "id": "20261220-1815A",
@@ -1717,7 +1717,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 73,
+   "age_hours": 78,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1791,13 +1791,13 @@
     "views": 995.0,
     "reach": 995.0
    },
-   "age_hours": 69,
+   "age_hours": 74,
    "powers": {
-    "reach": 0.47,
+    "reach": 0.64,
     "value": 0.0
    },
-   "viral_score": 0.292,
-   "hook_score": 0.237
+   "viral_score": 0.396,
+   "hook_score": 0.322
   },
   {
    "id": "20261221-2128A",
@@ -1864,7 +1864,13 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 46
+   "age_hours": 51,
+   "powers": {
+    "reach": 0.0,
+    "value": 0.0
+   },
+   "viral_score": 0.0,
+   "hook_score": 0.0
   },
   {
    "id": "20261222-0243B",
@@ -1930,7 +1936,7 @@
     "views": 15287.0,
     "reach": 15287.0
    },
-   "age_hours": 41
+   "age_hours": 46
   },
   {
    "id": "20261222-2001A",
@@ -2045,26 +2051,95 @@
    "folder": "youtube/posts/20261223-1942A",
    "published": true,
    "buffer_id": "6b2bd87337195472200133f9",
-   "published_at": "2026-12-23T19:49:34.050905+05:30"
+   "published_at": "2026-12-23T19:49:34.050905+05:30",
+   "video_id": "qYEeL94sc0Y",
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "reach": 0
+   },
+   "age_hours": 5
+  },
+  {
+   "id": "20261224-0042B",
+   "reel": "B",
+   "topic": "Arachethilo chakra gurtunte rajayogam antaru, peddalu cheppe 4 hidden lucky signs: 1. Business lo pedda success, 2. Society lo unnata sthanam, 3. Eppudu dabbu ki lotu undadu, 4. 2027 lo unexpected royal turning point.",
+   "title": "అరచేతిలో ఈ **చక్రం** ఉంటే అదృష్టమే!",
+   "points": [
+    "పెద్దల నమ్మకం ప్రకారం ఇది చాలా అరుదైన లక్షణం",
+    "వ్యాపార రంగంలో ఊహించని పెద్ద విజయాలు సాధిస్తారు",
+    "సమాజంలో వీరికి ప్రత్యేకమైన ఉన్నత స్థానం లభిస్తుంది",
+    "ఎప్పდూ డబ్బుకు ఎలాంటి లోటు లేకుండా జీవిస్తారు",
+    "జీవితంలో ప్రతి దశలోనూ అదృష్టం వెంటే ఉంటుంది",
+    "కుటుంబంలో అందరి కంటే ప్రత్యేక గుర్తింపు వస్తుంది",
+    "తీసుకునే ప్రతి నిర్ణయం లాభాలు తెచ్చిపెడుతుంది",
+    "కొత్త బాధ్యతలు తీసుకున్నా సులభంగా పూర్తి చేస్తారు",
+    "2027 నాటికి జీవితంలో పెద్ద రాయల్ టర్నింగ్ పాయింట్",
+    "మీ చేతిలో కూడా ఈ గుర్తు ఉందో లేదో చెక్ చేసుకోండి"
+   ],
+   "yt_title": "అరచేతిలో చక్రం ఉంటే రాజయోగం వస్తుందా? ప్రతి ఒక్కరూ తెలుసుకోవాలి #shorts",
+   "description": "అరచేతిలో చక్రం గుర్తు ఉన్నవారికి ఉండే అదృష్టం మరియు ప్రత్యేక లక్షణాల గురించి పెద్దలు చెప్పే విషయాలు.\n\nఈ వీడియో నచ్చితే మీ ఫ్రెండ్స్ కి షేర్ చేసి మన ఛానల్ ని సబ్స్క్రైబ్ చేసుకోండి.\n\n#shorts #telugu #palmsigns #rajayogam #luckysignsinhand",
+   "tags": [
+    "palm signs",
+    "rajayogam",
+    "lucky signs in hand",
+    "telugu beliefs",
+    "astrology telugu",
+    "arachethi lakshanalu",
+    "future signs",
+    "success traits",
+    "telugu podcast",
+    "telugu one originals",
+    "telugu channel",
+    "think telugu podcast",
+    "telugu",
+    "telugu shorts",
+    "తెలుగు"
+   ],
+   "labels": {
+    "niche": "beliefs_traits",
+    "format": "signs_beliefs",
+    "look": "torn_yellow",
+    "accent": "#2E7D32",
+    "title_style": "everyone must know (ప్రతి ఒక్కరూ తెలుసుకోవాలి)",
+    "photos": "1",
+    "hook_type": "curiosity",
+    "title_len": "medium (6-8 words)",
+    "has_number": "no",
+    "is_question": "no"
+   },
+   "why": {
+    "why_niche": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_title_len": "proven winner",
+    "why_photos": "proven winner",
+    "why_format": "testing (new idea)",
+    "why_look": "experiment"
+   },
+   "music": "calm4.mp3",
+   "made_on": "2026-12-24",
+   "folder": "youtube/posts/20261224-0042B",
+   "published": false
   }
  ],
  "playbook": [
   "HOOK: Use 'truth' or 'curiosity' hook types exclusively, completely avoiding 'shock' or excessive number hooks.",
-  "CONTENT: Stick strictly to a single photo layout (1 photo averages 1.90 while 2 photos drop to 0.89).",
-  "CONTENT: Keep title lengths short to medium (under 8 words), avoiding long 9-12 word titles that plummet performance.",
-  "NICHE: Prioritize high-performing niches like 'psychology' and 'money_growth', while handling 'relationships' with caution.",
-  "CONTENT: Pair visuals with 'torn_yellow' or 'classic' styling, avoiding heavy dark backgrounds or 'torn_big' layouts.",
-  "AVOID: Never use heavy clickbait punctuation like '..!!' or questions paired with numbers in titles.",
-  "CONTENT: Favor titles without explicit numbers unless strictly framed as psychological traits or direct observations.",
-  "CONTENT: Use 'problems_if' or 'do_dont' formats to present relatable daily behaviors with clear consequences.",
-  "CONTENT: Ensure bullet points deliver immediate, highly relatable personal actions or observations rather than vague commands.",
-  "AVOID: Avoid long, convoluted title structures that exceed 8 words or dilute reader curiosity.",
-  "CONTENT: Maintain a strong conversational tone in Telugu that instantly resonates with personal relationship and behavioral dilemmas.",
-  "HOOK: Structure the initial frame to instantly trigger psychological validation or hidden curiosity."
+  "CONTENT: Stick strictly to a single photo layout as 1 photo consistently outperforms multi-photo formats.",
+  "CONTENT: Keep title lengths short to medium under 8 words, completely avoiding long 9-12 word titles.",
+  "NICHE: Focus heavily on high-performing niches like psychology, beliefs_traits, and money_growth.",
+  "CONTENT: Pair visuals with 'torn_yellow' or 'classic' styling while avoiding heavy dark or torn_big backgrounds.",
+  "AVOID: Never use heavy clickbait punctuation like '..!!' or messy curiosity gaps in titles.",
+  "CONTENT: Favor concise titles without explicit numbers unless framed as direct behavioral traits.",
+  "CONTENT: Use 'problems_if' or 'do_dont' formats to present relatable daily behaviors and consequences.",
+  "CONTENT: Ensure bullet points deliver immediate, highly relatable personal actions rather than vague commands.",
+  "AVOID: Avoid long, convoluted title structures that dilute reader attention or exceed 8 words.",
+  "CONTENT: Maintain a strong conversational tone in Telugu that instantly resonates with behavioral dilemmas.",
+  "HOOK: Structure the initial frame to instantly trigger psychological validation or hidden relationship truths."
  ],
  "baseline": {
-  "reach": 2095.0,
-  "value": 0.701
+  "reach": 1545.0,
+  "value": 0.621
  },
  "last_report": "2026-12-20",
  "used_photos": [
@@ -2104,17 +2179,18 @@
   "us7ijNaKTWm5c",
   "usmNiwYRn3el0",
   "usFAdCXwJIqvI",
-  "usEleyBNnodCY"
+  "usEleyBNnodCY",
+  "usqUb6uRrVaDU"
  ],
  "active_powers": [
   "reach",
   "value"
  ],
  "winner_formulas": [
-  "[Niche Subject] + [Behavioral Problem/Sign] + [1 Photo] + [Torn Yellow Style]",
-  "[Curiosity/Truth Hook] + [Medium Title <8 Words] + [3 Relatable Bullet Points] + [1 Photo]",
-  "[Psychology/Belief Topic] + [Direct Statement Title] + [1 Photo] + [Torn Yellow Look]"
+  "Behavioral Truth Hook + Torn Yellow Visual + 3 Relatable Action Points",
+  "Psychology Curiosity Title + Single Photo Layout + Daily Habit Consequences",
+  "Hard Truth Relationship Framing + Classic Background + Direct Behavioral Advice"
  ],
- "insight": "Data shows that shorter titles under 8 words combined with 'torn_yellow' visuals and a single photo dramatically outperform complex layouts. Leaning into 'psychology' and 'problems_if' formats while avoiding heavy punctuation drives the highest viewer retention and viral reach.",
- "learned_on": "2026-12-23"
+ "insight": "Data shows that shorter titles under 8 words combined with 'torn_yellow' or 'classic' visuals and 'truth' or 'curiosity' hooks drive the highest reach. Complex titles over 9 words and multi-photo layouts heavily tank performance and should be strictly avoided.",
+ "learned_on": "2026-12-24"
 }
