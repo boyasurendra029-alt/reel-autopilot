@@ -1089,7 +1089,7 @@
     "views": 2096.0,
     "reach": 2096.0
    },
-   "age_hours": 220,
+   "age_hours": 225,
    "powers": {
     "reach": 1.0,
     "value": 2.72
@@ -1163,7 +1163,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 204,
+   "age_hours": 208,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1235,7 +1235,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 200,
+   "age_hours": 205,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1310,7 +1310,7 @@
     "views": 13925.0,
     "reach": 13925.0
    },
-   "age_hours": 185,
+   "age_hours": 190,
    "powers": {
     "reach": 5,
     "value": 1.33
@@ -1441,7 +1441,7 @@
     "views": 14743.0,
     "reach": 14743.0
    },
-   "age_hours": 145,
+   "age_hours": 150,
    "powers": {
     "reach": 5,
     "value": 0.68
@@ -1576,7 +1576,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 121,
+   "age_hours": 126,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1647,7 +1647,7 @@
     "views": 335.0,
     "reach": 335.0
    },
-   "age_hours": 117,
+   "age_hours": 122,
    "powers": {
     "reach": 0.16,
     "value": 4.26
@@ -1719,7 +1719,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 97,
+   "age_hours": 102,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1793,7 +1793,7 @@
     "views": 1034.0,
     "reach": 1034.0
    },
-   "age_hours": 93,
+   "age_hours": 98,
    "powers": {
     "reach": 0.49,
     "value": 0.0
@@ -1866,7 +1866,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 70,
+   "age_hours": 75,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1938,7 +1938,7 @@
     "views": 15632.0,
     "reach": 15632.0
    },
-   "age_hours": 65,
+   "age_hours": 70,
    "powers": {
     "reach": 5,
     "value": 1.28
@@ -2067,7 +2067,7 @@
     "views": 2178.0,
     "reach": 2178.0
    },
-   "age_hours": 24
+   "age_hours": 29
   },
   {
    "id": "20261224-0042B",
@@ -2139,7 +2139,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 19
+   "age_hours": 24
   },
   {
    "id": "20261224-1944A",
@@ -2196,22 +2196,85 @@
    "folder": "youtube/posts/20261224-1944A",
    "published": true,
    "buffer_id": "6b2d292ecf4001168b81370f",
-   "published_at": "2026-12-24T19:46:16.722784+05:30"
+   "published_at": "2026-12-24T19:46:16.722784+05:30",
+   "video_id": "825cNe_XJ4A",
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "reach": 0
+   },
+   "age_hours": 5
+  },
+  {
+   "id": "20261225-0034B",
+   "reel": "B",
+   "topic": "Intlo peddalu cheppe mata: Thala snanam chesaka nalla battalu kattukunte dosham antaru, elders cheppe 4 hidden reasons: 1. Negative vibes, 2. Health issues, 3. Bad luck, 4. Mental stress.",
+   "title": "తలస్నానం తర్వాత **ఈ పొరపాటు** చేస్తే కష్టాలే!",
+   "points": [
+    "వాతావరణంలో ఉండే నెగటివ్ ఎనర్జీని త్వరగా ఆకర్షిస్తుంది",
+    "ఆరోగ్యం దెబ్బతినే అవకాశాలు ఎక్కువగా ఉంటాయి",
+    "జీవితంలో అదృష్టం కలిసి రాకపోవచ్చు",
+    "మనశాంతి లేకుండా నిత్యం టెన్షన్ ఉంటుంది",
+    "మాసిక ప్రశాంతత కోల్పోయే పరిస్థితి వస్తుంది"
+   ],
+   "yt_title": "తలస్నానం తర్వాత నల్ల బట్టలు కట్టడం మంచిదా కాదా? #shorts",
+   "description": "పెద్దల నమ్మకాల ప్రకారం తలస్నానం చేశాక నల్ల బట్టలు ధరిస్తే వచ్చే ఇబ్బందులు.\n\nఈ వీడియో నచ్చితే తప్పకుండా షేర్ చేయండి.\n\n#shorts #telugu #teluguculture #mythsandfacts #blackdressdosham",
+   "tags": [
+    "telugu culture",
+    "myths and facts",
+    "black dress dosham",
+    "mental stress reasons",
+    "telugu videos",
+    "nextversion_telugu",
+    "beliefs",
+    "telugu podcast",
+    "telugu one originals",
+    "think telugu podcast",
+    "yuva tv telugu",
+    "telugu",
+    "telugu shorts",
+    "తెలుగు"
+   ],
+   "labels": {
+    "niche": "beliefs_traits",
+    "format": "signs_beliefs",
+    "look": "torn_yellow",
+    "accent": "#D11A1A",
+    "title_style": "do these at age N / N signs / N mistakes",
+    "photos": "2",
+    "hook_type": "truth",
+    "title_len": "medium (6-8 words)",
+    "has_number": "no",
+    "is_question": "no"
+   },
+   "why": {
+    "why_niche": "testing (new idea)",
+    "why_title": "experiment",
+    "why_title_len": "proven winner",
+    "why_photos": "experiment",
+    "why_format": "proven winner",
+    "why_look": "proven winner"
+   },
+   "music": "calm1.mp3",
+   "made_on": "2026-12-25",
+   "folder": "youtube/posts/20261225-0034B",
+   "published": false
   }
  ],
  "playbook": [
-  "HOOK: Use 'truth' or 'curiosity' hook types exclusively, completely avoiding 'shock' or excessive number hooks.",
-  "CONTENT: Stick strictly to a single photo layout as 1 photo consistently outperforms multi-photo formats.",
+  "NICHE: Focus heavily on high-performing niches like psychology, beliefs_traits, and money_growth while avoiding low-yield relationship topics.",
+  "HOOK: Use 'truth' or 'curiosity' hook types exclusively, completely avoiding 'shock' or weak number-based hooks.",
+  "CONTENT: Stick strictly to a single photo layout as 1 photo significantly outperforms multi-photo formats.",
   "CONTENT: Keep title lengths short to medium under 8 words, completely avoiding long 9-12 word titles.",
-  "NICHE: Focus heavily on high-performing niches like psychology, beliefs_traits, and money_growth.",
-  "CONTENT: Pair visuals with 'torn_yellow' or 'classic' styling while avoiding heavy dark or torn_big backgrounds.",
+  "CONTENT: Pair visuals with 'torn_yellow' or 'classic' styling while avoiding heavy dark or torn backgrounds.",
   "AVOID: Never use heavy clickbait punctuation like '..!!' or messy curiosity gaps in titles.",
   "CONTENT: Favor concise titles without explicit numbers unless framed as direct behavioral traits.",
-  "CONTENT: Use 'problems_if' or 'do_dont' formats to present relatable daily behaviors and consequences.",
+  "CONTENT: Use 'problems_if' format to present relatable daily behaviors and consequences effectively.",
   "CONTENT: Ensure bullet points deliver immediate, highly relatable personal actions rather than vague commands.",
-  "AVOID: Avoid long, convoluted title structures that dilute reader attention or exceed 8 words.",
   "CONTENT: Maintain a strong conversational tone in Telugu that instantly resonates with behavioral dilemmas.",
-  "HOOK: Structure the initial frame to instantly trigger psychological validation or hidden relationship truths."
+  "HOOK: Structure the initial frame to instantly trigger psychological validation or hidden truths.",
+  "AVOID: Avoid long, convoluted title structures that dilute reader attention or exceed 8 words."
  ],
  "baseline": {
   "reach": 2096.0,
@@ -2258,17 +2321,19 @@
   "usEleyBNnodCY",
   "usqUb6uRrVaDU",
   "us4OqLEKv3pV4",
-  "usn3dkugu4HT8"
+  "usn3dkugu4HT8",
+  "usJDy89uRZ-nI",
+  "usjy-uS8iJhX4"
  ],
  "active_powers": [
   "reach",
   "value"
  ],
  "winner_formulas": [
-  "Behavioral Truth Hook + Torn Yellow Visual + 3 Relatable Action Points",
-  "Psychology Curiosity Title + Single Photo Layout + Daily Habit Consequences",
-  "Hard Truth Relationship Framing + Classic Background + Direct Behavioral Advice"
+  "Problem If + Torn Yellow Background + Single Photo + Truth Hook",
+  "Beliefs Traits + Classic Style + Short Title + Curiosity Hook",
+  "Psychology Niche + Medium Length Title + Single Photo + High Retention Bullet Points"
  ],
- "insight": "Data shows that shorter titles under 8 words combined with 'torn_yellow' or 'classic' visuals and 'truth' or 'curiosity' hooks drive the highest reach. Complex titles over 9 words and multi-photo layouts heavily tank performance and should be strictly avoided.",
- "learned_on": "2026-12-24"
+ "insight": "Data shows that psychology, beliefs_traits, and money_growth niches dominate performance, especially when paired with 1-photo layouts, 'torn_yellow' or 'classic' styling, and concise titles under 8 words using 'truth' or 'curiosity' hooks. Long titles over 9 words, multiple photos, and shock hooks severely hurt reach and engagement.",
+ "learned_on": "2026-12-25"
 }
