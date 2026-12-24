@@ -2456,6 +2456,47 @@
    "published": true,
    "manual": true,
    "published_at": "2026-12-24T20:29:51.251678+05:30"
+  },
+  {
+   "id": "20261225-0115A",
+   "reel": "A",
+   "topic": "chat chestunte repu reply istanu annappudu vaalla asalu uddesam enti",
+   "title": "చాటింగ్ లో **రిప్లై ఇస్తా** సంకేతాలు",
+   "points": [
+    "రేపు మాట్లాడతా అన్నప్పుడు **ఆన్‌లైన్‌లోకి రాకపోవడం**",
+    "వేరే పనిలో ఉన్నా అని చెప్పి **స్టోరీస్ పెట్టడం**",
+    "సడన్‌గా మెసేజ్ సీన్ చేసి **స్రాఫ్ట్ లో ఉండటం**",
+    "టాపిక్ కట్ చేయడానికి **ఎమోజీలు మాత్రమే వాడటం**",
+    "రాత్రికి మెసేజ్ చూసి కూడా **స్రీన్ షాట్ తీసుకోవడం**",
+    "అసలు ఉద్దేశం ఇగ్నోర్ చేయడమే అని **నిజం గ్రహించడం**"
+   ],
+   "bridge": null,
+   "cta": null,
+   "caption": "ఈ విషయం తెలుసుకోవాల్సిన ఫ్రెండ్ కి షేర్ చెయ్ 👇 సేవ్ చేసుకో.\n\n#telugupsychology #chattingsecrets #relationshipfacts #telugufacts #mindreadingskills #nextversiontelugu",
+   "pinned_comment": "నీకు ఎప్పుడైనా ఇలా జరిగిందా? కామెంట్ చెయ్ 👇",
+   "labels": {
+    "topic_category": "what people mean when they say things (what she really means, what men's words mean, hidden meaning of common sentences and behaviours)",
+    "title_style": "N signs (… సంకేతాలు): signs she likes you / you are attractive / someone is lying",
+    "n_points": 6,
+    "layout": "tag",
+    "pose": "happy",
+    "char_style": "closeup",
+    "char_place": "bottom-left",
+    "music_track": "WhatsApp Audio 2026-12-16 at 12.37.37 PM (2).mpeg",
+    "char_size": "medium"
+   },
+   "music": "WhatsApp Audio 2026-12-16 at 12.37.37 PM (2).mpeg",
+   "why": {
+    "why_topic": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_layout": "week test: this week every reel uses 'tag'",
+    "why_n": "testing (new idea)",
+    "why_track": "testing (new idea)",
+    "why_style": "fixed (one thing at a time)"
+   },
+   "made_on": "2026-12-25",
+   "folder": "posts/20261225-0115A",
+   "published": false
   }
  ],
  "playbook": [
@@ -2499,10 +2540,10 @@
  "market_date": "2026-12-17",
  "layout_hint": [],
  "winner_formulas": [
-  "title = secret ability or dark truth with bold highlight; points = 5 to 7 body-language or behavioral signs with bold keyword phrases",
-  "title = high-status trait or control trick; points = step-by-step psychological actions using tag or poster layouts",
-  "title = counter-intuitive success mindset; points = direct cause-and-effect statements building self-reliance"
+  "title = secret topic + bold trigger word; points = short observation followed by psychological consequence",
+  "title = N signs of specific human behavior; points = physical cue + hidden intent",
+  "title = high status behavioral truth; points = action + direct power dynamic shift"
  ],
- "insight": "Data shows that reels focusing on actionable psychology, body language, and high-status behaviors achieve massive reach (up to 5x) and high saves, whereas financial rants and stressed mannequin poses lead to algorithmic failure. Keeping characters in 'thinking' or 'serious' poses with bold keyword formatting inside short points drives the best balanced performance.",
- "learned_on": "2026-12-24"
+ "insight": "Top-performing reels leverage high-status psychology, empowering body language cues, and 'thinking' mannequin poses to drive massive reach and saves. Conversely, low-performing reels rely on depressing middle-class financial rants and 'stressed' poses that depress metrics and kill audience engagement.",
+ "learned_on": "2026-12-25"
 }
