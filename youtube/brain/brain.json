@@ -2259,7 +2259,11 @@
    "music": "calm1.mp3",
    "made_on": "2026-12-25",
    "folder": "youtube/posts/20261225-0034B",
-   "published": false
+   "published": true,
+   "buffer_id": "6b2d6e4a61e424a9f8b1ce6f",
+   "published_at": "2026-12-25T00:41:12.382966+05:30",
+   "buffer_error": "This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+   "manual": true
   }
  ],
  "playbook": [
