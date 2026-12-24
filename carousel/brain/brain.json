@@ -1694,8 +1694,9 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 187,
-   "reach_24h": 374
+   "age_hours": 211,
+   "reach_24h": 374,
+   "final": true
   }
  ],
  "playbook": [

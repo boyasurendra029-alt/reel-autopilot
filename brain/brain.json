@@ -1401,7 +1401,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 188,
+   "age_hours": 212,
    "reach_24h": 2774,
    "powers": {
     "reach": 0.79,
@@ -1410,7 +1410,8 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.545
+   "viral_score": 0.545,
+   "final": true
   },
   {
    "id": "20261215-1813A",
@@ -1466,7 +1467,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 187,
+   "age_hours": 211,
    "reach_24h": 12859,
    "powers": {
     "reach": 4.31,
@@ -1475,7 +1476,8 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.751
+   "viral_score": 1.751,
+   "final": true
   },
   {
    "id": "20261216-0835A",
@@ -1529,7 +1531,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 172,
+   "age_hours": 197,
    "reach_24h": 43397,
    "powers": {
     "reach": 5,
@@ -1538,7 +1540,8 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.817
+   "viral_score": 1.817,
+   "final": true
   },
   {
    "id": "20261216-1226A",
@@ -1592,7 +1595,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 169,
+   "age_hours": 193,
    "reach_24h": 57577,
    "powers": {
     "reach": 5,
@@ -1601,7 +1604,8 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.603
+   "viral_score": 1.603,
+   "final": true
   },
   {
    "id": "20261216-1253A",
@@ -1659,7 +1663,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 168,
+   "age_hours": 192,
    "reach_24h": 5256,
    "powers": {
     "reach": 1.37,
@@ -1668,7 +1672,8 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.931
+   "viral_score": 0.931,
+   "final": true
   },
   {
    "id": "20261216-1406A",
@@ -1726,7 +1731,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 167,
+   "age_hours": 191,
    "reach_24h": 8293,
    "powers": {
     "reach": 2.07,
@@ -1795,7 +1800,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 157,
+   "age_hours": 181,
    "reach_24h": 5457,
    "powers": {
     "reach": 1.42,
@@ -1862,7 +1867,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 154,
+   "age_hours": 178,
    "reach_24h": 5169,
    "powers": {
     "reach": 1.32,
@@ -1930,7 +1935,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 113,
+   "age_hours": 137,
    "powers": {
     "reach": 5,
     "spread": 0.6,
@@ -1997,7 +2002,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 109,
+   "age_hours": 133,
    "reach_24h": 2118,
    "powers": {
     "reach": 0.43,
