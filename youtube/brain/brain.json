@@ -53,10 +53,10 @@
    "age_hours": 242,
    "powers": {
     "reach": 5,
-    "value": 0.87
+    "value": 0.77
    },
-   "viral_score": 3.412,
-   "hook_score": 2.935,
+   "viral_score": 3.373,
+   "hook_score": 2.885,
    "final": true
   },
   {
@@ -118,10 +118,10 @@
    "age_hours": 242,
    "powers": {
     "reach": 5,
-    "value": 1.98
+    "value": 1.76
    },
-   "viral_score": 3.84,
-   "hook_score": 3.492,
+   "viral_score": 3.752,
+   "hook_score": 3.378,
    "final": true
   },
   {
@@ -182,11 +182,11 @@
    },
    "age_hours": 241,
    "powers": {
-    "reach": 3.42,
-    "value": 1.22
+    "reach": 2.52,
+    "value": 1.08
    },
-   "viral_score": 2.573,
-   "hook_score": 2.319,
+   "viral_score": 1.966,
+   "hook_score": 1.8,
    "final": true
   },
   {
@@ -247,11 +247,11 @@
    },
    "age_hours": 241,
    "powers": {
-    "reach": 5,
-    "value": 3.46
+    "reach": 4.0,
+    "value": 3.06
    },
-   "viral_score": 4.406,
-   "hook_score": 4.228,
+   "viral_score": 3.641,
+   "hook_score": 3.532,
    "final": true
   },
   {
@@ -369,11 +369,11 @@
    "age_hours": 255,
    "video_id": "BSkVGe-2a8g",
    "powers": {
-    "reach": 1.55,
-    "value": 2.02
+    "reach": 1.14,
+    "value": 1.79
    },
-   "viral_score": 1.73,
-   "hook_score": 1.785,
+   "viral_score": 1.39,
+   "hook_score": 1.466,
    "final": true
   },
   {
@@ -508,11 +508,11 @@
    },
    "age_hours": 257,
    "powers": {
-    "reach": 2.77,
-    "value": 1.13
+    "reach": 2.04,
+    "value": 1.0
    },
-   "viral_score": 2.139,
-   "hook_score": 1.95,
+   "viral_score": 1.641,
+   "hook_score": 1.521,
    "final": true
   },
   {
@@ -578,10 +578,10 @@
    "age_hours": 251,
    "powers": {
     "reach": 5,
-    "value": 2.11
+    "value": 1.87
    },
-   "viral_score": 3.887,
-   "hook_score": 3.553,
+   "viral_score": 3.794,
+   "hook_score": 3.433,
    "final": true
   },
   {
@@ -649,11 +649,11 @@
    },
    "age_hours": 255,
    "powers": {
-    "reach": 0.06,
+    "reach": 0.04,
     "value": 0.0
    },
-   "viral_score": 0.037,
-   "hook_score": 0.03,
+   "viral_score": 0.027,
+   "hook_score": 0.022,
    "final": true
   },
   {
@@ -722,11 +722,11 @@
    },
    "age_hours": 248,
    "powers": {
-    "reach": 1.5,
-    "value": 2.78
+    "reach": 1.11,
+    "value": 2.46
    },
-   "viral_score": 1.992,
-   "hook_score": 2.139,
+   "viral_score": 1.627,
+   "hook_score": 1.783,
    "final": true
   },
   {
@@ -872,10 +872,10 @@
    "age_hours": 249,
    "powers": {
     "reach": 5,
-    "value": 1.8
+    "value": 1.59
    },
-   "viral_score": 3.769,
-   "hook_score": 3.4,
+   "viral_score": 3.69,
+   "hook_score": 3.297,
    "final": true
   },
   {
@@ -943,13 +943,14 @@
     "views": 276.0,
     "reach": 276.0
    },
-   "age_hours": 237,
+   "age_hours": 256,
    "powers": {
-    "reach": 0.18,
+    "reach": 0.13,
     "value": 5
    },
-   "viral_score": 2.033,
-   "hook_score": 2.589
+   "viral_score": 2.004,
+   "hook_score": 2.566,
+   "final": true
   },
   {
    "id": "20261214-0924B",
@@ -1014,13 +1015,14 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 231,
+   "age_hours": 250,
    "powers": {
     "reach": 0.0,
     "value": 0.0
    },
    "viral_score": 0.0,
-   "hook_score": 0.0
+   "hook_score": 0.0,
+   "final": true
   },
   {
    "id": "20261215-1543B",
@@ -1084,16 +1086,16 @@
    "metrics": {
     "likes": 4.0,
     "comments": 0,
-    "views": 2095.0,
-    "reach": 2095.0
+    "views": 2096.0,
+    "reach": 2096.0
    },
-   "age_hours": 201,
+   "age_hours": 220,
    "powers": {
-    "reach": 1.36,
-    "value": 3.08
+    "reach": 1.0,
+    "value": 2.72
    },
-   "viral_score": 2.018,
-   "hook_score": 2.216
+   "viral_score": 1.663,
+   "hook_score": 1.861
   },
   {
    "id": "20261216-0802A",
@@ -1161,7 +1163,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 185,
+   "age_hours": 204,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1233,7 +1235,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 181,
+   "age_hours": 200,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1305,16 +1307,16 @@
    "metrics": {
     "likes": 13.0,
     "comments": 0,
-    "views": 13922.0,
-    "reach": 13922.0
+    "views": 13925.0,
+    "reach": 13925.0
    },
-   "age_hours": 166,
+   "age_hours": 185,
    "powers": {
     "reach": 5,
-    "value": 1.5
+    "value": 1.33
    },
-   "viral_score": 3.656,
-   "hook_score": 3.252
+   "viral_score": 3.589,
+   "hook_score": 3.166
   },
   {
    "id": "20261217-1908A",
@@ -1436,16 +1438,16 @@
    "metrics": {
     "likes": 7.0,
     "comments": 0,
-    "views": 14699.0,
-    "reach": 14699.0
+    "views": 14743.0,
+    "reach": 14743.0
    },
-   "age_hours": 126,
+   "age_hours": 145,
    "powers": {
     "reach": 5,
-    "value": 0.77
+    "value": 0.68
    },
-   "viral_score": 3.372,
-   "hook_score": 2.884
+   "viral_score": 3.337,
+   "hook_score": 2.839
   },
   {
    "id": "20261218-2317B",
@@ -1574,7 +1576,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 102,
+   "age_hours": 121,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1642,16 +1644,16 @@
    "metrics": {
     "likes": 1.0,
     "comments": 0,
-    "views": 324.0,
-    "reach": 324.0
+    "views": 335.0,
+    "reach": 335.0
    },
-   "age_hours": 98,
+   "age_hours": 117,
    "powers": {
-    "reach": 0.21,
-    "value": 4.97
+    "reach": 0.16,
+    "value": 4.26
    },
-   "viral_score": 2.042,
-   "hook_score": 2.591
+   "viral_score": 1.736,
+   "hook_score": 2.209
   },
   {
    "id": "20261220-1815A",
@@ -1717,7 +1719,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 78,
+   "age_hours": 97,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1788,16 +1790,16 @@
    "metrics": {
     "likes": 0,
     "comments": 0,
-    "views": 995.0,
-    "reach": 995.0
+    "views": 1034.0,
+    "reach": 1034.0
    },
-   "age_hours": 74,
+   "age_hours": 93,
    "powers": {
-    "reach": 0.64,
+    "reach": 0.49,
     "value": 0.0
    },
-   "viral_score": 0.396,
-   "hook_score": 0.322
+   "viral_score": 0.304,
+   "hook_score": 0.247
   },
   {
    "id": "20261221-2128A",
@@ -1864,7 +1866,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 51,
+   "age_hours": 70,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1931,12 +1933,18 @@
    "published_at": "2026-12-22T02:49:31.905403+05:30",
    "video_id": "obrHZySUG0Y",
    "metrics": {
-    "likes": 12.0,
+    "likes": 14.0,
     "comments": 1.0,
-    "views": 15287.0,
-    "reach": 15287.0
+    "views": 15632.0,
+    "reach": 15632.0
    },
-   "age_hours": 46
+   "age_hours": 65,
+   "powers": {
+    "reach": 5,
+    "value": 1.28
+   },
+   "viral_score": 3.568,
+   "hook_score": 3.139
   },
   {
    "id": "20261222-2001A",
@@ -2054,12 +2062,12 @@
    "published_at": "2026-12-23T19:49:34.050905+05:30",
    "video_id": "qYEeL94sc0Y",
    "metrics": {
-    "likes": 0,
+    "likes": 1.0,
     "comments": 0,
-    "views": 0,
-    "reach": 0
+    "views": 2178.0,
+    "reach": 2178.0
    },
-   "age_hours": 5
+   "age_hours": 24
   },
   {
    "id": "20261224-0042B",
@@ -2124,7 +2132,69 @@
    "buffer_id": "6b2c1d8c3bd26f9f13f1950f",
    "published_at": "2026-12-24T00:44:26.324371+05:30",
    "buffer_error": "This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-   "manual": true
+   "manual": true,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "reach": 0
+   },
+   "age_hours": 19
+  },
+  {
+   "id": "20261224-1944A",
+   "reel": "A",
+   "topic": "marriage first night tips telugu: Kotha dampatulaku unwanted tension tagginchi, anandanga undalsina 4 simple rules.",
+   "title": "పెళ్లయిన కొత్తలో ఈ **నిజాలు** దాచకండి",
+   "points": [
+    "మనసులోని భయాలను భాగస్వామితో పంచుకోవాలి",
+    "ఇతరులతో పోల్చుకుని అనవసర ఒత్తిడి తెచ్చుకోవద్దు",
+    "చిన్న చిన్న విషయాలకు అస్సలు మనసు విరిగిపోవద్దు",
+    "ఒకరినొకరు అర్థం చేసుకోవడానికి కొంత సమయం పడుతుంది",
+    "కుటుంబ సభ్యుల గురించి నెమ్మదిగా తెలుసుకోవాలి",
+    "ఇద్దరి మధ్య నమ్మకమే జీవితాంతం నిలుస్తుంది"
+   ],
+   "yt_title": "పెళ్లయిన కొత్తలో ఈ విషయాలు అస్సలు దాచకండి! #shorts",
+   "description": "కొత్త కాపురంలో అన్యోన్యంగా ఉండటానికి కొన్ని చిన్న సూచనలు.\n\nఈ వీడియో నచ్చితే లైక్ చేసి ఛానెల్ కి సబ్స్క్రైబ్ చేసుకోండి.\n\n#shorts #telugu #coupletipstelugu #marriageharmony #happymarriedlife",
+   "tags": [
+    "couple tips telugu",
+    "marriage harmony",
+    "happy married life",
+    "telugu relationship tips",
+    "husband and wife",
+    "family bonding",
+    "husband wife relationship tips telugu",
+    "భార్య మాట వినాలంటే ఏం చేయాలి",
+    "భార్య మాట భర్త వినాలంటే ఏం చేయాలి",
+    "marriage planning tips telugu",
+    "telugu",
+    "telugu shorts",
+    "తెలుగు"
+   ],
+   "labels": {
+    "niche": "relationships",
+    "format": "problems_if",
+    "look": "classic",
+    "accent": "#1565C0",
+    "title_style": "problems after / if you...",
+    "photos": "2",
+    "hook_type": "truth",
+    "title_len": "medium (6-8 words)",
+    "has_number": "no",
+    "is_question": "no"
+   },
+   "why": {
+    "why_niche": "experiment",
+    "why_title": "experiment",
+    "why_title_len": "proven winner",
+    "why_photos": "experiment",
+    "why_format": "proven winner",
+    "why_look": "proven winner"
+   },
+   "music": "calm4.mp3",
+   "made_on": "2026-12-24",
+   "folder": "youtube/posts/20261224-1944A",
+   "published": false
   }
  ],
  "playbook": [
@@ -2142,8 +2212,8 @@
   "HOOK: Structure the initial frame to instantly trigger psychological validation or hidden relationship truths."
  ],
  "baseline": {
-  "reach": 1545.0,
-  "value": 0.621
+  "reach": 2096.0,
+  "value": 0.701
  },
  "last_report": "2026-12-20",
  "used_photos": [
@@ -2184,7 +2254,9 @@
   "usmNiwYRn3el0",
   "usFAdCXwJIqvI",
   "usEleyBNnodCY",
-  "usqUb6uRrVaDU"
+  "usqUb6uRrVaDU",
+  "us4OqLEKv3pV4",
+  "usn3dkugu4HT8"
  ],
  "active_powers": [
   "reach",
