@@ -33,7 +33,7 @@ banned_words:                   # these words will NEVER appear in a reel
 # A = pure content (growth).  B = pure content + bridge + CTA (sales)
 reels:
   A: { points: [6, 6] }         # ONE-THING-AT-A-TIME test: fixed 6 points
-  B: { points: [6, 6] }         # + 2 lines bridge + CTA
+  B: { points: [5, 5] }         # + 2 lines bridge + CTA
 video_seconds: 5
 
 # Topic world: PSYCHOLOGY ONLY (3 families). Your own grid showed these beat every corporate / job / fear / money / habit reel.
@@ -75,7 +75,7 @@ weak_examples: "the automation's old reels (1.6K - 22K): corporate / job / fear 
 seed_rules:
   - "PROVEN: topics about OTHER PEOPLE (reading people, attraction, what she/he means, manipulation, power, status) got 100x more views than money, salary, discipline or phone-time topics. Never write about earning, income, salary, side hustles or rupees. ONLY 3 families: signs she/he likes you, catching lies and reading people, what people mean when they say things."
   - "PROVEN: the title promises a secret power or a flattering fact ('without them knowing', 'signs she likes you', 'is he lying?'). The title IS the hook: a question or a secret power, max 6 words, readable in ONE second, one or two key words in red."
-  - "PROVEN: 5 to 7 points. Every point is ONE short, clear, confident line of 7 to 11 words with the key phrase highlighted. Big readable text beats long text."
+  - "PROVEN: 5 to 7 points. Every point is ONE COMPLETE sentence of 9 to 14 words: what you notice + what it means, ending with a verb and a full stop, key phrase highlighted. Never a cut-off fragment."
   - "PROVEN: points are observable and specific (a gesture, a sentence, a habit) so the viewer can test it on someone today. Examples: eyes more than 3 seconds, crossed arms, voice drops at the end."
   - "PROVEN: the viewer gets power or insight about people and thinks 'I must save this' or 'I must send this to a friend'. Write for saves and shares."
   - "LOOP: the LAST point is the most surprising or most useful sign of all, so viewers watch again to re-read it. Put your best idea last, never a weak summary."
@@ -104,9 +104,9 @@ priors:
 
 
 # ---------------- SALES LOCK ----------------
-# Sales stay OFF until your reels regularly reach 100K+. While false, every reel is pure value, even if Telegram says /sales on.
-# When you are ready: change false to true here (and send /sales on in Telegram).
-sales_allowed: false
+# true = sales allowed (needs /sales on in Telegram too). false = every reel is pure value.
+sales_allowed: true            # you asked for sales ON
+sales_every_days: 2             # 4 reels per 2 days = 3 pure content + 1 sales (only the 7:30 PM reel on every 2nd day is a sales reel)
 
 # ---------------- ONE THING AT A TIME ----------------
 # Each week ONLY the topic family (and title) changes. The layout is fixed for the whole week and rotates the next week,
