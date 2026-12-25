@@ -53,10 +53,10 @@
    "age_hours": 242,
    "powers": {
     "reach": 5,
-    "value": 0.77
+    "value": 0.83
    },
-   "viral_score": 3.373,
-   "hook_score": 2.885,
+   "viral_score": 3.397,
+   "hook_score": 2.916,
    "final": true
   },
   {
@@ -118,10 +118,10 @@
    "age_hours": 242,
    "powers": {
     "reach": 5,
-    "value": 1.76
+    "value": 1.89
    },
-   "viral_score": 3.752,
-   "hook_score": 3.378,
+   "viral_score": 3.805,
+   "hook_score": 3.447,
    "final": true
   },
   {
@@ -182,11 +182,11 @@
    },
    "age_hours": 241,
    "powers": {
-    "reach": 2.52,
-    "value": 1.08
+    "reach": 2.39,
+    "value": 1.16
    },
-   "viral_score": 1.966,
-   "hook_score": 1.8,
+   "viral_score": 1.918,
+   "hook_score": 1.777,
    "final": true
   },
   {
@@ -247,11 +247,11 @@
    },
    "age_hours": 241,
    "powers": {
-    "reach": 4.0,
-    "value": 3.06
+    "reach": 3.8,
+    "value": 3.3
    },
-   "viral_score": 3.641,
-   "hook_score": 3.532,
+   "viral_score": 3.605,
+   "hook_score": 3.548,
    "final": true
   },
   {
@@ -369,11 +369,11 @@
    "age_hours": 255,
    "video_id": "BSkVGe-2a8g",
    "powers": {
-    "reach": 1.14,
-    "value": 1.79
+    "reach": 1.08,
+    "value": 1.93
    },
-   "viral_score": 1.39,
-   "hook_score": 1.466,
+   "viral_score": 1.408,
+   "hook_score": 1.506,
    "final": true
   },
   {
@@ -508,11 +508,11 @@
    },
    "age_hours": 257,
    "powers": {
-    "reach": 2.04,
-    "value": 1.0
+    "reach": 1.94,
+    "value": 1.08
    },
-   "viral_score": 1.641,
-   "hook_score": 1.521,
+   "viral_score": 1.606,
+   "hook_score": 1.507,
    "final": true
   },
   {
@@ -578,10 +578,10 @@
    "age_hours": 251,
    "powers": {
     "reach": 5,
-    "value": 1.87
+    "value": 2.01
    },
-   "viral_score": 3.794,
-   "hook_score": 3.433,
+   "viral_score": 3.85,
+   "hook_score": 3.505,
    "final": true
   },
   {
@@ -652,8 +652,8 @@
     "reach": 0.04,
     "value": 0.0
    },
-   "viral_score": 0.027,
-   "hook_score": 0.022,
+   "viral_score": 0.026,
+   "hook_score": 0.021,
    "final": true
   },
   {
@@ -722,11 +722,11 @@
    },
    "age_hours": 248,
    "powers": {
-    "reach": 1.11,
-    "value": 2.46
+    "reach": 1.05,
+    "value": 2.65
    },
-   "viral_score": 1.627,
-   "hook_score": 1.783,
+   "viral_score": 1.666,
+   "hook_score": 1.85,
    "final": true
   },
   {
@@ -872,10 +872,10 @@
    "age_hours": 249,
    "powers": {
     "reach": 5,
-    "value": 1.59
+    "value": 1.72
    },
-   "viral_score": 3.69,
-   "hook_score": 3.297,
+   "viral_score": 3.738,
+   "hook_score": 3.359,
    "final": true
   },
   {
@@ -945,11 +945,11 @@
    },
    "age_hours": 256,
    "powers": {
-    "reach": 0.13,
+    "reach": 0.12,
     "value": 5
    },
-   "viral_score": 2.004,
-   "hook_score": 2.566,
+   "viral_score": 2.0,
+   "hook_score": 2.562,
    "final": true
   },
   {
@@ -1086,16 +1086,17 @@
    "metrics": {
     "likes": 4.0,
     "comments": 0,
-    "views": 2096.0,
-    "reach": 2096.0
+    "views": 2099.0,
+    "reach": 2099.0
    },
-   "age_hours": 225,
+   "age_hours": 244,
    "powers": {
-    "reach": 1.0,
-    "value": 2.72
+    "reach": 0.95,
+    "value": 2.93
    },
-   "viral_score": 1.663,
-   "hook_score": 1.861
+   "viral_score": 1.712,
+   "hook_score": 1.94,
+   "final": true
   },
   {
    "id": "20261216-0802A",
@@ -1163,7 +1164,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 208,
+   "age_hours": 228,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1235,7 +1236,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 205,
+   "age_hours": 224,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1307,16 +1308,16 @@
    "metrics": {
     "likes": 13.0,
     "comments": 0,
-    "views": 13925.0,
-    "reach": 13925.0
+    "views": 13934.0,
+    "reach": 13934.0
    },
-   "age_hours": 190,
+   "age_hours": 209,
    "powers": {
     "reach": 5,
-    "value": 1.33
+    "value": 1.44
    },
-   "viral_score": 3.589,
-   "hook_score": 3.166
+   "viral_score": 3.629,
+   "hook_score": 3.218
   },
   {
    "id": "20261217-1908A",
@@ -1438,16 +1439,16 @@
    "metrics": {
     "likes": 7.0,
     "comments": 0,
-    "views": 14743.0,
-    "reach": 14743.0
+    "views": 14753.0,
+    "reach": 14753.0
    },
-   "age_hours": 150,
+   "age_hours": 169,
    "powers": {
     "reach": 5,
-    "value": 0.68
+    "value": 0.73
    },
-   "viral_score": 3.337,
-   "hook_score": 2.839
+   "viral_score": 3.358,
+   "hook_score": 2.865
   },
   {
    "id": "20261218-2317B",
@@ -1576,7 +1577,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 126,
+   "age_hours": 146,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1644,16 +1645,16 @@
    "metrics": {
     "likes": 1.0,
     "comments": 0,
-    "views": 335.0,
-    "reach": 335.0
+    "views": 342.0,
+    "reach": 342.0
    },
-   "age_hours": 122,
+   "age_hours": 141,
    "powers": {
-    "reach": 0.16,
-    "value": 4.26
+    "reach": 0.15,
+    "value": 4.5
    },
-   "viral_score": 1.736,
-   "hook_score": 2.209
+   "viral_score": 1.825,
+   "hook_score": 2.326
   },
   {
    "id": "20261220-1815A",
@@ -1719,7 +1720,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 102,
+   "age_hours": 122,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1790,16 +1791,16 @@
    "metrics": {
     "likes": 0,
     "comments": 0,
-    "views": 1034.0,
-    "reach": 1034.0
+    "views": 1054.0,
+    "reach": 1054.0
    },
-   "age_hours": 98,
+   "age_hours": 117,
    "powers": {
-    "reach": 0.49,
+    "reach": 0.48,
     "value": 0.0
    },
-   "viral_score": 0.304,
-   "hook_score": 0.247
+   "viral_score": 0.293,
+   "hook_score": 0.238
   },
   {
    "id": "20261221-2128A",
@@ -1866,7 +1867,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 75,
+   "age_hours": 94,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1935,16 +1936,16 @@
    "metrics": {
     "likes": 14.0,
     "comments": 1.0,
-    "views": 15632.0,
-    "reach": 15632.0
+    "views": 15753.0,
+    "reach": 15753.0
    },
-   "age_hours": 70,
+   "age_hours": 89,
    "powers": {
     "reach": 5,
-    "value": 1.28
+    "value": 1.37
    },
-   "viral_score": 3.568,
-   "hook_score": 3.139
+   "viral_score": 3.603,
+   "hook_score": 3.183
   },
   {
    "id": "20261222-2001A",
@@ -2062,12 +2063,18 @@
    "published_at": "2026-12-23T19:49:34.050905+05:30",
    "video_id": "qYEeL94sc0Y",
    "metrics": {
-    "likes": 1.0,
+    "likes": 4.0,
     "comments": 0,
-    "views": 2178.0,
-    "reach": 2178.0
+    "views": 6674.0,
+    "reach": 6674.0
    },
-   "age_hours": 29
+   "age_hours": 48,
+   "powers": {
+    "reach": 3.02,
+    "value": 0.92
+   },
+   "viral_score": 2.213,
+   "hook_score": 1.971
   },
   {
    "id": "20261224-0042B",
@@ -2139,7 +2146,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 24
+   "age_hours": 43
   },
   {
    "id": "20261224-1944A",
@@ -2199,12 +2206,12 @@
    "published_at": "2026-12-24T19:46:16.722784+05:30",
    "video_id": "825cNe_XJ4A",
    "metrics": {
-    "likes": 0,
+    "likes": 3.0,
     "comments": 0,
-    "views": 0,
-    "reach": 0
+    "views": 3609.0,
+    "reach": 3609.0
    },
-   "age_hours": 5
+   "age_hours": 24
   },
   {
    "id": "20261225-0034B",
@@ -2263,7 +2270,70 @@
    "buffer_id": "6b2d6e4a61e424a9f8b1ce6f",
    "published_at": "2026-12-25T00:41:12.382966+05:30",
    "buffer_error": "This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-   "manual": true
+   "manual": true,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "reach": 0
+   },
+   "age_hours": 19
+  },
+  {
+   "id": "20261225-1959A",
+   "reel": "A",
+   "topic": "Arachethilo 'Shanku' gurtunte 2027 lo rakta sambandhalu ela maruthayi? Elders cheppe 4 hidden truths: 1. Success ki daggara avtharu, 2. Financial stability perugutundi, 3. Enemies nunchi rakshana, 4. Unexpected travel plan.",
+   "title": "అరచేతిలో **శంఖం** ఉంటే మీ జీవితం ఇలా మారుతుందా?",
+   "points": [
+    "పెద్దల నమ్మకం ప్రకారం ఇది అరుదైన అదృష్ట సంకేతం",
+    "కొత్త జాబ్ లేదా ప్రమోషన్ త్వరగా దక్కుతుంది",
+    "కుటుంబంలో ఎప్పటి నుంచో ఉన్న గొడవలు తొలగిపోతాయి",
+    "ఆర్థికంగా స్థిరపడేందుకు మంచి అవకాశాలు వస్తాయి",
+    "మీ మాటకి సమాజంలో ప్రత్యేకమైన గౌరవం పెరుగుతుంది",
+    "ఎవరితోనూ అనవసరమైన ఆర్థిక ఇబ్బందులు రావు",
+    "ఈ లక్షణం ఉన్నవారు జీవితంలో త్వరగా పైకి వస్తారు"
+   ],
+   "yt_title": "అరచేతిలో శంఖం ఉంటే మీ అదృష్టం ఎలా మారుతుంది? #shorts",
+   "description": "అరచేతిలో శంఖం గుర్తులు ఉంటే జీవితం ఎలా మారుతుందో పెద్దలు ఏమంటారో చూడండి. ఈ వీడియో నచ్చితే లైక్ చేసి సబ్స్క్రైబ్ చేయండి.\n\n#shorts #telugu #arachethilakshanalu #palmreadingtelugu #shankusigninpalm",
+   "tags": [
+    "arachethi lakshanalu",
+    "palm reading telugu",
+    "shanku sign in palm",
+    "telugu shorts",
+    "luck signs",
+    "astrology telugu",
+    "nextversion telugu",
+    "telugu podcast",
+    "telugu one originals",
+    "think telugu podcast",
+    "telugu channel",
+    "telugu",
+    "తెలుగు"
+   ],
+   "labels": {
+    "niche": "beliefs_traits",
+    "format": "signs_beliefs",
+    "look": "classic",
+    "accent": "#2E7D32",
+    "title_style": "everyone must know (ప్రతి ఒక్కరూ తెలుసుకోవాలి)",
+    "photos": "1",
+    "hook_type": "curiosity",
+    "title_len": "medium (6-8 words)",
+    "has_number": "no",
+    "is_question": "yes"
+   },
+   "why": {
+    "why_niche": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_title_len": "proven winner",
+    "why_photos": "proven winner",
+    "why_format": "testing (new idea)",
+    "why_look": "proven winner"
+   },
+   "music": "calm6.mp3",
+   "made_on": "2026-12-25",
+   "folder": "youtube/posts/20261225-1959A",
+   "published": false
   }
  ],
  "playbook": [
@@ -2281,8 +2351,8 @@
   "AVOID: Avoid long, convoluted title structures that dilute reader attention or exceed 8 words."
  ],
  "baseline": {
-  "reach": 2096.0,
-  "value": 0.701
+  "reach": 2210.5,
+  "value": 0.65
  },
  "last_report": "2026-12-20",
  "used_photos": [
@@ -2327,7 +2397,8 @@
   "us4OqLEKv3pV4",
   "usn3dkugu4HT8",
   "usJDy89uRZ-nI",
-  "usjy-uS8iJhX4"
+  "usjy-uS8iJhX4",
+  "usk0P1FHJr8zI"
  ],
  "active_powers": [
   "reach",
