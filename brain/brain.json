@@ -1731,7 +1731,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 191,
+   "age_hours": 215,
    "reach_24h": 8293,
    "powers": {
     "reach": 2.07,
@@ -1740,7 +1740,8 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.902
+   "viral_score": 0.902,
+   "final": true
   },
   {
    "id": "20261216-2343A",
@@ -1800,7 +1801,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 181,
+   "age_hours": 206,
    "reach_24h": 5457,
    "powers": {
     "reach": 1.42,
@@ -1809,7 +1810,8 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.104
+   "viral_score": 1.104,
+   "final": true
   },
   {
    "id": "20261217-0330A",
@@ -1867,7 +1869,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 178,
+   "age_hours": 202,
    "reach_24h": 5169,
    "powers": {
     "reach": 1.32,
@@ -1876,7 +1878,8 @@
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.488
+   "viral_score": 1.488,
+   "final": true
   },
   {
    "id": "20261218-1943A",
@@ -1935,7 +1938,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 137,
+   "age_hours": 162,
    "powers": {
     "reach": 5,
     "spread": 0.6,
@@ -2002,7 +2005,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 133,
+   "age_hours": 157,
    "reach_24h": 2118,
    "powers": {
     "reach": 0.43,
