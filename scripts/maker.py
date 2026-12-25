@@ -147,7 +147,7 @@ def write_best(brain, plan, topic, feedback=""):
         res = gemini(f"""You are the harshest viral Instagram reel judge for a Telugu psychology page.
 The page's biggest reels (the winning formula): {CFG.get('winners', [])}
 Score each draft 1-10 on: hook (would a stranger stop scrolling in the first 2 seconds? short question or secret power?), specific (observable, testable today, not vague),
-fresh (nothing generic or already common), shareable (would he send it to a friend or save it?), loop (is the LAST point the most surprising so people re-read?).
+fresh (nothing generic or already common), shareable (would he send it to a friend or save it?), loop (is the LAST point the most surprising so people re-read?). Give 0 for loop if ANY point is cut off or has no meaning.
 Drafts: {json.dumps(view, ensure_ascii=False)}
 Return JSON: {{"scores": [{{"i": 0, "hook": 0, "specific": 0, "fresh": 0, "shareable": 0, "loop": 0}}]}}""", temperature=0.2)
         tot = {x["i"]: sum(x.get(m, 0) for m in ("hook", "specific", "fresh", "shareable", "loop")) for x in res.get("scores", [])
@@ -191,8 +191,12 @@ Title style: {plan['title_style']}
 Structure:
 - TITLE = THE HOOK (the first 2 seconds decide everything): a short question or a secret power, MAX 6 words, readable in ONE second, so it fits on two big lines.
   Wrap the 1-2 most powerful words in **double stars** (they become red).
-- {n} POINTS: each point is ONE short, confident, specific line of 7-11 words (never longer). Something the viewer can notice in a person or test today
+- {n} POINTS: each point is ONE COMPLETE sentence of 9-14 words with TWO halves: [what you notice in the person] + [what it MEANS]. It must end with a full stop.
+  GOOD: "మాట్లాడేటప్పుడు వాళ్ళ **కనుపాపలు పెద్దవైతే** వాళ్ళకి నువ్వంటే ఇష్టం ఉందని అర్థం."
+  BAD (no meaning, cut off, ends as a noun): "రేపు మాట్లాడతా అన్నప్పుడు ఆన్‌లైన్‌లోకి రాకపోవడం"
+  Never end a point with a noun or an "-డం / -టం" word. End with a verb (అర్థం / ఉంటారు / చేస్తారు / ఉంది). Something the viewer can notice today
   (a gesture, a sentence, a habit, a sign). Wrap the key phrase (2-4 words) of EVERY point in **double stars** (it becomes red).
+  The title must never contain the letters N or X: write the real number or a real word.
   Never write about money, income, salary, business or earning in the points.
   LOOP RULE: the LAST point (number {n}) must be the most surprising, most useful sign of all, so people watch again to re-read it.
   Never end with a weak summary.{sales}
@@ -229,16 +233,23 @@ def check(c, reel, n=None, brain=None):
             problems.append(f"banned word used: {w}")
     if len(c.get("title", "").split()) > 7:
         problems.append("title too long: it must be readable in ONE second (max 6 words)")
+    if re.search(r"(?<![A-Za-z])[NXnx](?![A-Za-z])", c.get("title", "")):
+        problems.append("title contains the letter N or X: write the real number or a real word")
     if "**" not in c.get("title", ""):
         problems.append("title has no **highlighted** word")
     pts = c.get("points", [])
     if len(pts) != n:
         problems.append(f"need exactly {n} points, got {len(pts)}")
     for p in pts:
-        if len(p.split()) > 14:
-            problems.append(f"point too long (max 11 words, one short line): {p}")
-        if len(p.split()) < 5:
-            problems.append(f"point too short (7-11 words): {p}")
+        plain = p.replace("**", "").strip()
+        if len(p.split()) > 16:
+            problems.append(f"point too long (max 14 words): {p}")
+        if len(p.split()) < 7:
+            problems.append(f"point too short and incomplete (needs: what you notice + what it means, 9-14 words): {p}")
+        if not re.search(r"[.!?…]$", plain):
+            problems.append(f"point must be a complete sentence ending with a full stop: {p}")
+        if re.search(r"(డం|టం|వడం|యడం|కపోవడం)[.!?\s]*$", plain):
+            problems.append(f"point ends as a noun with no meaning, end with a verb (అర్థం / ఉంటారు / చేస్తారు): {p}")
         if "**" not in p:
             problems.append(f"point has no **highlighted** key phrase: {p}")
     money_rx = r"₹|రూపాయ|\bRs\.?\s*\d|salary|సాలరీ|జీతం|income|ఆదాయం|సంపాదన|earn"
