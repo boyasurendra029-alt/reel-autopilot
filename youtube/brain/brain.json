@@ -53,10 +53,10 @@
    "age_hours": 242,
    "powers": {
     "reach": 5,
-    "value": 0.9
+    "value": 1.0
    },
-   "viral_score": 3.424,
-   "hook_score": 2.951,
+   "viral_score": 3.462,
+   "hook_score": 3.0,
    "final": true
   },
   {
@@ -118,10 +118,10 @@
    "age_hours": 242,
    "powers": {
     "reach": 5,
-    "value": 2.05
+    "value": 2.28
    },
-   "viral_score": 3.867,
-   "hook_score": 3.527,
+   "viral_score": 3.953,
+   "hook_score": 3.639,
    "final": true
   },
   {
@@ -183,10 +183,10 @@
    "age_hours": 241,
    "powers": {
     "reach": 2.52,
-    "value": 1.26
+    "value": 1.4
    },
-   "viral_score": 2.035,
-   "hook_score": 1.89,
+   "viral_score": 2.088,
+   "hook_score": 1.959,
    "final": true
   },
   {
@@ -248,10 +248,10 @@
    "age_hours": 241,
    "powers": {
     "reach": 4.0,
-    "value": 3.58
+    "value": 3.97
    },
-   "viral_score": 3.837,
-   "hook_score": 3.788,
+   "viral_score": 3.987,
+   "hook_score": 3.984,
    "final": true
   },
   {
@@ -370,10 +370,10 @@
    "video_id": "BSkVGe-2a8g",
    "powers": {
     "reach": 1.14,
-    "value": 2.1
+    "value": 2.32
    },
-   "viral_score": 1.506,
-   "hook_score": 1.617,
+   "viral_score": 1.594,
+   "hook_score": 1.731,
    "final": true
   },
   {
@@ -509,10 +509,10 @@
    "age_hours": 257,
    "powers": {
     "reach": 2.04,
-    "value": 1.17
+    "value": 1.3
    },
-   "viral_score": 1.705,
-   "hook_score": 1.604,
+   "viral_score": 1.754,
+   "hook_score": 1.668,
    "final": true
   },
   {
@@ -578,10 +578,10 @@
    "age_hours": 251,
    "powers": {
     "reach": 5,
-    "value": 2.18
+    "value": 2.42
    },
-   "viral_score": 3.916,
-   "hook_score": 3.591,
+   "viral_score": 4.007,
+   "hook_score": 3.71,
    "final": true
   },
   {
@@ -723,10 +723,10 @@
    "age_hours": 248,
    "powers": {
     "reach": 1.11,
-    "value": 2.87
+    "value": 3.19
    },
-   "viral_score": 1.786,
-   "hook_score": 1.99,
+   "viral_score": 1.907,
+   "hook_score": 2.147,
    "final": true
   },
   {
@@ -872,10 +872,10 @@
    "age_hours": 249,
    "powers": {
     "reach": 5,
-    "value": 1.86
+    "value": 2.07
    },
-   "viral_score": 3.794,
-   "hook_score": 3.432,
+   "viral_score": 3.872,
+   "hook_score": 3.533,
    "final": true
   },
   {
@@ -1092,10 +1092,10 @@
    "age_hours": 244,
    "powers": {
     "reach": 1.0,
-    "value": 3.18
+    "value": 3.53
    },
-   "viral_score": 1.838,
-   "hook_score": 2.09,
+   "viral_score": 1.972,
+   "hook_score": 2.263,
    "final": true
   },
   {
@@ -1164,13 +1164,14 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 232,
+   "age_hours": 251,
    "powers": {
     "reach": 0.0,
     "value": 0.0
    },
    "viral_score": 0.0,
-   "hook_score": 0.0
+   "hook_score": 0.0,
+   "final": true
   },
   {
    "id": "20261216-1133B",
@@ -1236,13 +1237,14 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 229,
+   "age_hours": 248,
    "powers": {
     "reach": 0.0,
     "value": 0.0
    },
    "viral_score": 0.0,
-   "hook_score": 0.0
+   "hook_score": 0.0,
+   "final": true
   },
   {
    "id": "20261217-0248B",
@@ -1308,16 +1310,16 @@
    "metrics": {
     "likes": 13.0,
     "comments": 0,
-    "views": 13934.0,
-    "reach": 13934.0
+    "views": 13942.0,
+    "reach": 13942.0
    },
-   "age_hours": 213,
+   "age_hours": 232,
    "powers": {
     "reach": 5,
-    "value": 1.56
+    "value": 1.73
    },
-   "viral_score": 3.676,
-   "hook_score": 3.278
+   "viral_score": 3.741,
+   "hook_score": 3.363
   },
   {
    "id": "20261217-1908A",
@@ -1439,16 +1441,16 @@
    "metrics": {
     "likes": 7.0,
     "comments": 0,
-    "views": 14753.0,
-    "reach": 14753.0
+    "views": 14782.0,
+    "reach": 14782.0
    },
-   "age_hours": 174,
+   "age_hours": 192,
    "powers": {
     "reach": 5,
-    "value": 0.79
+    "value": 0.88
    },
-   "viral_score": 3.381,
-   "hook_score": 2.896
+   "viral_score": 3.414,
+   "hook_score": 2.938
   },
   {
    "id": "20261218-2317B",
@@ -1577,7 +1579,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 150,
+   "age_hours": 169,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1645,16 +1647,16 @@
    "metrics": {
     "likes": 1.0,
     "comments": 0,
-    "views": 342.0,
-    "reach": 342.0
+    "views": 349.0,
+    "reach": 349.0
    },
-   "age_hours": 146,
+   "age_hours": 164,
    "powers": {
-    "reach": 0.16,
-    "value": 4.88
+    "reach": 0.17,
+    "value": 5
    },
-   "viral_score": 1.977,
-   "hook_score": 2.521
+   "viral_score": 2.025,
+   "hook_score": 2.583
   },
   {
    "id": "20261220-1815A",
@@ -1720,7 +1722,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 126,
+   "age_hours": 145,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1791,16 +1793,16 @@
    "metrics": {
     "likes": 0,
     "comments": 0,
-    "views": 1054.0,
-    "reach": 1054.0
+    "views": 1062.0,
+    "reach": 1062.0
    },
-   "age_hours": 121,
+   "age_hours": 140,
    "powers": {
-    "reach": 0.5,
+    "reach": 0.51,
     "value": 0.0
    },
-   "viral_score": 0.309,
-   "hook_score": 0.251
+   "viral_score": 0.311,
+   "hook_score": 0.253
   },
   {
    "id": "20261221-2128A",
@@ -1867,7 +1869,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 99,
+   "age_hours": 117,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1936,16 +1938,16 @@
    "metrics": {
     "likes": 14.0,
     "comments": 1.0,
-    "views": 15753.0,
-    "reach": 15753.0
+    "views": 15830.0,
+    "reach": 15830.0
    },
-   "age_hours": 94,
+   "age_hours": 112,
    "powers": {
     "reach": 5,
-    "value": 1.48
+    "value": 1.64
    },
-   "viral_score": 3.647,
-   "hook_score": 3.241
+   "viral_score": 3.706,
+   "hook_score": 3.318
   },
   {
    "id": "20261222-2001A",
@@ -2065,16 +2067,16 @@
    "metrics": {
     "likes": 4.0,
     "comments": 0,
-    "views": 6674.0,
-    "reach": 6674.0
+    "views": 9137.0,
+    "reach": 9137.0
    },
-   "age_hours": 53,
+   "age_hours": 71,
    "powers": {
-    "reach": 3.18,
-    "value": 1.0
+    "reach": 4.35,
+    "value": 0.81
    },
-   "viral_score": 2.341,
-   "hook_score": 2.09
+   "viral_score": 2.99,
+   "hook_score": 2.582
   },
   {
    "id": "20261224-0042B",
@@ -2146,7 +2148,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 48,
+   "age_hours": 66,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -2212,12 +2214,12 @@
    "published_at": "2026-12-24T19:46:16.722784+05:30",
    "video_id": "825cNe_XJ4A",
    "metrics": {
-    "likes": 3.0,
+    "likes": 21.0,
     "comments": 0,
-    "views": 3609.0,
-    "reach": 3609.0
+    "views": 24478.0,
+    "reach": 24478.0
    },
-   "age_hours": 29
+   "age_hours": 47
   },
   {
    "id": "20261225-0034B",
@@ -2283,7 +2285,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 24
+   "age_hours": 42
   },
   {
    "id": "20261225-1959A",
@@ -2344,12 +2346,12 @@
    "published_at": "2026-12-25T20:02:13.798186+05:30",
    "video_id": "JHqp8wV6OhU",
    "metrics": {
-    "likes": 0,
+    "likes": 1.0,
     "comments": 0,
-    "views": 0,
-    "reach": 0
+    "views": 1474.0,
+    "reach": 1474.0
    },
-   "age_hours": 4
+   "age_hours": 23
   },
   {
    "id": "20261226-0025B",
@@ -2409,7 +2411,71 @@
    "buffer_id": "6b2ebcfb3b7750b7eaaaa00c",
    "published_at": "2026-12-26T00:29:13.386843+05:30",
    "buffer_error": "This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-   "manual": true
+   "manual": true,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "reach": 0
+   },
+   "age_hours": 19
+  },
+  {
+   "id": "20261226-1906A",
+   "reel": "A",
+   "topic": "small business ideas telugu village lo milk products packing start chesi konchem smart ga sampadinchandi - Cost: 15k, Time: 4 hours, Profit: 35k, Problems if: bad storage, unhygienic setup, no local marketing, irregular supply.",
+   "title": "పల్లెటూర్లో ఈ **బిజినెస్** చేస్తే మంచి లాభం",
+   "points": [
+    "స్మాల్ విలేజ్ లో మిల్క్ ప్యాకింగ్ యూనిట్ స్టార్ట్ చేయండి",
+    "యూనిట్ ప్రారంభానికి పదిహేను వేల రూపాయల అంచనా ఖర్చు",
+    "రోజుకు కేవలం నాలుగు గంటలు మాత్రమే కేటాయించండి",
+    "నెలవారీ సంపాదన ముప్పై ఐదు వేల రూపాయల అంచనా",
+    "స్థానిక పాడి రైతుల దగ్గర నేరుగా పాలు సేకరించండి",
+    "హైజెనిక్ పద్ధతిలో శుభ్రంగా ప్యాకింగ్ చేసి అందించండి",
+    "బ్యాడ్ స్టోరేజ్ ఉంటే పాలు త్వరగా పాడవుతాయి",
+    "మరిన్ని వివరాలకు ఈ వీడియోను షేర్ చేయండి"
+   ],
+   "yt_title": "విలేజ్ లో మిల్క్ ప్యాకింగ్ బిజినెస్ ఐడియా #shorts",
+   "description": "గ్రామాల్లో తక్కువ పెట్టుబడితో చేసే మిల్క్ ప్యాకింగ్ వ్యాపారం గురించి తెలుసుకోండి. ఈ వీడియో నచ్చితే మీ ఫ్రెండ్స్ కి షేర్ చేయండి.\n\n#shorts #telugu #milkbusiness #villagebusiness #dairybusiness",
+   "tags": [
+    "milk business",
+    "village business",
+    "dairy business",
+    "side income",
+    "telugu business ideas",
+    "milk packing",
+    "business ideas telugu 2026",
+    "business ideas telugu latest",
+    "business ideas telugu for women",
+    "business ideas telugu village",
+    "telugu",
+    "telugu shorts",
+    "తెలుగు"
+   ],
+   "labels": {
+    "niche": "business_ideas",
+    "format": "business_numbers",
+    "look": "classic",
+    "accent": "#2E7D32",
+    "title_style": "మీకు తెలుసా? comparison with numbers",
+    "photos": "1",
+    "hook_type": "truth",
+    "title_len": "medium (6-8 words)",
+    "has_number": "no",
+    "is_question": "no"
+   },
+   "why": {
+    "why_niche": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_title_len": "proven winner",
+    "why_photos": "proven winner",
+    "why_format": "testing (new idea)",
+    "why_look": "proven winner"
+   },
+   "music": "calm6.mp3",
+   "made_on": "2026-12-26",
+   "folder": "youtube/posts/20261226-1906A",
+   "published": false
   }
  ],
  "playbook": [
@@ -2428,7 +2494,7 @@
  ],
  "baseline": {
   "reach": 2099.0,
-  "value": 0.599
+  "value": 0.54
  },
  "last_report": "2026-12-20",
  "used_photos": [
@@ -2476,7 +2542,8 @@
   "usjy-uS8iJhX4",
   "usk0P1FHJr8zI",
   "us7gMeEfqq5vc",
-  "usCk-Hnmfq-_o"
+  "usCk-Hnmfq-_o",
+  "usKZwliCswyHc"
  ],
  "active_powers": [
   "reach",
