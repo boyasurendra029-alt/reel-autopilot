@@ -2475,7 +2475,11 @@
    "music": "calm6.mp3",
    "made_on": "2026-12-26",
    "folder": "youtube/posts/20261226-1906A",
-   "published": false
+   "published": true,
+   "buffer_id": "6b2fc39a2b0a8710744613f1",
+   "published_at": "2026-12-26T19:09:43.865068+05:30",
+   "buffer_error": "This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+   "manual": true
   }
  ],
  "playbook": [
