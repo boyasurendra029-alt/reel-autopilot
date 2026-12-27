@@ -444,13 +444,13 @@
    },
    "age_hours": 208,
    "powers": {
-    "reach": 0.63,
+    "reach": 0.61,
     "spread": 0.61,
     "value": 0.53,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.529,
+   "viral_score": 0.524,
    "final": true
   },
   {
@@ -503,13 +503,13 @@
    },
    "age_hours": 201,
    "powers": {
-    "reach": 0.39,
+    "reach": 0.38,
     "spread": 0.49,
     "value": 0.43,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.398,
+   "viral_score": 0.395,
    "final": true
   },
   {
@@ -564,13 +564,13 @@
    },
    "age_hours": 200,
    "powers": {
-    "reach": 1.0,
+    "reach": 0.97,
     "spread": 1.29,
     "value": 1.0,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.0,
+   "viral_score": 0.993,
    "final": true
   },
   {
@@ -625,13 +625,13 @@
    },
    "age_hours": 204,
    "powers": {
-    "reach": 0.72,
+    "reach": 0.69,
     "spread": 2.87,
     "value": 1.74,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.707,
+   "viral_score": 1.701,
    "final": true
   },
   {
@@ -687,13 +687,13 @@
    "age_hours": 199,
    "reach_24h": 1668,
    "powers": {
-    "reach": 0.46,
+    "reach": 0.44,
     "spread": 0.7,
     "value": 0.6,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.542,
+   "viral_score": 0.538,
    "final": true
   },
   {
@@ -748,13 +748,13 @@
    },
    "age_hours": 200,
    "powers": {
-    "reach": 1.41,
+    "reach": 1.36,
     "spread": 2.24,
     "value": 2.84,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.988,
+   "viral_score": 1.977,
    "final": true
   },
   {
@@ -810,13 +810,13 @@
    "age_hours": 194,
    "reach_24h": 1345,
    "powers": {
-    "reach": 0.44,
+    "reach": 0.43,
     "spread": 0.29,
     "value": 0.63,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.402,
+   "viral_score": 0.398,
    "final": true
   },
   {
@@ -872,13 +872,13 @@
    "age_hours": 198,
    "reach_24h": 5252,
    "powers": {
-    "reach": 1.44,
+    "reach": 1.4,
     "spread": 2.59,
     "value": 1.5,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.716,
+   "viral_score": 1.705,
    "final": true
   },
   {
@@ -934,13 +934,13 @@
    "age_hours": 216,
    "reach_24h": 996,
    "powers": {
-    "reach": 0.32,
+    "reach": 0.31,
     "spread": 1.39,
     "value": 0.77,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.799,
+   "viral_score": 0.797,
    "final": true
   },
   {
@@ -996,13 +996,13 @@
    "age_hours": 198,
    "reach_24h": 2950,
    "powers": {
-    "reach": 0.77,
+    "reach": 0.75,
     "spread": 1.09,
     "value": 1.19,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.93,
+   "viral_score": 0.924,
    "final": true
   },
   {
@@ -1058,13 +1058,13 @@
    "age_hours": 217,
    "reach_24h": 1044,
    "powers": {
-    "reach": 0.36,
+    "reach": 0.34,
     "spread": 0.54,
     "value": 1.09,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.607,
+   "viral_score": 0.605,
    "final": true
   },
   {
@@ -1119,13 +1119,13 @@
    },
    "age_hours": 200,
    "powers": {
-    "reach": 1.03,
+    "reach": 1.0,
     "spread": 1.12,
     "value": 1.56,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.119,
+   "viral_score": 1.111,
    "final": true
   },
   {
@@ -1181,13 +1181,13 @@
    "age_hours": 194,
    "reach_24h": 6413,
    "powers": {
-    "reach": 2.07,
+    "reach": 2.0,
     "spread": 5,
     "value": 1.59,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 2.742,
+   "viral_score": 2.726,
    "final": true
   },
   {
@@ -1242,13 +1242,13 @@
    },
    "age_hours": 201,
    "powers": {
-    "reach": 0.68,
+    "reach": 0.66,
     "spread": 0.38,
     "value": 0.49,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.45,
+   "viral_score": 0.444,
    "final": true
   },
   {
@@ -1342,13 +1342,13 @@
    "age_hours": 196,
    "reach_24h": 2319,
    "powers": {
-    "reach": 0.61,
+    "reach": 0.59,
     "spread": 0.73,
     "value": 0.82,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.655,
+   "viral_score": 0.65,
    "final": true
   },
   {
@@ -1404,13 +1404,13 @@
    "age_hours": 212,
    "reach_24h": 2774,
    "powers": {
-    "reach": 0.79,
+    "reach": 0.76,
     "spread": 0.57,
     "value": 0.49,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.545,
+   "viral_score": 0.539,
    "final": true
   },
   {
@@ -1470,13 +1470,13 @@
    "age_hours": 211,
    "reach_24h": 12859,
    "powers": {
-    "reach": 4.31,
+    "reach": 4.17,
     "spread": 1.0,
     "value": 1.08,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.751,
+   "viral_score": 1.716,
    "final": true
   },
   {
@@ -1666,13 +1666,13 @@
    "age_hours": 192,
    "reach_24h": 5256,
    "powers": {
-    "reach": 1.37,
+    "reach": 1.33,
     "spread": 0.8,
     "value": 1.03,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.931,
+   "viral_score": 0.921,
    "final": true
   },
   {
@@ -1734,13 +1734,13 @@
    "age_hours": 215,
    "reach_24h": 8293,
    "powers": {
-    "reach": 2.07,
+    "reach": 2.0,
     "spread": 0.56,
     "value": 0.63,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.902,
+   "viral_score": 0.886,
    "final": true
   },
   {
@@ -1804,13 +1804,13 @@
    "age_hours": 206,
    "reach_24h": 5457,
    "powers": {
-    "reach": 1.42,
+    "reach": 1.38,
     "spread": 1.09,
     "value": 1.23,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.104,
+   "viral_score": 1.093,
    "final": true
   },
   {
@@ -1872,13 +1872,13 @@
    "age_hours": 202,
    "reach_24h": 5169,
    "powers": {
-    "reach": 1.32,
+    "reach": 1.28,
     "spread": 1.61,
     "value": 1.98,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.488,
+   "viral_score": 1.477,
    "final": true
   },
   {
@@ -1941,12 +1941,12 @@
    "age_hours": 209,
    "powers": {
     "reach": 5,
-    "spread": 0.6,
-    "value": 0.75,
+    "spread": 0.63,
+    "value": 0.94,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.685,
+   "viral_score": 1.753,
    "final": true
   },
   {
@@ -2009,13 +2009,13 @@
    "age_hours": 205,
    "reach_24h": 2118,
    "powers": {
-    "reach": 0.43,
-    "spread": 1.05,
-    "value": 1.55,
+    "reach": 1.13,
+    "spread": 1.27,
+    "value": 1.72,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.939,
+   "viral_score": 1.243,
    "final": true
   },
   {
@@ -2650,20 +2650,67 @@
     "source": "public (Apify)"
    },
    "age_hours": 13
+  },
+  {
+   "id": "20261228-0014B",
+   "reel": "B",
+   "topic": "Oka simple question adiginappudu over-explain chesi avasaram leni details chepte adi abaddama?",
+   "title": "అబద్ధం చెప్పేటప్పుడు చేసే **పెద్ద తప్పు**",
+   "points": [
+    "అడిగిన దానికి **అవసరం లేని** వివరాలు ఎక్కువ చెప్తుంటే వాళ్ళు ఏదో దాస్తున్నారని అర్థం.",
+    "చిన్న విషయానికి కూడా **పెద్ద కథ** చెబుతున్నారంటే వాళ్ళు ముందే ప్రిపేర్ అయ్యి వచ్చారని అర్థం.",
+    "మనం నమ్మించాలని **ప్రతి చిన్న పాయింట్** వివరిస్తున్నారంటే వాళ్ళ మనసులో భయం ఉందని అర్థం.",
+    "నిజం చెప్పేవాళ్ళు **సూటిగా మాట్లాడతారు** కానీ అనవసరమైన కబుర్లు చెప్పి కన్ఫ్యూజ్ చేయరని అర్థం.",
+    "అడుగుతున్న ప్రశ్నకు సమాధానం దాటవేసి **కథ తిప్పుతున్నారంటే** పక్కాగా ఏదో అబద్ధం ఆడుతున్నారని అర్థం."
+   ],
+   "bridge": [
+    "కేవలం ఒక ఫోన్ ఉంటే చాలు, రోజుకి ఒక గంట పనిచేసి చాలామంది ఇప్పుడు ఆన్‌లైన్‌లో సంపాదిస్తున్నారు.",
+    "ఈ సంపాదనతో మంచి ఇన్‌కమ్, కుటుంబానికి సపోర్ట్ మరియు గౌరవం దక్కుతాయి."
+   ],
+   "cta": "మరి మీకు కూడా ఒక సెకండ్ ఇన్‌కమ్ కావాలా? అయితే START అని కామెంట్ చెయ్.",
+   "caption": "ఈ రీల్ ని అబద్ధాలు చెప్పేవాళ్ళని పట్టుకోవాల్సిన ఫ్రెండ్ కి షేర్ చెయ్ 👇 మరియు సేవ్ చేసుకో.\n\nకామెంట్ START\n\n#telugupsychology #bodylanguage #relationships #telugufacts #mindset #nextversiontelugu",
+   "pinned_comment": "నీకు ఎప్పుడైనా ఇలా ఓవర్ ఎక్స్ప్లెయిన్ చేసి దొరికిపోయిన ఫ్రెండ్ గుర్తుకొచ్చాడా? కామెంట్ చెయ్ 👇",
+   "labels": {
+    "topic_category": "catching lies and reading people (body language that exposes a liar, what eyes, hands and voice give away, how to read anyone without them knowing)",
+    "title_style": "what they really mean: 'ఆమె ఇలా అంటే అసలు అర్థం ఇదే' / 'మగవాళ్ల మాటల అసలు అర్థం'",
+    "n_points": 5,
+    "layout": "classic",
+    "pose": "shock",
+    "char_style": "closeup",
+    "char_place": "top-left",
+    "music_track": "WhatsApp Audio 2026-12-16 at 12.37.37 PM (2).mpeg",
+    "char_size": "small",
+    "bridge_type": "easy earning path: with just a phone and 1 hour a day ordinary people now earn online every month",
+    "cta_type": "question: want a second income? comment KEYWORD"
+   },
+   "music": "WhatsApp Audio 2026-12-16 at 12.37.37 PM (2).mpeg",
+   "why": {
+    "why_topic": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_layout": "week test: this week every reel uses 'classic'",
+    "why_n": "testing (new idea)",
+    "why_track": "testing (new idea)",
+    "why_style": "fixed (one thing at a time)",
+    "why_bridge": "testing (new idea)",
+    "why_cta": "testing"
+   },
+   "made_on": "2026-12-28",
+   "folder": "posts/20261228-0014B",
+   "published": false
   }
  ],
  "playbook": [
-  "HOOK: Use bold psychological callouts, dark truths, or high-status behavioral traits to maximize reach and viral spread.",
-  "CONTENT: Focus core topics strictly on body language, psychology tricks, and silent power dynamics rather than helpless financial victimhood.",
-  "CONTENT: Use 5 to 7 punchy, single-line points with bold keyword highlights to maximize readability and retention in 5-second formats.",
-  "CONTENT: Pair the mannequin character exclusively with serious, thinking, or explaining poses while completely avoiding stressed or sad expressions.",
+  "HOOK: Frame titles around dark truths, secret psychology, and high-status behavioral traits to maximize viral spread.",
+  "CONTENT: Focus core topics strictly on human psychology, body language, and silent power dynamics rather than financial victimhood.",
+  "CONTENT: Use 5 to 7 punchy, single-line points featuring bold keyword highlights for fast 5-second comprehension.",
+  "CONTENT: Pair the mannequin character exclusively with 'thinking', 'serious', or 'pointing' poses while completely avoiding 'stressed' or 'sad' expressions.",
   "SALES: Use 'Save' as the primary CTA for high-value educational posts and 'Share' for hard-hitting relatable psychological truths.",
   "AVOID: Avoid long, depressing rants about job stress, middle-class poverty, or unemployment that trigger low reach and dead engagement.",
-  "AVOID: Avoid 'Stressed' or 'Sad' character poses that project weakness; stick to 'Thinking' or 'Serious' expressions.",
+  "AVOID: Avoid 'Stressed' or 'Sad' character poses that project weakness and drag down overall performance metrics.",
   "AVOID: Avoid weak question-based titles or passive emotional rants that fail to spark shares or viral reach."
  ],
  "baseline": {
-  "reach": 4924,
+  "reach": 5085,
   "spread": 3.156,
   "value": 7.311,
   "follow": 0.0
@@ -2693,10 +2740,10 @@
  "market_date": "2026-12-17",
  "layout_hint": [],
  "winner_formulas": [
-  "title = bold shock truth or secret behavior + target audience; points = 5 short punchy lines revealing hidden psychological signs with bold keywords",
-  "title = secret ability 'how to read X without them knowing'; points = step-by-step observable body language cues with strong keyword highlights",
-  "title = high-status trait or mindset shift; points = aggressive self-reliance statements contrasting weak behavior against silent power"
+  "title = secret / nobody tells you truth + bold keyword; points = short direct behavioral trait or reality check",
+  "title = secret ability / how to read X without them knowing; points = numbered body language or observation sign with bold focus words",
+  "title = dark psychology / control trick; points = step-by-step action breakdown with bold keyword highlights"
  ],
- "insight": "Reels focused on empowering psychology, body-language secrets, and high-status silent power dramatically outperform helpless financial rants and depressed victimhood narratives. Keeping mannequin poses strictly to 'thinking' or 'serious' while structuring points into 5-7 punchy, bolded lines maximizes both reach and viral share rates.",
- "learned_on": "2026-12-27"
+ "insight": "High-performing reels succeed by focusing on empowering psychological tricks, body-language analysis, and high-status silent power dynamics while pairing them with confident mannequin poses. Conversely, the worst-performing reels drag down engagement through depressing financial rants, helplessness, and stressed character expressions that project weakness.",
+ "learned_on": "2026-12-28"
 }
