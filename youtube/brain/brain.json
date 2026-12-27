@@ -1313,13 +1313,14 @@
     "views": 13942.0,
     "reach": 13942.0
    },
-   "age_hours": 232,
+   "age_hours": 256,
    "powers": {
     "reach": 5,
     "value": 1.73
    },
    "viral_score": 3.741,
-   "hook_score": 3.363
+   "hook_score": 3.363,
+   "final": true
   },
   {
    "id": "20261217-1908A",
@@ -1441,10 +1442,10 @@
    "metrics": {
     "likes": 7.0,
     "comments": 0,
-    "views": 14782.0,
-    "reach": 14782.0
+    "views": 14779.0,
+    "reach": 14779.0
    },
-   "age_hours": 192,
+   "age_hours": 217,
    "powers": {
     "reach": 5,
     "value": 0.88
@@ -1579,7 +1580,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 169,
+   "age_hours": 193,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1650,7 +1651,7 @@
     "views": 349.0,
     "reach": 349.0
    },
-   "age_hours": 164,
+   "age_hours": 189,
    "powers": {
     "reach": 0.17,
     "value": 5
@@ -1722,7 +1723,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 145,
+   "age_hours": 169,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1796,7 +1797,7 @@
     "views": 1062.0,
     "reach": 1062.0
    },
-   "age_hours": 140,
+   "age_hours": 164,
    "powers": {
     "reach": 0.51,
     "value": 0.0
@@ -1869,7 +1870,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 117,
+   "age_hours": 142,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1938,10 +1939,10 @@
    "metrics": {
     "likes": 14.0,
     "comments": 1.0,
-    "views": 15830.0,
-    "reach": 15830.0
+    "views": 15844.0,
+    "reach": 15844.0
    },
-   "age_hours": 112,
+   "age_hours": 136,
    "powers": {
     "reach": 5,
     "value": 1.64
@@ -2067,16 +2068,16 @@
    "metrics": {
     "likes": 4.0,
     "comments": 0,
-    "views": 9137.0,
-    "reach": 9137.0
+    "views": 9431.0,
+    "reach": 9431.0
    },
-   "age_hours": 71,
+   "age_hours": 95,
    "powers": {
-    "reach": 4.35,
-    "value": 0.81
+    "reach": 4.49,
+    "value": 0.78
    },
-   "viral_score": 2.99,
-   "hook_score": 2.582
+   "viral_score": 3.067,
+   "hook_score": 2.639
   },
   {
    "id": "20261224-0042B",
@@ -2148,7 +2149,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 66,
+   "age_hours": 91,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -2216,10 +2217,16 @@
    "metrics": {
     "likes": 21.0,
     "comments": 0,
-    "views": 24478.0,
-    "reach": 24478.0
+    "views": 24501.0,
+    "reach": 24501.0
    },
-   "age_hours": 47
+   "age_hours": 72,
+   "powers": {
+    "reach": 5,
+    "value": 1.59
+   },
+   "viral_score": 3.687,
+   "hook_score": 3.293
   },
   {
    "id": "20261225-0034B",
@@ -2285,7 +2292,13 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 42
+   "age_hours": 67,
+   "powers": {
+    "reach": 0.0,
+    "value": 0.0
+   },
+   "viral_score": 0.0,
+   "hook_score": 0.0
   },
   {
    "id": "20261225-1959A",
@@ -2348,10 +2361,10 @@
    "metrics": {
     "likes": 1.0,
     "comments": 0,
-    "views": 1474.0,
-    "reach": 1474.0
+    "views": 1512.0,
+    "reach": 1512.0
    },
-   "age_hours": 23
+   "age_hours": 47
   },
   {
    "id": "20261226-0025B",
@@ -2418,7 +2431,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 19
+   "age_hours": 43
   },
   {
    "id": "20261226-1906A",
@@ -2479,17 +2492,79 @@
    "buffer_id": "6b2fc39a2b0a8710744613f1",
    "published_at": "2026-12-26T19:09:43.865068+05:30",
    "buffer_error": "This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-   "manual": true
+   "manual": true,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "reach": 0
+   },
+   "age_hours": 24
+  },
+  {
+   "id": "20261227-1919A",
+   "reel": "A",
+   "topic": "Bharya bhartala madhya prema peragalante vastu telugu lo cheppe 4 simple rules: 1. Bedroom color, 2. Mirror placement, 3. Bed position, 4. Lighting style.",
+   "title": "భార్యాభర్తలు తప్పక తెలుసుకోవాల్సిన **వాస్తు** నిజాలు!",
+   "points": [
+    "పెద్దల నమ్మకం ప్రకారం గది గోడలకు లేత రంగులు వేయాలి.",
+    "మంచం ఎదురుగా అద్దం ఉండకూడదని పెద్దలు చెబుతుంటారు.",
+    "నిద్రించేటప్పుడు తల ఎప్పుడూ దక్షిణం వైపు ఉండాలి.",
+    "గదిలో ఎప్పుడూ తెల్లని వెలుతురు మాత్రమే ఉండాలి.",
+    "ఇంట్లో సానుకూల శక్తి కోసం చిన్న మొక్కలను పెంచండి.",
+    "ప్రతిరోజూ కొద్దిసేపు ప్రశాంతంగా మాట్లాడుకోవడం అలవాటు చేసుకోండి."
+   ],
+   "yt_title": "ఇంటి వాస్తు ప్రకారం భార్యాభర్తలు పాటించాల్సిన నియమాలు #shorts",
+   "description": "భార్యాభర్తల మధ్య బంధం బలపడటానికి వాస్తు శాస్త్రం చెప్పే కొన్ని ముఖ్యమైన విషయాలు ఇక్కడ ఉన్నాయి. ఈ వీడియో నచ్చితే లైక్ చేసి సబ్స్క్రైబ్ చేయండి.\n\n#shorts #telugu #vaastutipstelugu #relationshiptips #telugushorts",
+   "tags": [
+    "vaastu tips telugu",
+    "relationship tips",
+    "telugu shorts",
+    "vastu for home",
+    "positive energy",
+    "telugu vlogs",
+    "life tips",
+    "telugu podcast",
+    "telugu one originals",
+    "think telugu podcast",
+    "telugu channel",
+    "telugu",
+    "తెలుగు"
+   ],
+   "labels": {
+    "niche": "beliefs_traits",
+    "format": "signs_beliefs",
+    "look": "torn",
+    "accent": "#1565C0",
+    "title_style": "do these at age N / N signs / N mistakes",
+    "photos": "1",
+    "hook_type": "truth",
+    "title_len": "medium (6-8 words)",
+    "has_number": "no",
+    "is_question": "no"
+   },
+   "why": {
+    "why_niche": "testing (new idea)",
+    "why_title": "experiment",
+    "why_title_len": "proven winner",
+    "why_photos": "proven winner",
+    "why_format": "testing (new idea)",
+    "why_look": "experiment"
+   },
+   "music": "calm5.mp3",
+   "made_on": "2026-12-27",
+   "folder": "youtube/posts/20261227-1919A",
+   "published": false
   }
  ],
  "playbook": [
-  "NICHE: Focus heavily on high-performing psychology, beliefs_traits, and money_growth niches while completely avoiding relationship topics.",
-  "HOOK: Use curiosity or truth hook types exclusively, completely avoiding shock or number-based hooks.",
+  "NICHE: Focus heavily on psychology, beliefs_traits, and money_growth niches while completely avoiding relationship topics.",
+  "HOOK: Use curiosity or truth hook types exclusively, entirely avoiding shock or number-based hooks.",
   "CONTENT: Stick strictly to a single photo layout as 1 photo significantly outperforms multi-photo formats.",
   "CONTENT: Keep title lengths short to medium under 8 words, strictly avoiding long 9-12 word titles.",
-  "CONTENT: Pair visuals with torn_yellow or classic styling while avoiding dark or heavily torn backgrounds.",
+  "CONTENT: Pair visuals with classic or torn_yellow styling while avoiding torn_dark or heavily cluttered backgrounds.",
   "AVOID: Never use heavy clickbait punctuation or messy curiosity gaps in titles.",
-  "CONTENT: Avoid explicit numbers in titles unless framed directly as behavioral traits.",
+  "CONTENT: Avoid explicit numbers in titles unless framed directly as psychological traits.",
   "CONTENT: Use problems_if format to present relatable daily behaviors and consequences effectively.",
   "CONTENT: Ensure bullet points deliver immediate, highly relatable personal actions rather than vague commands.",
   "CONTENT: Maintain a strong conversational tone in Telugu that instantly resonates with behavioral dilemmas.",
@@ -2500,7 +2575,7 @@
   "reach": 2099.0,
   "value": 0.54
  },
- "last_report": "2026-12-20",
+ "last_report": "2026-12-27",
  "used_photos": [
   "usNoeq3LzHPRI",
   "us43SxbLawFig",
@@ -2547,17 +2622,18 @@
   "usk0P1FHJr8zI",
   "us7gMeEfqq5vc",
   "usCk-Hnmfq-_o",
-  "usKZwliCswyHc"
+  "usKZwliCswyHc",
+  "usAgK_XAqSbfk"
  ],
  "active_powers": [
   "reach",
   "value"
  ],
  "winner_formulas": [
-  "1 photo + Torn_Yellow style + Medium title (5-8 words) + Problems_if format with actionable psychological bullets",
-  "1 photo + Classic style + Short title (3-4 words) + Curiosity hook focusing on hidden human traits or beliefs",
-  "1 photo + Torn_Yellow style + Question-based title + Truth hook addressing daily behavioral habits"
+  "Problem behavior statement + consequence reveal using problems_if format with 1 photo and classic visual style.",
+  "Psychology or belief-based truth hook + short 3-6 word title + 3 actionable personal bullet points.",
+  "Curiosity-driven title style with 1 photo and torn_yellow accent background to maximize viewer retention."
  ],
- "insight": "Data shows that single-photo Shorts using 'torn_yellow' or 'classic' styles with concise titles under 8 words achieve the highest reach and engagement. Psychology and beliefs_traits niches heavily outperform relationships, especially when paired with 'problems_if' formats and curiosity or truth hooks.",
- "learned_on": "2026-12-26"
+ "insight": "Data shows that psychology and beliefs_traits niches paired with single-photo layouts and classic or torn_yellow styles drive the highest reach and value. Avoiding relationship topics and keeping titles under 8 words without forced numbers ensures stronger viewer retention and consistent viral performance.",
+ "learned_on": "2026-12-27"
 }
