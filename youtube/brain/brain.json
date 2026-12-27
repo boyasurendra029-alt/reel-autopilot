@@ -53,10 +53,10 @@
    "age_hours": 242,
    "powers": {
     "reach": 5,
-    "value": 1.0
+    "value": 0.9
    },
-   "viral_score": 3.462,
-   "hook_score": 3.0,
+   "viral_score": 3.424,
+   "hook_score": 2.952,
    "final": true
   },
   {
@@ -118,10 +118,10 @@
    "age_hours": 242,
    "powers": {
     "reach": 5,
-    "value": 2.28
+    "value": 2.06
    },
-   "viral_score": 3.953,
-   "hook_score": 3.639,
+   "viral_score": 3.868,
+   "hook_score": 3.529,
    "final": true
   },
   {
@@ -182,11 +182,11 @@
    },
    "age_hours": 241,
    "powers": {
-    "reach": 2.52,
-    "value": 1.4
+    "reach": 2.88,
+    "value": 1.27
    },
-   "viral_score": 2.088,
-   "hook_score": 1.959,
+   "viral_score": 2.257,
+   "hook_score": 2.071,
    "final": true
   },
   {
@@ -247,11 +247,11 @@
    },
    "age_hours": 241,
    "powers": {
-    "reach": 4.0,
-    "value": 3.97
+    "reach": 4.57,
+    "value": 3.58
    },
-   "viral_score": 3.987,
-   "hook_score": 3.984,
+   "viral_score": 4.191,
+   "hook_score": 4.078,
    "final": true
   },
   {
@@ -369,11 +369,11 @@
    "age_hours": 255,
    "video_id": "BSkVGe-2a8g",
    "powers": {
-    "reach": 1.14,
-    "value": 2.32
+    "reach": 1.3,
+    "value": 2.1
    },
-   "viral_score": 1.594,
-   "hook_score": 1.731,
+   "viral_score": 1.608,
+   "hook_score": 1.7,
    "final": true
   },
   {
@@ -508,11 +508,11 @@
    },
    "age_hours": 257,
    "powers": {
-    "reach": 2.04,
-    "value": 1.3
+    "reach": 2.33,
+    "value": 1.17
    },
-   "viral_score": 1.754,
-   "hook_score": 1.668,
+   "viral_score": 1.885,
+   "hook_score": 1.751,
    "final": true
   },
   {
@@ -578,10 +578,10 @@
    "age_hours": 251,
    "powers": {
     "reach": 5,
-    "value": 2.42
+    "value": 2.18
    },
-   "viral_score": 4.007,
-   "hook_score": 3.71,
+   "viral_score": 3.917,
+   "hook_score": 3.592,
    "final": true
   },
   {
@@ -649,11 +649,11 @@
    },
    "age_hours": 255,
    "powers": {
-    "reach": 0.04,
+    "reach": 0.05,
     "value": 0.0
    },
-   "viral_score": 0.027,
-   "hook_score": 0.022,
+   "viral_score": 0.031,
+   "hook_score": 0.025,
    "final": true
   },
   {
@@ -722,11 +722,11 @@
    },
    "age_hours": 248,
    "powers": {
-    "reach": 1.11,
-    "value": 3.19
+    "reach": 1.26,
+    "value": 2.88
    },
-   "viral_score": 1.907,
-   "hook_score": 2.147,
+   "viral_score": 1.886,
+   "hook_score": 2.072,
    "final": true
   },
   {
@@ -872,10 +872,10 @@
    "age_hours": 249,
    "powers": {
     "reach": 5,
-    "value": 2.07
+    "value": 1.87
    },
-   "viral_score": 3.872,
-   "hook_score": 3.533,
+   "viral_score": 3.795,
+   "hook_score": 3.433,
    "final": true
   },
   {
@@ -945,11 +945,11 @@
    },
    "age_hours": 256,
    "powers": {
-    "reach": 0.13,
+    "reach": 0.15,
     "value": 5
    },
-   "viral_score": 2.004,
-   "hook_score": 2.566,
+   "viral_score": 2.016,
+   "hook_score": 2.575,
    "final": true
   },
   {
@@ -1091,11 +1091,11 @@
    },
    "age_hours": 244,
    "powers": {
-    "reach": 1.0,
-    "value": 3.53
+    "reach": 1.14,
+    "value": 3.18
    },
-   "viral_score": 1.972,
-   "hook_score": 2.263,
+   "viral_score": 1.928,
+   "hook_score": 2.164,
    "final": true
   },
   {
@@ -1316,10 +1316,10 @@
    "age_hours": 256,
    "powers": {
     "reach": 5,
-    "value": 1.73
+    "value": 1.56
    },
-   "viral_score": 3.741,
-   "hook_score": 3.363,
+   "viral_score": 3.676,
+   "hook_score": 3.279,
    "final": true
   },
   {
@@ -1442,16 +1442,16 @@
    "metrics": {
     "likes": 7.0,
     "comments": 0,
-    "views": 14779.0,
-    "reach": 14779.0
+    "views": 14782.0,
+    "reach": 14782.0
    },
-   "age_hours": 217,
+   "age_hours": 221,
    "powers": {
     "reach": 5,
-    "value": 0.88
+    "value": 0.79
    },
-   "viral_score": 3.414,
-   "hook_score": 2.938
+   "viral_score": 3.381,
+   "hook_score": 2.896
   },
   {
    "id": "20261218-2317B",
@@ -1580,7 +1580,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 193,
+   "age_hours": 197,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1648,16 +1648,16 @@
    "metrics": {
     "likes": 1.0,
     "comments": 0,
-    "views": 349.0,
-    "reach": 349.0
+    "views": 350.0,
+    "reach": 350.0
    },
-   "age_hours": 189,
+   "age_hours": 193,
    "powers": {
-    "reach": 0.17,
-    "value": 5
+    "reach": 0.19,
+    "value": 4.77
    },
-   "viral_score": 2.025,
-   "hook_score": 2.583
+   "viral_score": 1.954,
+   "hook_score": 2.483
   },
   {
    "id": "20261220-1815A",
@@ -1723,7 +1723,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 169,
+   "age_hours": 173,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1797,13 +1797,13 @@
     "views": 1062.0,
     "reach": 1062.0
    },
-   "age_hours": 164,
+   "age_hours": 169,
    "powers": {
-    "reach": 0.51,
+    "reach": 0.58,
     "value": 0.0
    },
-   "viral_score": 0.311,
-   "hook_score": 0.253
+   "viral_score": 0.356,
+   "hook_score": 0.289
   },
   {
    "id": "20261221-2128A",
@@ -1870,7 +1870,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 142,
+   "age_hours": 146,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1939,16 +1939,16 @@
    "metrics": {
     "likes": 14.0,
     "comments": 1.0,
-    "views": 15844.0,
-    "reach": 15844.0
+    "views": 15858.0,
+    "reach": 15858.0
    },
-   "age_hours": 136,
+   "age_hours": 141,
    "powers": {
     "reach": 5,
-    "value": 1.64
+    "value": 1.48
    },
-   "viral_score": 3.706,
-   "hook_score": 3.318
+   "viral_score": 3.644,
+   "hook_score": 3.238
   },
   {
    "id": "20261222-2001A",
@@ -2066,18 +2066,18 @@
    "published_at": "2026-12-23T19:49:34.050905+05:30",
    "video_id": "qYEeL94sc0Y",
    "metrics": {
-    "likes": 4.0,
+    "likes": 6.0,
     "comments": 0,
-    "views": 9431.0,
-    "reach": 9431.0
+    "views": 10694.0,
+    "reach": 10694.0
    },
-   "age_hours": 95,
+   "age_hours": 100,
    "powers": {
-    "reach": 4.49,
-    "value": 0.78
+    "reach": 5,
+    "value": 0.94
    },
-   "viral_score": 3.067,
-   "hook_score": 2.639
+   "viral_score": 3.438,
+   "hook_score": 2.969
   },
   {
    "id": "20261224-0042B",
@@ -2149,7 +2149,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 91,
+   "age_hours": 95,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -2217,16 +2217,16 @@
    "metrics": {
     "likes": 21.0,
     "comments": 0,
-    "views": 24501.0,
-    "reach": 24501.0
+    "views": 24540.0,
+    "reach": 24540.0
    },
-   "age_hours": 72,
+   "age_hours": 76,
    "powers": {
     "reach": 5,
-    "value": 1.59
+    "value": 1.43
    },
-   "viral_score": 3.687,
-   "hook_score": 3.293
+   "viral_score": 3.627,
+   "hook_score": 3.215
   },
   {
    "id": "20261225-0034B",
@@ -2292,7 +2292,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 67,
+   "age_hours": 71,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -2361,10 +2361,16 @@
    "metrics": {
     "likes": 1.0,
     "comments": 0,
-    "views": 1512.0,
-    "reach": 1512.0
+    "views": 1573.0,
+    "reach": 1573.0
    },
-   "age_hours": 47
+   "age_hours": 52,
+   "powers": {
+    "reach": 0.86,
+    "value": 1.06
+   },
+   "viral_score": 0.936,
+   "hook_score": 0.96
   },
   {
    "id": "20261226-0025B",
@@ -2431,7 +2437,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 43
+   "age_hours": 47
   },
   {
    "id": "20261226-1906A",
@@ -2499,7 +2505,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 24
+   "age_hours": 29
   },
   {
    "id": "20261227-1919A",
@@ -2556,7 +2562,15 @@
    "folder": "youtube/posts/20261227-1919A",
    "published": true,
    "buffer_id": "6b311882099bea9d0309a2bd",
-   "published_at": "2026-12-27T19:24:12.542036+05:30"
+   "published_at": "2026-12-27T19:24:12.542036+05:30",
+   "video_id": "Qf6l-VKzFPQ",
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "reach": 0
+   },
+   "age_hours": 4
   }
  ],
  "playbook": [
@@ -2574,8 +2588,8 @@
   "AVOID: Avoid long, convoluted title structures that dilute reader attention or exceed 8 words."
  ],
  "baseline": {
-  "reach": 2099.0,
-  "value": 0.54
+  "reach": 1836.0,
+  "value": 0.598
  },
  "last_report": "2026-12-27",
  "used_photos": [
