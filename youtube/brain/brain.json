@@ -53,10 +53,10 @@
    "age_hours": 242,
    "powers": {
     "reach": 5,
-    "value": 0.98
+    "value": 0.99
    },
-   "viral_score": 3.454,
-   "hook_score": 2.991,
+   "viral_score": 3.458,
+   "hook_score": 2.995,
    "final": true
   },
   {
@@ -118,10 +118,10 @@
    "age_hours": 242,
    "powers": {
     "reach": 5,
-    "value": 2.24
+    "value": 2.26
    },
-   "viral_score": 3.937,
-   "hook_score": 3.618,
+   "viral_score": 3.945,
+   "hook_score": 3.628,
    "final": true
   },
   {
@@ -182,11 +182,11 @@
    },
    "age_hours": 241,
    "powers": {
-    "reach": 4.01,
-    "value": 1.38
+    "reach": 3.71,
+    "value": 1.39
    },
-   "viral_score": 2.996,
-   "hook_score": 2.692,
+   "viral_score": 2.815,
+   "hook_score": 2.547,
    "final": true
   },
   {
@@ -248,10 +248,10 @@
    "age_hours": 241,
    "powers": {
     "reach": 5,
-    "value": 3.89
+    "value": 3.93
    },
-   "viral_score": 4.575,
-   "hook_score": 4.447,
+   "viral_score": 4.589,
+   "hook_score": 4.465,
    "final": true
   },
   {
@@ -369,11 +369,11 @@
    "age_hours": 255,
    "video_id": "BSkVGe-2a8g",
    "powers": {
-    "reach": 1.81,
-    "value": 2.28
+    "reach": 1.68,
+    "value": 2.3
    },
-   "viral_score": 1.993,
-   "hook_score": 2.047,
+   "viral_score": 1.917,
+   "hook_score": 1.989,
    "final": true
   },
   {
@@ -508,11 +508,11 @@
    },
    "age_hours": 257,
    "powers": {
-    "reach": 3.25,
-    "value": 1.27
+    "reach": 3.0,
+    "value": 1.28
    },
-   "viral_score": 2.489,
-   "hook_score": 2.261,
+   "viral_score": 2.342,
+   "hook_score": 2.144,
    "final": true
   },
   {
@@ -578,10 +578,10 @@
    "age_hours": 251,
    "powers": {
     "reach": 5,
-    "value": 2.37
+    "value": 2.4
    },
-   "viral_score": 3.99,
-   "hook_score": 3.687,
+   "viral_score": 3.998,
+   "hook_score": 3.698,
    "final": true
   },
   {
@@ -649,11 +649,11 @@
    },
    "age_hours": 255,
    "powers": {
-    "reach": 0.07,
+    "reach": 0.06,
     "value": 0.0
    },
-   "viral_score": 0.043,
-   "hook_score": 0.035,
+   "viral_score": 0.04,
+   "hook_score": 0.032,
    "final": true
   },
   {
@@ -722,11 +722,11 @@
    },
    "age_hours": 248,
    "powers": {
-    "reach": 1.76,
-    "value": 3.13
+    "reach": 1.63,
+    "value": 3.16
    },
-   "viral_score": 2.288,
-   "hook_score": 2.445,
+   "viral_score": 2.217,
+   "hook_score": 2.393,
    "final": true
   },
   {
@@ -872,10 +872,10 @@
    "age_hours": 249,
    "powers": {
     "reach": 5,
-    "value": 2.03
+    "value": 2.05
    },
-   "viral_score": 3.857,
-   "hook_score": 3.514,
+   "viral_score": 3.864,
+   "hook_score": 3.523,
    "final": true
   },
   {
@@ -945,11 +945,11 @@
    },
    "age_hours": 256,
    "powers": {
-    "reach": 0.21,
+    "reach": 0.19,
     "value": 5
    },
-   "viral_score": 2.052,
-   "hook_score": 2.605,
+   "viral_score": 2.042,
+   "hook_score": 2.597,
    "final": true
   },
   {
@@ -1091,11 +1091,11 @@
    },
    "age_hours": 244,
    "powers": {
-    "reach": 1.59,
-    "value": 3.46
+    "reach": 1.47,
+    "value": 3.49
    },
-   "viral_score": 2.311,
-   "hook_score": 2.527,
+   "viral_score": 2.25,
+   "hook_score": 2.483,
    "final": true
   },
   {
@@ -1316,10 +1316,10 @@
    "age_hours": 256,
    "powers": {
     "reach": 5,
-    "value": 1.69
+    "value": 1.71
    },
-   "viral_score": 3.728,
-   "hook_score": 3.347,
+   "viral_score": 3.734,
+   "hook_score": 3.354,
    "final": true
   },
   {
@@ -1448,10 +1448,10 @@
    "age_hours": 244,
    "powers": {
     "reach": 5,
-    "value": 0.86
+    "value": 0.87
    },
-   "viral_score": 3.408,
-   "hook_score": 2.93,
+   "viral_score": 3.411,
+   "hook_score": 2.934,
    "final": true
   },
   {
@@ -1581,7 +1581,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 220,
+   "age_hours": 226,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1649,16 +1649,16 @@
    "metrics": {
     "likes": 1.0,
     "comments": 0,
-    "views": 350.0,
-    "reach": 350.0
+    "views": 354.0,
+    "reach": 354.0
    },
-   "age_hours": 216,
+   "age_hours": 222,
    "powers": {
-    "reach": 0.27,
+    "reach": 0.25,
     "value": 5
    },
-   "viral_score": 2.087,
-   "hook_score": 2.633
+   "viral_score": 2.076,
+   "hook_score": 2.624
   },
   {
    "id": "20261220-1815A",
@@ -1724,7 +1724,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 196,
+   "age_hours": 202,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1798,13 +1798,13 @@
     "views": 1062.0,
     "reach": 1062.0
    },
-   "age_hours": 192,
+   "age_hours": 197,
    "powers": {
-    "reach": 0.81,
+    "reach": 0.75,
     "value": 0.0
    },
-   "viral_score": 0.496,
-   "hook_score": 0.403
+   "viral_score": 0.459,
+   "hook_score": 0.373
   },
   {
    "id": "20261221-2128A",
@@ -1871,7 +1871,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 169,
+   "age_hours": 175,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1940,16 +1940,16 @@
    "metrics": {
     "likes": 14.0,
     "comments": 1.0,
-    "views": 15858.0,
-    "reach": 15858.0
+    "views": 15866.0,
+    "reach": 15866.0
    },
-   "age_hours": 164,
+   "age_hours": 169,
    "powers": {
     "reach": 5,
-    "value": 1.6
+    "value": 1.62
    },
-   "viral_score": 3.693,
-   "hook_score": 3.302
+   "viral_score": 3.699,
+   "hook_score": 3.308
   },
   {
    "id": "20261222-2001A",
@@ -2069,16 +2069,16 @@
    "metrics": {
     "likes": 6.0,
     "comments": 0,
-    "views": 10694.0,
-    "reach": 10694.0
+    "views": 10888.0,
+    "reach": 10888.0
    },
-   "age_hours": 123,
+   "age_hours": 128,
    "powers": {
     "reach": 5,
-    "value": 1.02
+    "value": 1.01
    },
-   "viral_score": 3.469,
-   "hook_score": 3.009
+   "viral_score": 3.465,
+   "hook_score": 3.005
   },
   {
    "id": "20261224-0042B",
@@ -2150,7 +2150,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 118,
+   "age_hours": 124,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -2218,16 +2218,16 @@
    "metrics": {
     "likes": 21.0,
     "comments": 0,
-    "views": 24540.0,
-    "reach": 24540.0
+    "views": 24658.0,
+    "reach": 24658.0
    },
-   "age_hours": 99,
+   "age_hours": 105,
    "powers": {
     "reach": 5,
-    "value": 1.55
+    "value": 1.56
    },
-   "viral_score": 3.675,
-   "hook_score": 3.277
+   "viral_score": 3.677,
+   "hook_score": 3.28
   },
   {
    "id": "20261225-0034B",
@@ -2293,7 +2293,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 94,
+   "age_hours": 100,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -2362,16 +2362,16 @@
    "metrics": {
     "likes": 1.0,
     "comments": 0,
-    "views": 1573.0,
-    "reach": 1573.0
+    "views": 1788.0,
+    "reach": 1788.0
    },
-   "age_hours": 75,
+   "age_hours": 80,
    "powers": {
-    "reach": 1.19,
-    "value": 1.15
+    "reach": 1.25,
+    "value": 1.02
    },
-   "viral_score": 1.179,
-   "hook_score": 1.174
+   "viral_score": 1.166,
+   "hook_score": 1.14
   },
   {
    "id": "20261226-0025B",
@@ -2438,7 +2438,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 70,
+   "age_hours": 76,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -2512,7 +2512,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 51,
+   "age_hours": 57,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -2578,12 +2578,69 @@
    "published_at": "2026-12-27T19:24:12.542036+05:30",
    "video_id": "Qf6l-VKzFPQ",
    "metrics": {
-    "likes": 0,
+    "likes": 10.0,
     "comments": 0,
-    "views": 0,
-    "reach": 0
+    "views": 7448.0,
+    "reach": 7448.0
    },
-   "age_hours": 27
+   "age_hours": 33
+  },
+  {
+   "id": "20261229-0419B",
+   "reel": "B",
+   "topic": "business ideas telugu 2026 lo mobile accessories kiosk pettadam ela - Cost: 30k, Time: 6 hours, Profit: 45k, Steps: wholesale market lo items konandi, small stall rent teesukondi, social media lo reel chesi promote cheyandi, online & offline sales start cheyandi.",
+   "title": "ఈ **బిజినెస్** ఐడియా తెలిస్తే జాబ్ వదిలేస్తారు",
+   "points": [
+    "మొబైల్ యాక్సెస్సరీస్ స్టాల్ పెట్టడం చాలా సింపుల్",
+    "హోల్‌సేల్ మార్కెట్ లో తక్కువ ధరకే ఐటమ్స్ కొనండి",
+    "ప్రారంభ పెట్టుబడి ముప్పై వేల రూపాయల అంచనా మాత్రమే",
+    "రద్దీగా ఉండే ప్రాంతంలో చిన్న స్టాల్ అద్దెకు తీసుకోండి",
+    "రోజుకు ఆరు గంటలు మాత్రమే షాప్ రన్ చేయండి",
+    "సోషల్ మీడియాలో చిన్న రీల్ తీసి బాగా ప్రమోట్ చేయండి",
+    "ఆన్‌లైన్ మరియు ఆఫ్‌లైన్ ద్వారా అమ్మకాలు ప్రారంభించండి",
+    "నెలకు నలభై ఐదు వేల రూపాయల లాభం అంచనా మాత్రమే"
+   ],
+   "yt_title": "మొబైల్ యాక్సెస్సరీస్ బిజినెస్ తో మంచి సంపాదన #shorts",
+   "description": "తక్కువ పెట్టుబడితో మొబైల్ యాక్సెస్సరీస్ బిజినెస్ ప్రారంభించడం ఎలాగో చూడండి. ఈ వీడియో నచ్చితే లైక్ చేసి ఛానెల్ సబ్స్క్రైబ్ చేయండి.\n\n#shorts #telugu #businessideastelugu #mobileaccessoriesbusiness #smallbusinessideas",
+   "tags": [
+    "business ideas telugu",
+    "mobile accessories business",
+    "small business ideas",
+    "side income telugu",
+    "business tips telugu",
+    "nextversion telugu",
+    "business ideas telugu 2026",
+    "business ideas telugu latest",
+    "business ideas telugu for women",
+    "business ideas telugu village",
+    "telugu",
+    "telugu shorts",
+    "తెలుగు"
+   ],
+   "labels": {
+    "niche": "business_ideas",
+    "format": "business_numbers",
+    "look": "classic",
+    "accent": "#E65100",
+    "title_style": "problems after / if you...",
+    "photos": "1",
+    "hook_type": "truth",
+    "title_len": "medium (6-8 words)",
+    "has_number": "no",
+    "is_question": "no"
+   },
+   "why": {
+    "why_niche": "experiment",
+    "why_title": "proven winner",
+    "why_title_len": "proven winner",
+    "why_photos": "proven winner",
+    "why_format": "proven winner",
+    "why_look": "proven winner"
+   },
+   "music": "calm2.mp3",
+   "made_on": "2026-12-29",
+   "folder": "youtube/posts/20261229-0419B",
+   "published": false
   }
  ],
  "playbook": [
@@ -2601,8 +2658,8 @@
   "AVOID: Avoid long, convoluted title structures that dilute reader attention or exceed 8 words."
  ],
  "baseline": {
-  "reach": 1317.5,
-  "value": 0.551
+  "reach": 1425.0,
+  "value": 0.546
  },
  "last_report": "2026-12-27",
  "used_photos": [
@@ -2652,17 +2709,18 @@
   "us7gMeEfqq5vc",
   "usCk-Hnmfq-_o",
   "usKZwliCswyHc",
-  "usAgK_XAqSbfk"
+  "usAgK_XAqSbfk",
+  "us_CWlrK9IJS0"
  ],
  "active_powers": [
   "reach",
   "value"
  ],
  "winner_formulas": [
-  "[Psychological Truth / Sign] + [Hidden Consequence in 6-8 Words] + [1 Photo] + [3 Actionable Bullet Points]",
-  "[Curiosity Hook / Behavior Check] + [If You Do This Result] + [Classic/Torn Yellow Look] + [1 Photo]",
-  "[Beliefs / Traits Dilemma] + [Direct Consequence] + [Medium Title Length] + [1 Photo Layout]"
+  "Problem/Sign Statement Title + Single Photo + 3 Relatable Consequence/Behavior Points",
+  "Curiosity-Driven Hidden Truth Title + Classic/Yellow Visual Look + Direct Psychological Insight Points",
+  "Medium-Length Behavioral Dilemma Title + Single Photo + Actionable Personal Reality Bullet Points"
  ],
- "insight": "Data shows that psychology and beliefs_traits niches dominate performance when paired with single-photo layouts and concise 6-8 word titles. Utilizing truth or curiosity hooks combined with classic or torn_yellow aesthetics consistently drives higher reach and engagement compared to multi-photo or relationship-based formats.",
- "learned_on": "2026-12-28"
+ "insight": "Data shows that psychology and beliefs_traits niches using single photos with classic or torn_yellow backgrounds achieve the highest reach and value. Short-to-medium titles paired with truth or curiosity hooks consistently outperform complex, multi-photo, or shock-based formats.",
+ "learned_on": "2026-12-29"
 }
