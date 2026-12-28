@@ -2640,7 +2640,9 @@
    "music": "calm2.mp3",
    "made_on": "2026-12-29",
    "folder": "youtube/posts/20261229-0419B",
-   "published": false
+   "published": true,
+   "manual": true,
+   "published_at": "2026-12-29T04:20:45.339561+05:30"
   }
  ],
  "playbook": [
