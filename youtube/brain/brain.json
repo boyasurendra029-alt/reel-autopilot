@@ -53,10 +53,10 @@
    "age_hours": 242,
    "powers": {
     "reach": 5,
-    "value": 0.99
+    "value": 0.98
    },
-   "viral_score": 3.458,
-   "hook_score": 2.995,
+   "viral_score": 3.454,
+   "hook_score": 2.99,
    "final": true
   },
   {
@@ -118,10 +118,10 @@
    "age_hours": 242,
    "powers": {
     "reach": 5,
-    "value": 2.26
+    "value": 2.23
    },
-   "viral_score": 3.945,
-   "hook_score": 3.628,
+   "viral_score": 3.936,
+   "hook_score": 3.617,
    "final": true
   },
   {
@@ -182,11 +182,11 @@
    },
    "age_hours": 241,
    "powers": {
-    "reach": 3.71,
-    "value": 1.39
+    "reach": 2.95,
+    "value": 1.37
    },
-   "viral_score": 2.815,
-   "hook_score": 2.547,
+   "viral_score": 2.346,
+   "hook_score": 2.164,
    "final": true
   },
   {
@@ -247,11 +247,11 @@
    },
    "age_hours": 241,
    "powers": {
-    "reach": 5,
-    "value": 3.93
+    "reach": 4.69,
+    "value": 3.89
    },
-   "viral_score": 4.589,
-   "hook_score": 4.465,
+   "viral_score": 4.385,
+   "hook_score": 4.293,
    "final": true
   },
   {
@@ -369,11 +369,11 @@
    "age_hours": 255,
    "video_id": "BSkVGe-2a8g",
    "powers": {
-    "reach": 1.68,
-    "value": 2.3
+    "reach": 1.34,
+    "value": 2.28
    },
-   "viral_score": 1.917,
-   "hook_score": 1.989,
+   "viral_score": 1.699,
+   "hook_score": 1.808,
    "final": true
   },
   {
@@ -508,11 +508,11 @@
    },
    "age_hours": 257,
    "powers": {
-    "reach": 3.0,
-    "value": 1.28
+    "reach": 2.39,
+    "value": 1.27
    },
-   "viral_score": 2.342,
-   "hook_score": 2.144,
+   "viral_score": 1.962,
+   "hook_score": 1.833,
    "final": true
   },
   {
@@ -578,10 +578,10 @@
    "age_hours": 251,
    "powers": {
     "reach": 5,
-    "value": 2.4
+    "value": 2.37
    },
-   "viral_score": 3.998,
-   "hook_score": 3.698,
+   "viral_score": 3.989,
+   "hook_score": 3.686,
    "final": true
   },
   {
@@ -649,11 +649,11 @@
    },
    "age_hours": 255,
    "powers": {
-    "reach": 0.06,
+    "reach": 0.05,
     "value": 0.0
    },
-   "viral_score": 0.04,
-   "hook_score": 0.032,
+   "viral_score": 0.032,
+   "hook_score": 0.026,
    "final": true
   },
   {
@@ -722,11 +722,11 @@
    },
    "age_hours": 248,
    "powers": {
-    "reach": 1.63,
-    "value": 3.16
+    "reach": 1.3,
+    "value": 3.13
    },
-   "viral_score": 2.217,
-   "hook_score": 2.393,
+   "viral_score": 2.001,
+   "hook_score": 2.212,
    "final": true
   },
   {
@@ -872,10 +872,10 @@
    "age_hours": 249,
    "powers": {
     "reach": 5,
-    "value": 2.05
+    "value": 2.03
    },
-   "viral_score": 3.864,
-   "hook_score": 3.523,
+   "viral_score": 3.856,
+   "hook_score": 3.513,
    "final": true
   },
   {
@@ -945,11 +945,11 @@
    },
    "age_hours": 256,
    "powers": {
-    "reach": 0.19,
+    "reach": 0.15,
     "value": 5
    },
-   "viral_score": 2.042,
-   "hook_score": 2.597,
+   "viral_score": 2.018,
+   "hook_score": 2.577,
    "final": true
   },
   {
@@ -1091,11 +1091,11 @@
    },
    "age_hours": 244,
    "powers": {
-    "reach": 1.47,
-    "value": 3.49
+    "reach": 1.17,
+    "value": 3.46
    },
-   "viral_score": 2.25,
-   "hook_score": 2.483,
+   "viral_score": 2.052,
+   "hook_score": 2.316,
    "final": true
   },
   {
@@ -1316,10 +1316,10 @@
    "age_hours": 256,
    "powers": {
     "reach": 5,
-    "value": 1.71
+    "value": 1.69
    },
-   "viral_score": 3.734,
-   "hook_score": 3.354,
+   "viral_score": 3.728,
+   "hook_score": 3.346,
    "final": true
   },
   {
@@ -1448,10 +1448,10 @@
    "age_hours": 244,
    "powers": {
     "reach": 5,
-    "value": 0.87
+    "value": 0.86
    },
-   "viral_score": 3.411,
-   "hook_score": 2.934,
+   "viral_score": 3.407,
+   "hook_score": 2.93,
    "final": true
   },
   {
@@ -1581,13 +1581,14 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 226,
+   "age_hours": 243,
    "powers": {
     "reach": 0.0,
     "value": 0.0
    },
    "viral_score": 0.0,
-   "hook_score": 0.0
+   "hook_score": 0.0,
+   "final": true
   },
   {
    "id": "20261219-2243B",
@@ -1652,13 +1653,13 @@
     "views": 354.0,
     "reach": 354.0
    },
-   "age_hours": 222,
+   "age_hours": 238,
    "powers": {
-    "reach": 0.25,
+    "reach": 0.2,
     "value": 5
    },
-   "viral_score": 2.076,
-   "hook_score": 2.624
+   "viral_score": 2.045,
+   "hook_score": 2.599
   },
   {
    "id": "20261220-1815A",
@@ -1724,7 +1725,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 202,
+   "age_hours": 219,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1798,13 +1799,13 @@
     "views": 1062.0,
     "reach": 1062.0
    },
-   "age_hours": 197,
+   "age_hours": 214,
    "powers": {
-    "reach": 0.75,
+    "reach": 0.59,
     "value": 0.0
    },
-   "viral_score": 0.459,
-   "hook_score": 0.373
+   "viral_score": 0.366,
+   "hook_score": 0.297
   },
   {
    "id": "20261221-2128A",
@@ -1871,7 +1872,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 175,
+   "age_hours": 191,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1943,13 +1944,13 @@
     "views": 15866.0,
     "reach": 15866.0
    },
-   "age_hours": 169,
+   "age_hours": 186,
    "powers": {
     "reach": 5,
-    "value": 1.62
+    "value": 1.6
    },
-   "viral_score": 3.699,
-   "hook_score": 3.308
+   "viral_score": 3.693,
+   "hook_score": 3.301
   },
   {
    "id": "20261222-2001A",
@@ -2072,13 +2073,13 @@
     "views": 10888.0,
     "reach": 10888.0
    },
-   "age_hours": 128,
+   "age_hours": 145,
    "powers": {
     "reach": 5,
-    "value": 1.01
+    "value": 1.0
    },
-   "viral_score": 3.465,
-   "hook_score": 3.005
+   "viral_score": 3.462,
+   "hook_score": 3.0
   },
   {
    "id": "20261224-0042B",
@@ -2150,7 +2151,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 124,
+   "age_hours": 140,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -2221,13 +2222,13 @@
     "views": 24658.0,
     "reach": 24658.0
    },
-   "age_hours": 105,
+   "age_hours": 121,
    "powers": {
     "reach": 5,
-    "value": 1.56
+    "value": 1.55
    },
-   "viral_score": 3.677,
-   "hook_score": 3.28
+   "viral_score": 3.671,
+   "hook_score": 3.273
   },
   {
    "id": "20261225-0034B",
@@ -2293,7 +2294,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 100,
+   "age_hours": 116,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -2365,13 +2366,13 @@
     "views": 1788.0,
     "reach": 1788.0
    },
-   "age_hours": 80,
+   "age_hours": 97,
    "powers": {
-    "reach": 1.25,
-    "value": 1.02
+    "reach": 1.0,
+    "value": 1.01
    },
-   "viral_score": 1.166,
-   "hook_score": 1.14
+   "viral_score": 1.006,
+   "hook_score": 1.007
   },
   {
    "id": "20261226-0025B",
@@ -2438,7 +2439,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 76,
+   "age_hours": 92,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -2512,7 +2513,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 57,
+   "age_hours": 74,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -2583,7 +2584,13 @@
     "views": 7448.0,
     "reach": 7448.0
    },
-   "age_hours": 33
+   "age_hours": 49,
+   "powers": {
+    "reach": 4.17,
+    "value": 2.44
+   },
+   "viral_score": 3.501,
+   "hook_score": 3.301
   },
   {
    "id": "20261229-0419B",
@@ -2643,6 +2650,63 @@
    "published": true,
    "manual": true,
    "published_at": "2026-12-29T04:20:45.339561+05:30"
+  },
+  {
+   "id": "20261229-2050A",
+   "reel": "A",
+   "topic": "Intlo peddalu cheppe mata: Kanti kinda machalu unte bhagyavantulu antaru, elders cheppe 4 hidden signs: 1. Unexpected wealth, 2. Sharp business mind, 3. Leader qualities, 4. Royal life in future.",
+   "title": "కంటి కింద **మచ్చలు** ఉన్నవారికి అదృష్టమా?",
+   "points": [
+    "కంటి కింద మచ్చలు ఉన్నవారు అదృష్టవంతులని పెద్దల నమ్మకం",
+    "జీవితంలో అనుకోని ధనలాభం పొందే అవకాశం ఉంటుందని చెబుతారు",
+    "వ్యాపార రంగంలో ఎవరి సహాయం లేకుండానే పైకి వస్తారు",
+    "సమస్య వచ్చినప్పుడు ముందుండి నడిపించే నాయకత్వ లక్షణాలు ఉంటాయి",
+    "భవిష్యత్తులో రాజులాంటి జీవితాన్ని గడిపే సూచనలు కనిపిస్తాయి",
+    "కొత్త నిర్ణయాలు తీసుకునేటప్పుడు వీరికి మంచి ఇంట్యూషన్ ఉంటుంది",
+    "సమాజంలో వీరికి ప్రత్యేకమైన గౌరవం లభిస్తుందని నమ్ముతారు"
+   ],
+   "yt_title": "కంటి కింద మచ్చలు ఉంటే అదృష్టవంతులేనా? #shorts",
+   "description": "కంటి కింద మచ్చలు ఉన్నవారికి ఎలాంటి భవిష్యత్తు ఉంటుందో పెద్దలు ఏమంటారో చూడండి. ఈ వీడియో నచ్చితే లైక్ చేసి షేర్ చేయండి.\nమరిన్ని ఆసక్తికరమైన విషయాల కోసం మన ఛానల్ ని సబ్స్క్రైబ్ చేసుకోండి.\n\n#shorts #telugu #bodysignstelugu #peddalucheppematalu #luckysignstelugu",
+   "tags": [
+    "body signs telugu",
+    "peddalu cheppe matalu",
+    "lucky signs telugu",
+    "face moles meaning",
+    "telugu beliefs",
+    "future signs",
+    "nextversion telugu",
+    "telugu podcast",
+    "telugu one originals",
+    "think telugu podcast",
+    "yuva tv telugu",
+    "telugu",
+    "telugu shorts",
+    "తెలుగు"
+   ],
+   "labels": {
+    "niche": "beliefs_traits",
+    "format": "signs_beliefs",
+    "look": "torn_big",
+    "accent": "#2E7D32",
+    "title_style": "do these at age N / N signs / N mistakes",
+    "photos": "1",
+    "hook_type": "truth",
+    "title_len": "long (9-12 words)",
+    "has_number": "no",
+    "is_question": "yes"
+   },
+   "why": {
+    "why_niche": "testing (new idea)",
+    "why_title": "experiment",
+    "why_title_len": "experiment",
+    "why_photos": "proven winner",
+    "why_format": "testing (new idea)",
+    "why_look": "testing (new idea)"
+   },
+   "music": "calm5.mp3",
+   "made_on": "2026-12-29",
+   "folder": "youtube/posts/20261229-2050A",
+   "published": false
   }
  ],
  "playbook": [
@@ -2660,8 +2724,8 @@
   "AVOID: Avoid long, convoluted title structures that dilute reader attention or exceed 8 words."
  ],
  "baseline": {
-  "reach": 1425.0,
-  "value": 0.546
+  "reach": 1788.0,
+  "value": 0.551
  },
  "last_report": "2026-12-27",
  "used_photos": [
@@ -2712,7 +2776,8 @@
   "usCk-Hnmfq-_o",
   "usKZwliCswyHc",
   "usAgK_XAqSbfk",
-  "us_CWlrK9IJS0"
+  "us_CWlrK9IJS0",
+  "usyPmXeQvXXu0"
  ],
  "active_powers": [
   "reach",
