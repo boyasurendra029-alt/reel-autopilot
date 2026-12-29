@@ -1653,13 +1653,14 @@
     "views": 354.0,
     "reach": 354.0
    },
-   "age_hours": 238,
+   "age_hours": 243,
    "powers": {
     "reach": 0.2,
     "value": 5
    },
    "viral_score": 2.045,
-   "hook_score": 2.599
+   "hook_score": 2.599,
+   "final": true
   },
   {
    "id": "20261220-1815A",
@@ -1725,7 +1726,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 219,
+   "age_hours": 223,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1799,7 +1800,7 @@
     "views": 1062.0,
     "reach": 1062.0
    },
-   "age_hours": 214,
+   "age_hours": 219,
    "powers": {
     "reach": 0.59,
     "value": 0.0
@@ -1872,7 +1873,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 191,
+   "age_hours": 196,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -1944,7 +1945,7 @@
     "views": 15866.0,
     "reach": 15866.0
    },
-   "age_hours": 186,
+   "age_hours": 191,
    "powers": {
     "reach": 5,
     "value": 1.6
@@ -2073,7 +2074,7 @@
     "views": 10888.0,
     "reach": 10888.0
    },
-   "age_hours": 145,
+   "age_hours": 150,
    "powers": {
     "reach": 5,
     "value": 1.0
@@ -2151,7 +2152,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 140,
+   "age_hours": 145,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -2222,7 +2223,7 @@
     "views": 24658.0,
     "reach": 24658.0
    },
-   "age_hours": 121,
+   "age_hours": 126,
    "powers": {
     "reach": 5,
     "value": 1.55
@@ -2294,7 +2295,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 116,
+   "age_hours": 121,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -2366,7 +2367,7 @@
     "views": 1788.0,
     "reach": 1788.0
    },
-   "age_hours": 97,
+   "age_hours": 102,
    "powers": {
     "reach": 1.0,
     "value": 1.01
@@ -2439,7 +2440,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 92,
+   "age_hours": 97,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -2513,7 +2514,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 74,
+   "age_hours": 79,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -2584,7 +2585,7 @@
     "views": 7448.0,
     "reach": 7448.0
    },
-   "age_hours": 49,
+   "age_hours": 54,
    "powers": {
     "reach": 4.17,
     "value": 2.44
@@ -2709,21 +2710,74 @@
    "published": true,
    "manual": true,
    "published_at": "2026-12-29T20:55:46.678921+05:30"
+  },
+  {
+   "id": "20261230-0145B",
+   "reel": "B",
+   "topic": "love marriage tips telugu: Peddalanu oppinchi pelli chesukovadaniki follow avvalsina 4 smart communication rules.",
+   "title": "ఇంట్లో వాళ్ళని ఒప్పించాలంటే ఈ **తప్పులు** అసలు చేయకండి!",
+   "points": [
+    "పెద్దల మీద కోపంతో ఎప్పుడూ ఇల్లు వదిలి వెళ్లకండి",
+    "మీ ఫోన్ చాట్స్ లేదా పర్సనల్ విషయాలు వాళ్ళ ముందు పెట్టకండి",
+    "అత్యుత్సాహంతో వాళ్ళ నిర్ణయాలను ఎప్పుడూ చిన్నచూపు చూడకండి",
+    "స్నేహితుల సలహా మాత్రమే విని సొంత నిర్ణయాలు తీసుకోకండి",
+    "మీ కెరీర్ గురించి మాట్లాడేటప్పుడు అబద్ధాలు చెప్పకండి",
+    "ఓపిక కోల్పోకుండా నిదానంగా వాళ్ళ మనసు గెలవడానికి ప్రయత్నించండి"
+   ],
+   "yt_title": "పెళ్లి కోసం ఇంట్లో వాళ్లను ఒప్పించేటప్పుడు చేసే పెద్ద పొరపాట్లు! #shorts",
+   "description": "పెద్దల అంగీకారంతో పెళ్లి జరగాలంటే ఈ జాగ్రత్తలు తప్పకుండా పాటించండి.\n\nమరిన్ని మంచి టిప్స్ కోసం మన ఛానల్ ని సబ్స్క్రైబ్ చేయండి.\n\n#shorts #telugu #lovemarriagetelugu #marriagemistakestelugu #relationshiptipstelugu",
+   "tags": [
+    "love marriage telugu",
+    "marriage mistakes telugu",
+    "relationship tips telugu",
+    "telugu facts",
+    "nextversion_telugu",
+    "family bonding",
+    "husband wife relationship tips telugu",
+    "భార్య మాట వినాలంటే ఏం చేయాలి",
+    "భార్య మాట భర్త వినాలంటే ఏం చేయాలి",
+    "marriage planning tips telugu",
+    "telugu",
+    "telugu shorts",
+    "తెలుగు"
+   ],
+   "labels": {
+    "niche": "relationships",
+    "format": "couple_tips",
+    "look": "classic",
+    "accent": "#D11A1A",
+    "title_style": "hard truth",
+    "photos": "1",
+    "hook_type": "curiosity",
+    "title_len": "medium (6-8 words)",
+    "has_number": "no",
+    "is_question": "no"
+   },
+   "why": {
+    "why_niche": "experiment",
+    "why_title": "experiment",
+    "why_title_len": "proven winner",
+    "why_photos": "proven winner",
+    "why_format": "testing (new idea)",
+    "why_look": "proven winner"
+   },
+   "music": "calm4.mp3",
+   "made_on": "2026-12-30",
+   "folder": "youtube/posts/20261230-0145B",
+   "published": false
   }
  ],
  "playbook": [
-  "NICHE: Focus heavily on psychology, beliefs_traits, and money_growth niches while avoiding relationship topics.",
-  "HOOK: Use curiosity and truth hook types exclusively, completely avoiding shock or number-based hooks.",
-  "CONTENT: Stick strictly to a single photo layout as 1 photo significantly outperforms 2-photo formats.",
-  "CONTENT: Keep title lengths short to medium under 8 words, avoiding long 9-12 word titles.",
-  "CONTENT: Use classic or torn_yellow visual styling while completely avoiding torn_dark backgrounds.",
-  "CONTENT: Utilize problems_if and signs_beliefs formats to present relatable behaviors and consequences effectively.",
-  "AVOID: Never use heavy clickbait punctuation or messy curiosity gaps in titles.",
-  "AVOID: Avoid explicit numbers in titles unless framed directly as psychological traits or signs.",
-  "CONTENT: Ensure bullet points deliver immediate, highly relatable personal actions rather than vague commands.",
-  "CONTENT: Maintain a strong conversational tone in Telugu that instantly resonates with behavioral dilemmas.",
-  "HOOK: Structure the initial frame to instantly trigger psychological validation or hidden truths.",
-  "AVOID: Avoid long, convoluted title structures that dilute reader attention or exceed 8 words."
+  "NICHE: Focus heavily on psychology and beliefs_traits niches while completely avoiding relationship topics.",
+  "HOOK: Utilize curiosity and truth hook types to instantly trigger psychological validation.",
+  "CONTENT: Stick strictly to a single photo layout as 1 photo outperforms 2-photo formats significantly.",
+  "CONTENT: Keep title lengths short or medium under 8 words to maximize engagement.",
+  "CONTENT: Use classic or torn visual styles for background layouts while avoiding torn_dark.",
+  "CONTENT: Leverage problems_if and signs_beliefs formats to show clear behavioral consequences.",
+  "AVOID: Never use heavy clickbait punctuation or shock-based hooks.",
+  "AVOID: Avoid long titles exceeding 8 words that dilute viewer attention.",
+  "CONTENT: Ensure bullet points deliver immediate, highly relatable personal actions.",
+  "CONTENT: Maintain a strong, conversational Telugu tone that resonates with everyday human habits."
  ],
  "baseline": {
   "reach": 1788.0,
@@ -2779,17 +2833,18 @@
   "usKZwliCswyHc",
   "usAgK_XAqSbfk",
   "us_CWlrK9IJS0",
-  "usyPmXeQvXXu0"
+  "usyPmXeQvXXu0",
+  "usOqnXRqmGEDs"
  ],
  "active_powers": [
   "reach",
   "value"
  ],
  "winner_formulas": [
-  "Problem/Sign Statement Title + Single Photo + 3 Relatable Consequence/Behavior Points",
-  "Curiosity-Driven Hidden Truth Title + Classic/Yellow Visual Look + Direct Psychological Insight Points",
-  "Medium-Length Behavioral Dilemma Title + Single Photo + Actionable Personal Reality Bullet Points"
+  "Topic intro with a specific personal sign or behavior + 3 actionable behavioral bullet points + 1 photo layout",
+  "Curiosity-driven psychological trait reveal + 3 relatable descriptive points + classic visual background",
+  "Hidden belief or consequence statement + 3 logical explanation points + short-to-medium title"
  ],
- "insight": "Data shows that psychology and beliefs_traits niches using single photos with classic or torn_yellow backgrounds achieve the highest reach and value. Short-to-medium titles paired with truth or curiosity hooks consistently outperform complex, multi-photo, or shock-based formats.",
- "learned_on": "2026-12-29"
+ "insight": "Data shows that psychology and beliefs_traits niches dominate performance when paired with single-photo layouts, curiosity or truth hooks, and concise titles under 8 words. Relationship topics and two-photo formats consistently underperform and should be avoided.",
+ "learned_on": "2026-12-30"
 }
