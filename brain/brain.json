@@ -2642,18 +2642,18 @@
    "ig_code": "DhbBoVKSA0r",
    "ig_url": "https://www.instagram.com/reel/DhbBoVKSA0r/",
    "metrics": {
-    "reach": 7156,
-    "views": 21546,
-    "likes": 112,
-    "comments": 1,
-    "shares": 29,
-    "saved": 84,
+    "reach": 8452,
+    "views": 25935,
+    "likes": 139,
+    "comments": 2,
+    "shares": 34,
+    "saved": 101,
     "follows": 0,
-    "avg_watch_sec": 14.7,
+    "avg_watch_sec": 14.73,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 38,
+   "age_hours": 62,
    "reach_24h": 7156
   },
   {
@@ -2707,14 +2707,19 @@
    "ig_code": "DhdmlpWvqlf",
    "ig_url": "https://www.instagram.com/reel/DhdmlpWvqlf/",
    "metrics": {
-    "reach": 6249,
-    "views": 6249,
-    "likes": 27,
-    "comments": 11,
-    "keyword_comments": 10,
-    "source": "public (Apify)"
+    "reach": 3365,
+    "views": 8768,
+    "likes": 43,
+    "comments": 16,
+    "shares": 20,
+    "saved": 55,
+    "follows": 0,
+    "avg_watch_sec": 11.5,
+    "keyword_comments": 11,
+    "source": "buffer"
    },
-   "age_hours": 14
+   "age_hours": 38,
+   "reach_24h": 3365
   },
   {
    "id": "20261228-2332A",
@@ -2757,7 +2762,18 @@
    "folder": "posts/20261228-2332A",
    "published": true,
    "buffer_id": "6b32a47db3ada33986763467",
-   "published_at": "2026-12-28T23:33:52.050335+05:30"
+   "published_at": "2026-12-28T23:38:52.742000+05:30",
+   "ig_code": "DhgGuMXBZl6",
+   "ig_url": "https://www.instagram.com/reel/DhgGuMXBZl6/",
+   "metrics": {
+    "reach": 4872,
+    "views": 4872,
+    "likes": 19,
+    "comments": 0,
+    "keyword_comments": 0,
+    "source": "public (Apify)"
+   },
+   "age_hours": 15
   }
  ],
  "playbook": [
