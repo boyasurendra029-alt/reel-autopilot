@@ -2822,7 +2822,9 @@
    "music": "calm1.mp3",
    "made_on": "2026-12-30",
    "folder": "youtube/posts/20261230-2008A",
-   "published": false
+   "published": true,
+   "manual": true,
+   "published_at": "2026-12-30T20:16:14.078225+05:30"
   }
  ],
  "playbook": [
