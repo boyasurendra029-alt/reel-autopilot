@@ -2642,18 +2642,18 @@
    "ig_code": "DhbBoVKSA0r",
    "ig_url": "https://www.instagram.com/reel/DhbBoVKSA0r/",
    "metrics": {
-    "reach": 8948,
-    "views": 27792,
-    "likes": 146,
+    "reach": 9378,
+    "views": 29270,
+    "likes": 153,
     "comments": 3,
-    "shares": 38,
-    "saved": 111,
+    "shares": 39,
+    "saved": 118,
     "follows": 0,
-    "avg_watch_sec": 14.68,
+    "avg_watch_sec": 14.88,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 86,
+   "age_hours": 110,
    "reach_24h": 7156,
    "powers": {
     "reach": 1.76,
@@ -2715,18 +2715,18 @@
    "ig_code": "DhdmlpWvqlf",
    "ig_url": "https://www.instagram.com/reel/DhdmlpWvqlf/",
    "metrics": {
-    "reach": 4417,
-    "views": 11571,
-    "likes": 68,
-    "comments": 21,
-    "shares": 33,
-    "saved": 74,
+    "reach": 5175,
+    "views": 13181,
+    "likes": 85,
+    "comments": 22,
+    "shares": 42,
+    "saved": 86,
     "follows": 0,
-    "avg_watch_sec": 11.63,
+    "avg_watch_sec": 11.67,
     "keyword_comments": 14,
     "source": "buffer"
    },
-   "age_hours": 61,
+   "age_hours": 86,
    "reach_24h": 3365,
    "kw_checked": true,
    "powers": {
@@ -2784,18 +2784,18 @@
    "ig_code": "DhgGuMXBZl6",
    "ig_url": "https://www.instagram.com/reel/DhgGuMXBZl6/",
    "metrics": {
-    "reach": 2279,
-    "views": 5754,
-    "likes": 23,
+    "reach": 2768,
+    "views": 6816,
+    "likes": 29,
     "comments": 0,
     "shares": 1,
     "saved": 12,
     "follows": 0,
-    "avg_watch_sec": 10.29,
+    "avg_watch_sec": 10.08,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 38,
+   "age_hours": 62,
    "reach_24h": 2279
   },
   {
@@ -2839,7 +2839,22 @@
    "folder": "posts/20261230-2053A",
    "published": true,
    "buffer_id": "6b352229066df54c828f61fd",
-   "published_at": "2026-12-30T20:54:35.749888+05:30"
+   "published_at": "2026-12-30T20:56:24.807000+05:30",
+   "ig_code": "Dhk99rZBxal",
+   "ig_url": "https://www.instagram.com/reel/Dhk99rZBxal/",
+   "metrics": {
+    "reach": 969,
+    "views": 969,
+    "likes": 7,
+    "comments": 0,
+    "shares": 0,
+    "saved": 3,
+    "follows": 0,
+    "avg_watch_sec": 0,
+    "keyword_comments": 0,
+    "source": "buffer"
+   },
+   "age_hours": 17
   }
  ],
  "playbook": [
