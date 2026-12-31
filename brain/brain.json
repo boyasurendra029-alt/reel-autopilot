@@ -445,12 +445,12 @@
    "age_hours": 208,
    "powers": {
     "reach": 0.61,
-    "spread": 0.58,
-    "value": 0.51,
+    "spread": 0.6,
+    "value": 0.52,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.511,
+   "viral_score": 0.516,
    "final": true
   },
   {
@@ -504,12 +504,12 @@
    "age_hours": 201,
    "powers": {
     "reach": 0.38,
-    "spread": 0.47,
-    "value": 0.41,
+    "spread": 0.48,
+    "value": 0.42,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.385,
+   "viral_score": 0.389,
    "final": true
   },
   {
@@ -564,13 +564,13 @@
    },
    "age_hours": 200,
    "powers": {
-    "reach": 0.97,
-    "spread": 1.23,
-    "value": 0.97,
+    "reach": 0.96,
+    "spread": 1.26,
+    "value": 0.98,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.965,
+   "viral_score": 0.976,
    "final": true
   },
   {
@@ -626,12 +626,12 @@
    "age_hours": 204,
    "powers": {
     "reach": 0.69,
-    "spread": 2.75,
-    "value": 1.69,
+    "spread": 2.81,
+    "value": 1.72,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.645,
+   "viral_score": 1.671,
    "final": true
   },
   {
@@ -688,12 +688,12 @@
    "reach_24h": 1668,
    "powers": {
     "reach": 0.44,
-    "spread": 0.67,
-    "value": 0.59,
+    "spread": 0.69,
+    "value": 0.6,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.522,
+   "viral_score": 0.529,
    "final": true
   },
   {
@@ -748,13 +748,13 @@
    },
    "age_hours": 200,
    "powers": {
-    "reach": 1.36,
-    "spread": 2.15,
-    "value": 2.76,
+    "reach": 1.35,
+    "spread": 2.19,
+    "value": 2.8,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.92,
+   "viral_score": 1.945,
    "final": true
   },
   {
@@ -810,13 +810,13 @@
    "age_hours": 194,
    "reach_24h": 1345,
    "powers": {
-    "reach": 0.43,
-    "spread": 0.28,
-    "value": 0.61,
+    "reach": 0.42,
+    "spread": 0.29,
+    "value": 0.62,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.389,
+   "viral_score": 0.393,
    "final": true
   },
   {
@@ -872,13 +872,13 @@
    "age_hours": 198,
    "reach_24h": 5252,
    "powers": {
-    "reach": 1.4,
-    "spread": 2.48,
-    "value": 1.46,
+    "reach": 1.39,
+    "spread": 2.53,
+    "value": 1.48,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.654,
+   "viral_score": 1.676,
    "final": true
   },
   {
@@ -935,12 +935,12 @@
    "reach_24h": 996,
    "powers": {
     "reach": 0.31,
-    "spread": 1.33,
-    "value": 0.75,
+    "spread": 1.36,
+    "value": 0.76,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.77,
+   "viral_score": 0.782,
    "final": true
   },
   {
@@ -996,13 +996,13 @@
    "age_hours": 198,
    "reach_24h": 2950,
    "powers": {
-    "reach": 0.75,
-    "spread": 1.04,
-    "value": 1.16,
+    "reach": 0.74,
+    "spread": 1.06,
+    "value": 1.17,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.898,
+   "viral_score": 0.909,
    "final": true
   },
   {
@@ -1059,12 +1059,12 @@
    "reach_24h": 1044,
    "powers": {
     "reach": 0.34,
-    "spread": 0.52,
-    "value": 1.06,
+    "spread": 0.53,
+    "value": 1.08,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.587,
+   "viral_score": 0.595,
    "final": true
   },
   {
@@ -1119,13 +1119,13 @@
    },
    "age_hours": 200,
    "powers": {
-    "reach": 1.0,
-    "spread": 1.08,
-    "value": 1.51,
+    "reach": 0.99,
+    "spread": 1.1,
+    "value": 1.54,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.081,
+   "viral_score": 1.093,
    "final": true
   },
   {
@@ -1181,13 +1181,13 @@
    "age_hours": 194,
    "reach_24h": 6413,
    "powers": {
-    "reach": 2.0,
+    "reach": 1.98,
     "spread": 5,
-    "value": 1.54,
+    "value": 1.56,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 2.712,
+   "viral_score": 2.714,
    "final": true
   },
   {
@@ -1242,13 +1242,13 @@
    },
    "age_hours": 201,
    "powers": {
-    "reach": 0.66,
-    "spread": 0.36,
+    "reach": 0.65,
+    "spread": 0.37,
     "value": 0.48,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.435,
+   "viral_score": 0.438,
    "final": true
   },
   {
@@ -1343,12 +1343,12 @@
    "reach_24h": 2319,
    "powers": {
     "reach": 0.59,
-    "spread": 0.7,
-    "value": 0.79,
+    "spread": 0.72,
+    "value": 0.8,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.632,
+   "viral_score": 0.64,
    "final": true
   },
   {
@@ -1404,13 +1404,13 @@
    "age_hours": 212,
    "reach_24h": 2774,
    "powers": {
-    "reach": 0.76,
-    "spread": 0.55,
-    "value": 0.48,
+    "reach": 0.75,
+    "spread": 0.56,
+    "value": 0.49,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.527,
+   "viral_score": 0.531,
    "final": true
   },
   {
@@ -1470,13 +1470,13 @@
    "age_hours": 211,
    "reach_24h": 12859,
    "powers": {
-    "reach": 4.17,
-    "spread": 0.96,
-    "value": 1.04,
+    "reach": 4.14,
+    "spread": 0.98,
+    "value": 1.06,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.693,
+   "viral_score": 1.695,
    "final": true
   },
   {
@@ -1535,12 +1535,12 @@
    "reach_24h": 43397,
    "powers": {
     "reach": 5,
-    "spread": 1.0,
-    "value": 0.65,
+    "spread": 1.02,
+    "value": 0.66,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.796,
+   "viral_score": 1.807,
    "final": true
   },
   {
@@ -1599,12 +1599,12 @@
    "reach_24h": 57577,
    "powers": {
     "reach": 5,
-    "spread": 0.39,
-    "value": 0.68,
+    "spread": 0.4,
+    "value": 0.69,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.591,
+   "viral_score": 1.597,
    "final": true
   },
   {
@@ -1666,13 +1666,13 @@
    "age_hours": 192,
    "reach_24h": 5256,
    "powers": {
-    "reach": 1.33,
-    "spread": 0.76,
-    "value": 1.0,
+    "reach": 1.32,
+    "spread": 0.78,
+    "value": 1.02,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.9,
+   "viral_score": 0.907,
    "final": true
   },
   {
@@ -1734,13 +1734,13 @@
    "age_hours": 215,
    "reach_24h": 8293,
    "powers": {
-    "reach": 2.0,
-    "spread": 0.54,
-    "value": 0.61,
+    "reach": 1.98,
+    "spread": 0.55,
+    "value": 0.62,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.872,
+   "viral_score": 0.875,
    "final": true
   },
   {
@@ -1804,13 +1804,13 @@
    "age_hours": 206,
    "reach_24h": 5457,
    "powers": {
-    "reach": 1.38,
-    "spread": 1.04,
-    "value": 1.19,
+    "reach": 1.37,
+    "spread": 1.06,
+    "value": 1.21,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.067,
+   "viral_score": 1.077,
    "final": true
   },
   {
@@ -1872,13 +1872,13 @@
    "age_hours": 202,
    "reach_24h": 5169,
    "powers": {
-    "reach": 1.28,
-    "spread": 1.55,
-    "value": 1.92,
+    "reach": 1.27,
+    "spread": 1.58,
+    "value": 1.95,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.436,
+   "viral_score": 1.454,
    "final": true
   },
   {
@@ -1941,12 +1941,12 @@
    "age_hours": 209,
    "powers": {
     "reach": 5,
-    "spread": 0.61,
-    "value": 0.91,
+    "spread": 0.62,
+    "value": 0.92,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.735,
+   "viral_score": 1.744,
    "final": true
   },
   {
@@ -2009,13 +2009,13 @@
    "age_hours": 205,
    "reach_24h": 2118,
    "powers": {
-    "reach": 1.13,
-    "spread": 1.22,
-    "value": 1.67,
+    "reach": 1.12,
+    "spread": 1.25,
+    "value": 1.69,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.21,
+   "viral_score": 1.224,
    "final": true
   },
   {
@@ -2656,13 +2656,13 @@
    "age_hours": 110,
    "reach_24h": 7156,
    "powers": {
-    "reach": 1.76,
+    "reach": 1.83,
     "spread": 1.29,
-    "value": 1.65,
+    "value": 1.69,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.386
+   "viral_score": 1.417
   },
   {
    "id": "20261228-0014B",
@@ -2730,14 +2730,14 @@
    "reach_24h": 3365,
    "kw_checked": true,
    "powers": {
-    "reach": 0.87,
-    "spread": 2.27,
-    "value": 2.22,
+    "reach": 1.01,
+    "spread": 2.52,
+    "value": 2.24,
     "follow": 0.0,
-    "sales": 3.17
+    "sales": 2.71
    },
-   "viral_score": 1.679,
-   "comment_rate": 3.17
+   "viral_score": 1.805,
+   "comment_rate": 2.705
   },
   {
    "id": "20261228-2332A",
@@ -2796,7 +2796,15 @@
     "source": "buffer"
    },
    "age_hours": 62,
-   "reach_24h": 2279
+   "reach_24h": 2279,
+   "powers": {
+    "reach": 0.54,
+    "spread": 0.11,
+    "value": 0.58,
+    "follow": 0.0,
+    "sales": 0.0
+   },
+   "viral_score": 0.349
   },
   {
    "id": "20261230-2053A",
@@ -2855,22 +2863,63 @@
     "source": "buffer"
    },
    "age_hours": 17
+  },
+  {
+   "id": "20261231-2108A",
+   "reel": "A",
+   "topic": "Manatho matladuthu vaalla kaallu exit door vaipu point chestunte, vaalla subconscious mind em cheptondi?",
+   "title": "**పాదాల దిశ** చెప్పే 6 రహస్యాలు",
+   "points": [
+    "మాట్లాడుతున్నప్పుడు వాళ్ల **పాదాలు డోర్ వైపు తిరిగితే** అక్కడినుంచి త్వరగా వెళ్లిపోవాలని చూస్తున్నారని అర్థం.",
+    "వాళ్ల **పాదాల దిశ సూటిగా నీవైపే** ఉంటే సంభాషణపై పూర్తి శ్రద్ధ పెడుతున్నారని అర్థం.",
+    "నిలబడినప్పుడు ఒక **కాలు వెనక్కి లాక్కుంటే** వాళ్లు ఆ సంభాషణలో చాలా అసౌకర్యంగా ఫీలవుతున్నారని అర్థం.",
+    "కూర్చున్నప్పుడు కాళ్లు **నీ వైపు మలిచి కూర్చుంటే** నిన్ను మనస్ఫూర్తిగా నమ్ముతున్నారని స్పష్టంగా అర్థమవుతుంది.",
+    "నిలబడినప్పుడు కాలి **ముందు భాగాన్ని పైకెత్తితే** వాళ్ల మనసులో ఏదో గొప్ప సంతోషం ఉందని అర్థం.",
+    "గ్రూప్‌లో నవ్వుతున్నప్పుడు వాళ్ల **పాదాలు ఎవరివైపు తిరుగుతాయో** వాళ్లంటేనే లోలోపల ఎక్కువ ఇష్టమని అర్థం."
+   ],
+   "bridge": null,
+   "cta": null,
+   "caption": "మాట్లాడేటప్పుడు మనుషుల మాటలు అబద్ధం చెప్పినా వాళ్ల బాడీ లాంగ్వేజ్ నిజం చెప్పేస్తుంది.\nఈ సైకాలజీ ట్రిక్ ఎవరికైనా ఉపయోగపడతది అంటే వెంటనే షేర్ చెయ్ మరియు సేవ్ చేసుకో 👇\n#bodylanguage #psychologytelugu #telugureels #darkpsychology #mindset #telugufacts",
+   "pinned_comment": "గ్రూప్‌లో ఉన్నప్పుడు నీ పాదాలు ఎవరివైపు ఉంటాయో ఎప్పుడైనా గమనించావా? కామెంట్ చెయ్ 👇",
+   "labels": {
+    "topic_category": "catching lies and reading people (body language that exposes a liar, what eyes, hands and voice give away, how to read anyone without them knowing)",
+    "title_style": "N signs (… సంకేతాలు): signs she likes you / you are attractive / someone is lying",
+    "n_points": 6,
+    "layout": "classic",
+    "pose": "thinking",
+    "char_style": "closeup",
+    "char_place": "top-left",
+    "music_track": "WhatsApp Audio 2026-12-16 at 12.37.37 PM (1).mpeg",
+    "char_size": "small"
+   },
+   "music": "WhatsApp Audio 2026-12-16 at 12.37.37 PM (1).mpeg",
+   "why": {
+    "why_topic": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_layout": "week test: this week every reel uses 'classic'",
+    "why_n": "proven winner",
+    "why_track": "testing (new idea)",
+    "why_style": "fixed (one thing at a time)"
+   },
+   "made_on": "2026-12-31",
+   "folder": "posts/20261231-2108A",
+   "published": false
   }
  ],
  "playbook": [
   "HOOK: Frame titles around dark truths, secret psychology, and high-status behavioral traits to maximize viral reach.",
   "CONTENT: Focus core topics strictly on human psychology, body language, and silent power dynamics rather than financial victimhood.",
   "CONTENT: Use 5 to 7 punchy, single-line points featuring bold keyword highlights for fast 5-second comprehension.",
-  "CONTENT: Pair the mannequin character exclusively with 'thinking', 'serious', or 'pointing' poses while completely avoiding 'stressed' or 'sad' expressions.",
+  "CONTENT: Pair the mannequin character exclusively with 'thinking', 'serious', or 'shock' poses while completely avoiding 'stressed' or 'sad' expressions.",
   "SALES: Use 'Save' as the primary CTA for high-value educational posts and 'Share' for hard-hitting relatable psychological truths.",
   "AVOID: Avoid long, depressing rants about job stress, middle-class poverty, or unemployment that trigger low reach and dead engagement.",
   "AVOID: Avoid 'Stressed' or 'Sad' character poses that project weakness and drag down overall performance metrics.",
   "AVOID: Avoid weak question-based titles or passive emotional rants that fail to spark shares or viral reach."
  ],
  "baseline": {
-  "reach": 5085,
-  "spread": 3.29,
-  "value": 7.537,
+  "reach": 5130.0,
+  "spread": 3.223,
+  "value": 7.424,
   "follow": 0.0
  },
  "last_report": "2026-12-27",
@@ -2898,10 +2947,10 @@
  "market_date": "2026-12-17",
  "layout_hint": [],
  "winner_formulas": [
-  "title = secret truth or nobody tells you about X; points = short behavioral signs with bold keywords",
-  "title = N signs someone is doing X secretly; points = direct psychological indicators observed in body language",
-  "title = how to control or read anyone without them knowing; points = actionable steps with specific timing or physical cues"
+  "title = dark truth / hidden reality hook; points = direct action or behavioral sign followed by a sharp psychological consequence",
+  "title = specific secret ability or reading people trick; points = sequential body-language cues with bolded keywords",
+  "title = hard-hitting personal contrast or rule; points = progression from observation to silent power response"
  ],
- "insight": "High-performing reels rely on high-status psychological secrets and sharp body-language cues paired with confident mannequin poses. Conversely, depressing financial rants and stressed character expressions consistently fail by triggering low reach and stagnant engagement.",
- "learned_on": "2026-12-30"
+ "insight": "Reels centered on hidden human psychology, body language, and silent power dynamics consistently outperform depressive financial rants. Maintaining empowered character poses and punchy, bolded point structures drives the highest viral reach and saves.",
+ "learned_on": "2026-12-31"
 }
