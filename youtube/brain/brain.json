@@ -1875,13 +1875,14 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 239,
+   "age_hours": 244,
    "powers": {
     "reach": 0.0,
     "value": 0.0
    },
    "viral_score": 0.0,
-   "hook_score": 0.0
+   "hook_score": 0.0,
+   "final": true
   },
   {
    "id": "20261222-0243B",
@@ -1947,7 +1948,7 @@
     "views": 15880.0,
     "reach": 15880.0
    },
-   "age_hours": 233,
+   "age_hours": 239,
    "powers": {
     "reach": 5,
     "value": 1.62
@@ -2076,7 +2077,7 @@
     "views": 10905.0,
     "reach": 10905.0
    },
-   "age_hours": 192,
+   "age_hours": 198,
    "powers": {
     "reach": 5,
     "value": 1.01
@@ -2154,7 +2155,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 188,
+   "age_hours": 193,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -2225,7 +2226,7 @@
     "views": 24711.0,
     "reach": 24711.0
    },
-   "age_hours": 169,
+   "age_hours": 174,
    "powers": {
     "reach": 5,
     "value": 1.56
@@ -2297,7 +2298,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 164,
+   "age_hours": 169,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -2369,7 +2370,7 @@
     "views": 1832.0,
     "reach": 1832.0
    },
-   "age_hours": 144,
+   "age_hours": 149,
    "powers": {
     "reach": 1.0,
     "value": 1.0
@@ -2442,7 +2443,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 140,
+   "age_hours": 145,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -2516,7 +2517,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 121,
+   "age_hours": 126,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -2587,7 +2588,7 @@
     "views": 9386.0,
     "reach": 9386.0
    },
-   "age_hours": 97,
+   "age_hours": 102,
    "powers": {
     "reach": 5,
     "value": 2.15
@@ -2944,19 +2945,75 @@
    "published": true,
    "manual": true,
    "published_at": "2026-12-31T20:26:20.771770+05:30"
+  },
+  {
+   "id": "20270101-0132B",
+   "reel": "B",
+   "topic": "Sankranti mundu intlo ee 4 purana vastu rules miss aithe, dabbulanthaa bakkudai potundi.",
+   "title": "ఇంట్లో ఈ **చిన్న పొరపాట్లు** చేస్తే దరిద్రమే!",
+   "points": [
+    "ఉపయోగించని బట్టలు అలాగే ఉంచితే నెగెటివిటీ వస్తుంది.",
+    "ఇంట్లో చీకటి మూలలు ఉంటే ధనం నిలవదు.",
+    "నీరు కారే కుళాయిలు ఉంటే ఖర్చులు పెరుగుతాయి.",
+    "పాత బూట్లు వాకిట్లో ఉంచితే అరిష్టకం.",
+    "ఇంటిని కళావిహీనంగా ఉంచితే లక్ష్మి ఆగ్రహిస్తుంది.",
+    "ఈ మార్పులు చేసుకుంటే ఇంట్లో సుఖసంతోషాలు ఉంటాయి."
+   ],
+   "yt_title": "పండగ వేళ ఈ పొరపాటు చేస్తే దరిద్రం వెంటాడుతుంది! #shorts",
+   "description": "ఇంటి శుభ్రత విషయంలో మనం చేసే పొరపాట్లు ఏంటో తెలుసుకోండి. సబ్స్క్రైబ్ చేయడం మర్చిపోకండి.\n\n#shorts #telugu #VastuShastra #Telugulifestyle #Homedecortips",
+   "tags": [
+    "Vastu Shastra",
+    "Telugu lifestyle",
+    "Home decor tips",
+    "Sankranti rules",
+    "NextVersion Telugu",
+    "dark psychology facts telugu",
+    "love psychology facts telugu",
+    "girls psychology facts telugu",
+    "sumantv psychology facts in telugu",
+    "telugu",
+    "telugu shorts",
+    "తెలుగు"
+   ],
+   "labels": {
+    "niche": "psychology",
+    "format": "problems_if",
+    "look": "torn",
+    "accent": "#1565C0",
+    "title_style": "if you can't do these...",
+    "photos": "1",
+    "hook_type": "curiosity",
+    "title_len": "medium (6-8 words)",
+    "has_number": "no",
+    "is_question": "no"
+   },
+   "why": {
+    "why_niche": "proven winner",
+    "why_title": "testing (new idea)",
+    "why_title_len": "proven winner",
+    "why_photos": "proven winner",
+    "why_format": "proven winner",
+    "why_look": "experiment"
+   },
+   "music": "calm6.mp3",
+   "made_on": "2027-01-01",
+   "folder": "youtube/posts/20270101-0132B",
+   "published": false
   }
  ],
  "playbook": [
-  "NICHE: Focus heavily on psychology and beliefs_traits niches while completely avoiding relationship topics.",
+  "NICHE: Focus heavily on psychology and beliefs_traits niches while minimizing relationship topics.",
   "HOOK: Utilize curiosity and truth hook types to instantly trigger psychological validation.",
   "CONTENT: Stick strictly to a single photo layout as 1 photo outperforms 2-photo formats significantly.",
   "CONTENT: Keep title lengths short or medium under 8 words to maximize engagement.",
-  "CONTENT: Use classic or torn visual styles for background layouts while avoiding torn_dark.",
+  "CONTENT: Use classic or torn visual styles for background layouts while avoiding torn_dark and torn_big.",
   "CONTENT: Leverage problems_if and signs_beliefs formats to show clear behavioral consequences.",
   "CONTENT: Ensure bullet points deliver immediate, highly relatable personal actions.",
   "CONTENT: Maintain a strong, conversational Telugu tone that resonates with everyday human habits.",
   "AVOID: Never use heavy clickbait punctuation or shock-based hooks.",
-  "AVOID: Avoid long titles exceeding 8 words that dilute viewer attention."
+  "AVOID: Avoid long titles exceeding 8 words that dilute viewer attention.",
+  "AVOID: Avoid using two photos per video to keep retention high.",
+  "AVOID: Do not use numbers in titles as they underperform compared to no-number titles."
  ],
  "baseline": {
   "reach": 1832.0,
@@ -3017,17 +3074,19 @@
   "uswkk2CCLTJqc",
   "usEwZwvmYPL7g",
   "us15cXFq_G5IU",
-  "uscQzUbJIx7qE"
+  "uscQzUbJIx7qE",
+  "usHgpkouYZrSY"
  ],
  "active_powers": [
   "reach",
   "value"
  ],
  "winner_formulas": [
-  "Niche topic + Problem statement or curious behavior + 3 actionable behavioral bullet points + Single photo layout",
-  "Beliefs or traits hook + Behavioral warning or signs + Classic/torn background + Short 3-6 word title",
-  "Psychology-driven truth + Relatable human habit + Direct conversational points + Medium title length"
+  "Niche topic + 1 photo layout + problems_if/signs_beliefs format + medium title under 8 words + truth or curiosity hook",
+  "Psychology/Beliefs focus + classic or torn background + 1 photo + conversational Telugu bullet points + zero number title style",
+  "Short title (3-6 words) + curiosity gap hook + 1 photo visual + behavioral consequence points + high engagement style"
  ],
- "insight": "Data shows that psychology and beliefs_traits niches dominate performance when paired with single-photo layouts and concise 3-to-6 word titles. Shorts featuring clear behavioral consequences ('problems_if' or 'signs_beliefs' formats) and curiosity-driven hooks consistently achieve higher reach and viewer retention than multi-photo or relationship-focused content.",
- "learned_on": "2026-12-31"
+ "insight": "Data shows that psychology and beliefs_traits niches utilizing single-photo layouts with medium-to-short titles under 8 words achieve the highest engagement and reach. Conversely, using 2 photos, adding numbers in titles, or writing long titles over 8 words consistently hurts performance.",
+ "learned_on": "2027-01-01",
+ "last_month_report": "2027-01-01"
 }
