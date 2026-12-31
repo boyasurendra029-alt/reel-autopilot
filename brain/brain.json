@@ -2906,17 +2906,64 @@
    "published": true,
    "buffer_id": "6b3677f81ce30ac4b78b53de",
    "published_at": "2026-12-31T21:12:58.276862+05:30"
+  },
+  {
+   "id": "20270101-0216B",
+   "reel": "B",
+   "topic": "Nuvvu cheppe prathi mataku ammayi tala uputhu unte, thanaki nuvvu ante ishtama leda bore kodtunda?",
+   "title": "ఆమె నిన్ను **ఇష్టపడుతోందా** లేదా బోర్ కొడుతోందా?",
+   "points": [
+    "మాట్లాడేటప్పుడు ఫోన్ పక్కన పడేసి పూర్తిగా వింటుంటే ఆమెకు **నీతో ఉండటమే** చాలా ఇష్టమని అర్థం.",
+    "ప్రతిసారీ నువ్వు చెప్పే జోకులకు పెద్దగా నవ్వుతుంటే నీకు **ఇంప్రెస్ చేయాలనే** ఆరాటం ఉందని అర్థం.",
+    "నీ ముఖం వైపు చూడకుండా కేవలం తల మాత్రమే ఊపుతుంటే అసలు ఆ టాపిక్ **బోర్ కొట్టిందని** అర్థం.",
+    "మాట్లాడేటప్పుడు సడన్‌గా తన వేళ్లతో బల్లపై తడుతుంటే త్వరగా అక్కడ నుండి **వెళ్లిపోవాలని** చూస్తోందని అర్థం.",
+    "నువ్వు ఏదైనా సీరియస్ గా చెప్తుంటే కనుబొమ్మలు కుదించి వింటుంటే నీ ప్రతీ మాటను **మనసారా నమ్ముతుందని** అర్థం."
+   ],
+   "bridge": [
+    "ఫోన్ తో ఖాళీ సమయంలో చేసే సరైన సంపాదన ఉంటేనే",
+    "కుటుంబానికి అండగా నిలబడి జీవితంలో గౌరవం దక్కుతుంది"
+   ],
+   "cta": "ఇన్‌కమ్ పెంచుకోవాలని నిజంగా ఉంటే START అని కామెంట్ చేయి",
+   "caption": "ఈ రీల్ ని ఈ విషయం కచ్చితంగా తెలుసుకోవాల్సిన ఫ్రెండ్ కి షేర్ చెయ్ 👇 సేవ్ చేసుకో.\n\nకామెంట్ START\n\n#telugupsychology #bodylanguagetelugu #attractionsigns #relationships #telugureels #mindreading",
+   "pinned_comment": "నీకు ఈ సైకాలజీ సైన్ ఎక్కడైనా ఎదురైందా? కామెంట్ చెయ్ 👇",
+   "labels": {
+    "topic_category": "signs she or he likes you (eyes, hands, feet, voice, texting, how they behave around you, signs you look attractive)",
+    "title_style": "question hook: 'ఆమె నిన్ను ఇష్టపడుతోందా?' / 'అతను అబద్ధం చెబుతున్నాడా?' (one short question)",
+    "n_points": 5,
+    "layout": "classic",
+    "pose": "serious",
+    "char_style": "closeup",
+    "char_place": "middle-right",
+    "music_track": "WhatsApp Audio 2026-12-16 at 12.37.37 PM (2).mpeg",
+    "char_size": "small",
+    "bridge_type": "extra income: people with one online skill earn a second income from the phone, while others stay stuck on one salary",
+    "cta_type": "challenge: only if you really want to earn, comment KEYWORD"
+   },
+   "music": "WhatsApp Audio 2026-12-16 at 12.37.37 PM (2).mpeg",
+   "why": {
+    "why_topic": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_layout": "week test: this week every reel uses 'classic'",
+    "why_n": "testing (new idea)",
+    "why_track": "testing (new idea)",
+    "why_style": "fixed (one thing at a time)",
+    "why_bridge": "testing (new idea)",
+    "why_cta": "testing"
+   },
+   "made_on": "2027-01-01",
+   "folder": "posts/20270101-0216B",
+   "published": false
   }
  ],
  "playbook": [
-  "HOOK: Frame titles around dark truths, secret psychology, and high-status behavioral traits to maximize viral reach.",
-  "CONTENT: Focus core topics strictly on human psychology, body language, and silent power dynamics rather than financial victimhood.",
-  "CONTENT: Use 5 to 7 punchy, single-line points featuring bold keyword highlights for fast 5-second comprehension.",
-  "CONTENT: Pair the mannequin character exclusively with 'thinking', 'serious', or 'shock' poses while completely avoiding 'stressed' or 'sad' expressions.",
+  "HOOK: Frame reel titles around high-status behavioral traits, dark psychological truths, and secret manipulation tactics to maximize reach.",
+  "CONTENT: Focus strictly on human psychology, body language, and silent power dynamics while eliminating depressing job or financial rants.",
+  "CONTENT: Use 5 to 7 short, punchy single-line points with bold keyword highlights for fast 5-second reading.",
+  "CONTENT: Pair the mannequin character exclusively with 'thinking', 'serious', or 'shock' expressions while strictly avoiding 'stressed' or 'sad' poses.",
   "SALES: Use 'Save' as the primary CTA for high-value educational posts and 'Share' for hard-hitting relatable psychological truths.",
-  "AVOID: Avoid long, depressing rants about job stress, middle-class poverty, or unemployment that trigger low reach and dead engagement.",
-  "AVOID: Avoid 'Stressed' or 'Sad' character poses that project weakness and drag down overall performance metrics.",
-  "AVOID: Avoid weak question-based titles or passive emotional rants that fail to spark shares or viral reach."
+  "AVOID: Avoid long, depressing rants about middle-class struggle, unemployment, or job stress that trigger dead engagement and low reach.",
+  "AVOID: Avoid 'Stressed' or 'Sad' character poses that project weakness and pull down overall performance metrics.",
+  "AVOID: Avoid weak question-based titles or passive emotional complaints that fail to spark shares or viral reach."
  ],
  "baseline": {
   "reach": 5130.0,
@@ -2949,10 +2996,11 @@
  "market_date": "2026-12-17",
  "layout_hint": [],
  "winner_formulas": [
-  "title = dark truth / hidden reality hook; points = direct action or behavioral sign followed by a sharp psychological consequence",
-  "title = specific secret ability or reading people trick; points = sequential body-language cues with bolded keywords",
-  "title = hard-hitting personal contrast or rule; points = progression from observation to silent power response"
+  "title = secret truth / corporate reality check; points = harsh workplace or social consequence of blind loyalty or inaction",
+  "title = N signs someone is doing X without knowing; points = specific observable body language or behavioral trigger with bold keywords",
+  "title = how to silently control anyone; points = step-by-step micro-actions on posture, silence, and eye contact"
  ],
- "insight": "Reels centered on hidden human psychology, body language, and silent power dynamics consistently outperform depressive financial rants. Maintaining empowered character poses and punchy, bolded point structures drives the highest viral reach and saves.",
- "learned_on": "2026-12-31"
+ "insight": "High-performing reels succeed by focusing on empowering psychological insights, body language secrets, and confident 'thinking' or 'shock' character poses. Conversely, reels that lean into depressing financial struggles, unemployment rants, and 'stressed' character expressions consistently fail by triggering low reach and poor engagement.",
+ "learned_on": "2027-01-01",
+ "last_month_report": "2027-01-01"
 }
