@@ -2998,7 +2998,9 @@
    },
    "made_on": "2027-01-01",
    "folder": "posts/20270101-2127A",
-   "published": false
+   "published": true,
+   "manual": true,
+   "published_at": "2027-01-01T21:27:58.051949+05:30"
   }
  ],
  "playbook": [
