@@ -2642,18 +2642,18 @@
    "ig_code": "DhbBoVKSA0r",
    "ig_url": "https://www.instagram.com/reel/DhbBoVKSA0r/",
    "metrics": {
-    "reach": 9378,
-    "views": 29270,
-    "likes": 153,
+    "reach": 10437,
+    "views": 32423,
+    "likes": 160,
     "comments": 3,
-    "shares": 39,
-    "saved": 118,
+    "shares": 41,
+    "saved": 126,
     "follows": 0,
-    "avg_watch_sec": 14.88,
+    "avg_watch_sec": 14.73,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 110,
+   "age_hours": 134,
    "reach_24h": 7156,
    "powers": {
     "reach": 1.83,
@@ -2715,18 +2715,18 @@
    "ig_code": "DhdmlpWvqlf",
    "ig_url": "https://www.instagram.com/reel/DhdmlpWvqlf/",
    "metrics": {
-    "reach": 5175,
-    "views": 13181,
-    "likes": 85,
+    "reach": 6092,
+    "views": 15296,
+    "likes": 91,
     "comments": 22,
-    "shares": 42,
-    "saved": 86,
+    "shares": 44,
+    "saved": 89,
     "follows": 0,
-    "avg_watch_sec": 11.67,
+    "avg_watch_sec": 11.64,
     "keyword_comments": 14,
     "source": "buffer"
    },
-   "age_hours": 86,
+   "age_hours": 110,
    "reach_24h": 3365,
    "kw_checked": true,
    "powers": {
@@ -2784,18 +2784,18 @@
    "ig_code": "DhgGuMXBZl6",
    "ig_url": "https://www.instagram.com/reel/DhgGuMXBZl6/",
    "metrics": {
-    "reach": 2768,
-    "views": 6816,
-    "likes": 29,
+    "reach": 3235,
+    "views": 7902,
+    "likes": 32,
     "comments": 0,
     "shares": 1,
-    "saved": 12,
+    "saved": 14,
     "follows": 0,
     "avg_watch_sec": 10.08,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 62,
+   "age_hours": 87,
    "reach_24h": 2279,
    "powers": {
     "reach": 0.54,
@@ -2851,18 +2851,18 @@
    "ig_code": "Dhk99rZBxal",
    "ig_url": "https://www.instagram.com/reel/Dhk99rZBxal/",
    "metrics": {
-    "reach": 969,
-    "views": 969,
-    "likes": 7,
+    "reach": 24300,
+    "views": 64332,
+    "likes": 158,
     "comments": 0,
-    "shares": 0,
-    "saved": 3,
+    "shares": 38,
+    "saved": 126,
     "follows": 0,
-    "avg_watch_sec": 0,
+    "avg_watch_sec": 11.75,
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 17
+   "age_hours": 41
   },
   {
    "id": "20261231-2108A",
@@ -2905,7 +2905,9 @@
    "folder": "posts/20261231-2108A",
    "published": true,
    "buffer_id": "6b3677f81ce30ac4b78b53de",
-   "published_at": "2026-12-31T21:12:58.276862+05:30"
+   "published_at": "2026-12-31T21:13:47.533000+05:30",
+   "ig_code": "Dhnk0sIvMfu",
+   "ig_url": "https://www.instagram.com/reel/Dhnk0sIvMfu/"
   },
   {
    "id": "20270101-0216B",
@@ -2954,7 +2956,8 @@
    "folder": "posts/20270101-0216B",
    "published": true,
    "buffer_id": "6b36bf4e5871fb99d511a8fe",
-   "published_at": "2027-01-01T02:17:11.364133+05:30"
+   "published_at": "2027-01-01T02:17:11.364133+05:30",
+   "buffer_error": "It looks like Buffer has lost the authorization to post to Facebook. No need to worry, though!"
   }
  ],
  "playbook": [
