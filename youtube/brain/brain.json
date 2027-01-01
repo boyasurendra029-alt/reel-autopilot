@@ -1948,13 +1948,14 @@
     "views": 15880.0,
     "reach": 15880.0
    },
-   "age_hours": 239,
+   "age_hours": 258,
    "powers": {
     "reach": 5,
     "value": 1.62
    },
    "viral_score": 3.698,
-   "hook_score": 3.308
+   "hook_score": 3.308,
+   "final": true
   },
   {
    "id": "20261222-2001A",
@@ -2077,7 +2078,7 @@
     "views": 10905.0,
     "reach": 10905.0
    },
-   "age_hours": 198,
+   "age_hours": 217,
    "powers": {
     "reach": 5,
     "value": 1.01
@@ -2155,7 +2156,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 193,
+   "age_hours": 212,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -2226,7 +2227,7 @@
     "views": 24711.0,
     "reach": 24711.0
    },
-   "age_hours": 174,
+   "age_hours": 193,
    "powers": {
     "reach": 5,
     "value": 1.56
@@ -2298,7 +2299,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 169,
+   "age_hours": 188,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -2370,7 +2371,7 @@
     "views": 1832.0,
     "reach": 1832.0
    },
-   "age_hours": 149,
+   "age_hours": 169,
    "powers": {
     "reach": 1.0,
     "value": 1.0
@@ -2443,7 +2444,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 145,
+   "age_hours": 164,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -2517,7 +2518,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 126,
+   "age_hours": 146,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -2588,7 +2589,7 @@
     "views": 9386.0,
     "reach": 9386.0
    },
-   "age_hours": 102,
+   "age_hours": 121,
    "powers": {
     "reach": 5,
     "value": 2.15
@@ -3001,6 +3002,61 @@
    "published": true,
    "manual": true,
    "published_at": "2027-01-01T01:36:11.530312+05:30"
+  },
+  {
+   "id": "20270101-2047A",
+   "reel": "A",
+   "topic": "Intlo peddalu cheppe mata: Sankranti roju sandhya samayam lo deepam pettakapothe daridram antaru, 4 reasons.",
+   "title": "పెద్దలు చెప్పిన **దీపారాధన** వెనుక ఉన్న అసలు సైన్స్!",
+   "points": [
+    "సూర్యాస్తమయ వేళ ఇంట దీపం వెలిగిస్తే మంచి జరుగుతుంది",
+    "దీపం కాంతి చీకటిని పారద్రోలి నెగెటివిటీని దూరం చేస్తుంది",
+    "పండుగ రోజుల్లో దీపారాధన చేయకపోవడం అశుభం అంటారు",
+    "ఇంట్లో సుఖశాంతులు ఉండాలంటే సాయంత్రం పూజ ముఖ్యం",
+    "పెద్దల మాటల్లో దాగి ఉన్న సైన్స్ ఇదే"
+   ],
+   "yt_title": "సంద్యా వేళ దీపం పెట్టకపోతే నిజంగా నష్టమా? #shorts",
+   "description": "పెద్దలు చెప్పిన సంప్రదాయాల వెనుక ఉన్న అసలు కారణాలు ఏమిటో ఈ వీడియోలో చూడండి.\n\nఈ వీడియోని మీ వాట్సాప్ గ్రూప్స్ లో షేర్ చేయండి.\n\n#shorts #telugu #deepamsecrets #traditionalbeliefs #sankrantispecial",
+   "tags": [
+    "deepam secrets",
+    "traditional beliefs",
+    "sankranti special",
+    "telugu facts",
+    "house positive energy",
+    "peddalu",
+    "daily habits",
+    "telugu shorts",
+    "vastu telugu house",
+    "vastu telugu song",
+    "vastu telugu east facing house",
+    "vastu telugu lo",
+    "telugu",
+    "తెలుగు"
+   ],
+   "labels": {
+    "niche": "beliefs_traits",
+    "format": "signs_beliefs",
+    "look": "classic",
+    "accent": "#D11A1A",
+    "title_style": "do these at age N / N signs / N mistakes",
+    "photos": "1",
+    "hook_type": "truth",
+    "title_len": "medium (6-8 words)",
+    "has_number": "no",
+    "is_question": "no"
+   },
+   "why": {
+    "why_niche": "testing (new idea)",
+    "why_title": "experiment",
+    "why_title_len": "proven winner",
+    "why_photos": "proven winner",
+    "why_format": "proven winner",
+    "why_look": "proven winner"
+   },
+   "music": "calm1.mp3",
+   "made_on": "2027-01-01",
+   "folder": "youtube/posts/20270101-2047A",
+   "published": false
   }
  ],
  "playbook": [
@@ -3077,7 +3133,8 @@
   "usEwZwvmYPL7g",
   "us15cXFq_G5IU",
   "uscQzUbJIx7qE",
-  "usHgpkouYZrSY"
+  "usHgpkouYZrSY",
+  "usVuVERuIXWMc"
  ],
  "active_powers": [
   "reach",
