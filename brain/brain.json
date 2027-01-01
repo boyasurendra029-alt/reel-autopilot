@@ -444,13 +444,13 @@
    },
    "age_hours": 208,
    "powers": {
-    "reach": 0.61,
+    "reach": 0.58,
     "spread": 0.6,
     "value": 0.52,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.516,
+   "viral_score": 0.508,
    "final": true
   },
   {
@@ -503,13 +503,13 @@
    },
    "age_hours": 201,
    "powers": {
-    "reach": 0.38,
+    "reach": 0.36,
     "spread": 0.48,
     "value": 0.42,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.389,
+   "viral_score": 0.384,
    "final": true
   },
   {
@@ -564,13 +564,13 @@
    },
    "age_hours": 200,
    "powers": {
-    "reach": 0.96,
+    "reach": 0.91,
     "spread": 1.26,
     "value": 0.98,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.976,
+   "viral_score": 0.964,
    "final": true
   },
   {
@@ -625,13 +625,13 @@
    },
    "age_hours": 204,
    "powers": {
-    "reach": 0.69,
+    "reach": 0.65,
     "spread": 2.81,
     "value": 1.72,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.671,
+   "viral_score": 1.662,
    "final": true
   },
   {
@@ -687,13 +687,13 @@
    "age_hours": 199,
    "reach_24h": 1668,
    "powers": {
-    "reach": 0.44,
+    "reach": 0.42,
     "spread": 0.69,
     "value": 0.6,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.529,
+   "viral_score": 0.523,
    "final": true
   },
   {
@@ -748,13 +748,13 @@
    },
    "age_hours": 200,
    "powers": {
-    "reach": 1.35,
+    "reach": 1.28,
     "spread": 2.19,
     "value": 2.8,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.945,
+   "viral_score": 1.928,
    "final": true
   },
   {
@@ -810,13 +810,13 @@
    "age_hours": 194,
    "reach_24h": 1345,
    "powers": {
-    "reach": 0.42,
+    "reach": 0.4,
     "spread": 0.29,
     "value": 0.62,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.393,
+   "viral_score": 0.387,
    "final": true
   },
   {
@@ -872,13 +872,13 @@
    "age_hours": 198,
    "reach_24h": 5252,
    "powers": {
-    "reach": 1.39,
+    "reach": 1.32,
     "spread": 2.53,
     "value": 1.48,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.676,
+   "viral_score": 1.658,
    "final": true
   },
   {
@@ -934,13 +934,13 @@
    "age_hours": 216,
    "reach_24h": 996,
    "powers": {
-    "reach": 0.31,
+    "reach": 0.3,
     "spread": 1.36,
     "value": 0.76,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.782,
+   "viral_score": 0.778,
    "final": true
   },
   {
@@ -996,13 +996,13 @@
    "age_hours": 198,
    "reach_24h": 2950,
    "powers": {
-    "reach": 0.74,
+    "reach": 0.7,
     "spread": 1.06,
     "value": 1.17,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.909,
+   "viral_score": 0.9,
    "final": true
   },
   {
@@ -1058,13 +1058,13 @@
    "age_hours": 217,
    "reach_24h": 1044,
    "powers": {
-    "reach": 0.34,
+    "reach": 0.32,
     "spread": 0.53,
     "value": 1.08,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.595,
+   "viral_score": 0.591,
    "final": true
   },
   {
@@ -1119,13 +1119,13 @@
    },
    "age_hours": 200,
    "powers": {
-    "reach": 0.99,
+    "reach": 0.94,
     "spread": 1.1,
     "value": 1.54,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.093,
+   "viral_score": 1.081,
    "final": true
   },
   {
@@ -1181,13 +1181,13 @@
    "age_hours": 194,
    "reach_24h": 6413,
    "powers": {
-    "reach": 1.98,
+    "reach": 1.88,
     "spread": 5,
     "value": 1.56,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 2.714,
+   "viral_score": 2.689,
    "final": true
   },
   {
@@ -1242,13 +1242,13 @@
    },
    "age_hours": 201,
    "powers": {
-    "reach": 0.65,
+    "reach": 0.62,
     "spread": 0.37,
     "value": 0.48,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.438,
+   "viral_score": 0.43,
    "final": true
   },
   {
@@ -1342,13 +1342,13 @@
    "age_hours": 196,
    "reach_24h": 2319,
    "powers": {
-    "reach": 0.59,
+    "reach": 0.56,
     "spread": 0.72,
     "value": 0.8,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.64,
+   "viral_score": 0.632,
    "final": true
   },
   {
@@ -1404,13 +1404,13 @@
    "age_hours": 212,
    "reach_24h": 2774,
    "powers": {
-    "reach": 0.75,
+    "reach": 0.72,
     "spread": 0.56,
     "value": 0.49,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.531,
+   "viral_score": 0.522,
    "final": true
   },
   {
@@ -1470,13 +1470,13 @@
    "age_hours": 211,
    "reach_24h": 12859,
    "powers": {
-    "reach": 4.14,
+    "reach": 3.93,
     "spread": 0.98,
     "value": 1.06,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.695,
+   "viral_score": 1.643,
    "final": true
   },
   {
@@ -1666,13 +1666,13 @@
    "age_hours": 192,
    "reach_24h": 5256,
    "powers": {
-    "reach": 1.32,
+    "reach": 1.25,
     "spread": 0.78,
     "value": 1.02,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.907,
+   "viral_score": 0.89,
    "final": true
   },
   {
@@ -1734,13 +1734,13 @@
    "age_hours": 215,
    "reach_24h": 8293,
    "powers": {
-    "reach": 1.98,
+    "reach": 1.88,
     "spread": 0.55,
     "value": 0.62,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.875,
+   "viral_score": 0.85,
    "final": true
   },
   {
@@ -1804,13 +1804,13 @@
    "age_hours": 206,
    "reach_24h": 5457,
    "powers": {
-    "reach": 1.37,
+    "reach": 1.3,
     "spread": 1.06,
     "value": 1.21,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.077,
+   "viral_score": 1.059,
    "final": true
   },
   {
@@ -1872,13 +1872,13 @@
    "age_hours": 202,
    "reach_24h": 5169,
    "powers": {
-    "reach": 1.27,
+    "reach": 1.2,
     "spread": 1.58,
     "value": 1.95,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.454,
+   "viral_score": 1.438,
    "final": true
   },
   {
@@ -2009,13 +2009,13 @@
    "age_hours": 205,
    "reach_24h": 2118,
    "powers": {
-    "reach": 1.12,
+    "reach": 1.06,
     "spread": 1.25,
     "value": 1.69,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.224,
+   "viral_score": 1.21,
    "final": true
   },
   {
@@ -2656,13 +2656,13 @@
    "age_hours": 134,
    "reach_24h": 7156,
    "powers": {
-    "reach": 1.83,
-    "spread": 1.29,
-    "value": 1.69,
+    "reach": 1.93,
+    "spread": 1.22,
+    "value": 1.63,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 1.417
+   "viral_score": 1.397
   },
   {
    "id": "20261228-0014B",
@@ -2730,14 +2730,14 @@
    "reach_24h": 3365,
    "kw_checked": true,
    "powers": {
-    "reach": 1.01,
-    "spread": 2.52,
-    "value": 2.24,
+    "reach": 1.13,
+    "spread": 2.24,
+    "value": 1.97,
     "follow": 0.0,
-    "sales": 2.71
+    "sales": 2.3
    },
-   "viral_score": 1.805,
-   "comment_rate": 2.705
+   "viral_score": 1.657,
+   "comment_rate": 2.298
   },
   {
    "id": "20261228-2332A",
@@ -2798,13 +2798,13 @@
    "age_hours": 87,
    "reach_24h": 2279,
    "powers": {
-    "reach": 0.54,
-    "spread": 0.11,
+    "reach": 0.6,
+    "spread": 0.1,
     "value": 0.58,
     "follow": 0.0,
     "sales": 0.0
    },
-   "viral_score": 0.349
+   "viral_score": 0.358
   },
   {
    "id": "20261230-2053A",
@@ -2958,6 +2958,47 @@
    "buffer_id": "6b36bf4e5871fb99d511a8fe",
    "published_at": "2027-01-01T02:17:11.364133+05:30",
    "buffer_error": "It looks like Buffer has lost the authorization to post to Facebook. No need to worry, though!"
+  },
+  {
+   "id": "20270101-2127A",
+   "reel": "A",
+   "topic": "Chatting lo evaraina prathi message ki okate sticker pampistunnarante vaari awkwardness ki sign",
+   "title": "అతి **చాటింగ్ సంకేతాలు** మరియు అర్థం",
+   "points": [
+    "ప్రతి మెసేజ్ కి ఒకే స్టిక్కర్ పంపిస్తున్నారంటే వారి **అసౌకర్యానికి సంకేతం** అని స్పష్టంగా తెలుస్తుంది.",
+    "మాట్లాడటానికి ఆసక్తి లేనప్పుడు కేవలం బొమ్మలతో కాలక్షేపం చేస్తూ **దూరం పెడుతున్నారని** ఇట్టే అర్థం చేసుకోవచ్చు.",
+    "ఎక్కువ ఆలోచించకుండా కేవలం ఒకే రెస్పాన్స్ ఇస్తున్నారంటే ఆ సంభాషణను **ముగించాలనుకుంటున్నారని** గ్రహించాలి.",
+    "నిజమైన ఆసక్తి ఉన్నవారు కొత్త విషయాలు మాట్లాడతారు కానీ ఇలా రిపీట్ చేయరని **సైకాలజీ చెబుతోంది**.",
+    "అవతలి వారి ఈ రకమైన మొహమాటం వెనుక నిన్ను నొప్పించకూడదనే **ఉద్దేశం మాత్రమే** దాగి ఉంటుంది.",
+    "ఇలాంటి సమయంలో నువ్వే ముందుగా సంభాషణ ఆపి వాళ్ళకి **స్పేస్ ఇవ్వడం** అన్నిటికంటే తెలివైన పని."
+   ],
+   "bridge": null,
+   "cta": null,
+   "caption": "ఈ రీల్ ని ఈ విషయం తెలుసుకోవాల్సిన ఫ్రెండ్ కి షేర్ చెయ్ 👇 సేవ్ చేసుకో\n\n#telugupsychology #bodylanguage #chattingtips #relationshipgoals #telugureels #humanbehavior",
+   "pinned_comment": "నీకు ఇలాంటి అనుభవం ఎప్పుడైనా జరిగిందా? కామెంట్ చెయ్ 👇",
+   "labels": {
+    "topic_category": "what people mean when they say things (what she really means, what men's words mean, hidden meaning of common sentences and behaviours)",
+    "title_style": "N signs (… సంకేతాలు): signs she likes you / you are attractive / someone is lying",
+    "n_points": 6,
+    "layout": "classic",
+    "pose": "stressed",
+    "char_style": "closeup",
+    "char_place": "top-right",
+    "music_track": "WhatsApp Audio 2026-12-16 at 12.37.36 PM.mpeg",
+    "char_size": "small"
+   },
+   "music": "WhatsApp Audio 2026-12-16 at 12.37.36 PM.mpeg",
+   "why": {
+    "why_topic": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_layout": "week test: this week every reel uses 'classic'",
+    "why_n": "proven winner",
+    "why_track": "proven winner",
+    "why_style": "fixed (one thing at a time)"
+   },
+   "made_on": "2027-01-01",
+   "folder": "posts/20270101-2127A",
+   "published": false
   }
  ],
  "playbook": [
@@ -2971,7 +3012,7 @@
   "AVOID: Avoid weak question-based titles or passive emotional complaints that fail to spark shares or viral reach."
  ],
  "baseline": {
-  "reach": 5130.0,
+  "reach": 5403.5,
   "spread": 3.223,
   "value": 7.424,
   "follow": 0.0
