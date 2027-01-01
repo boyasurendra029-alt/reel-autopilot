@@ -53,10 +53,10 @@
    "age_hours": 242,
    "powers": {
     "reach": 5,
-    "value": 0.99
+    "value": 1.0
    },
-   "viral_score": 3.458,
-   "hook_score": 2.995,
+   "viral_score": 3.46,
+   "hook_score": 2.998,
    "final": true
   },
   {
@@ -118,10 +118,10 @@
    "age_hours": 242,
    "powers": {
     "reach": 5,
-    "value": 2.26
+    "value": 2.27
    },
-   "viral_score": 3.944,
-   "hook_score": 3.628,
+   "viral_score": 3.949,
+   "hook_score": 3.634,
    "final": true
   },
   {
@@ -182,11 +182,11 @@
    },
    "age_hours": 241,
    "powers": {
-    "reach": 2.88,
+    "reach": 2.87,
     "value": 1.39
    },
-   "viral_score": 2.308,
-   "hook_score": 2.135,
+   "viral_score": 2.301,
+   "hook_score": 2.131,
    "final": true
   },
   {
@@ -247,11 +247,11 @@
    },
    "age_hours": 241,
    "powers": {
-    "reach": 4.58,
-    "value": 3.93
+    "reach": 4.56,
+    "value": 3.95
    },
-   "viral_score": 4.33,
-   "hook_score": 4.255,
+   "viral_score": 4.323,
+   "hook_score": 4.253,
    "final": true
   },
   {
@@ -370,10 +370,10 @@
    "video_id": "BSkVGe-2a8g",
    "powers": {
     "reach": 1.3,
-    "value": 2.3
+    "value": 2.31
    },
-   "viral_score": 1.687,
-   "hook_score": 1.803,
+   "viral_score": 1.688,
+   "hook_score": 1.805,
    "final": true
   },
   {
@@ -508,11 +508,11 @@
    },
    "age_hours": 257,
    "powers": {
-    "reach": 2.34,
-    "value": 1.28
+    "reach": 2.32,
+    "value": 1.29
    },
-   "viral_score": 1.932,
-   "hook_score": 1.81,
+   "viral_score": 1.926,
+   "hook_score": 1.807,
    "final": true
   },
   {
@@ -578,10 +578,10 @@
    "age_hours": 251,
    "powers": {
     "reach": 5,
-    "value": 2.4
+    "value": 2.41
    },
-   "viral_score": 3.998,
-   "hook_score": 3.698,
+   "viral_score": 4.003,
+   "hook_score": 3.704,
    "final": true
   },
   {
@@ -722,11 +722,11 @@
    },
    "age_hours": 248,
    "powers": {
-    "reach": 1.27,
-    "value": 3.16
+    "reach": 1.26,
+    "value": 3.17
    },
-   "viral_score": 1.994,
-   "hook_score": 2.212,
+   "viral_score": 1.996,
+   "hook_score": 2.217,
    "final": true
   },
   {
@@ -872,10 +872,10 @@
    "age_hours": 249,
    "powers": {
     "reach": 5,
-    "value": 2.05
+    "value": 2.06
    },
-   "viral_score": 3.864,
-   "hook_score": 3.523,
+   "viral_score": 3.868,
+   "hook_score": 3.529,
    "final": true
   },
   {
@@ -948,7 +948,7 @@
     "reach": 0.15,
     "value": 5
    },
-   "viral_score": 2.016,
+   "viral_score": 2.015,
    "hook_score": 2.575,
    "final": true
   },
@@ -1091,11 +1091,11 @@
    },
    "age_hours": 244,
    "powers": {
-    "reach": 1.15,
-    "value": 3.49
+    "reach": 1.14,
+    "value": 3.51
    },
-   "viral_score": 2.048,
-   "hook_score": 2.318,
+   "viral_score": 2.051,
+   "hook_score": 2.325,
    "final": true
   },
   {
@@ -1316,10 +1316,10 @@
    "age_hours": 256,
    "powers": {
     "reach": 5,
-    "value": 1.71
+    "value": 1.72
    },
-   "viral_score": 3.734,
-   "hook_score": 3.354,
+   "viral_score": 3.738,
+   "hook_score": 3.359,
    "final": true
   },
   {
@@ -1450,8 +1450,8 @@
     "reach": 5,
     "value": 0.87
    },
-   "viral_score": 3.411,
-   "hook_score": 2.934,
+   "viral_score": 3.412,
+   "hook_score": 2.936,
    "final": true
   },
   {
@@ -1658,8 +1658,8 @@
     "reach": 0.19,
     "value": 5
    },
-   "viral_score": 2.042,
-   "hook_score": 2.597,
+   "viral_score": 2.041,
+   "hook_score": 2.596,
    "final": true
   },
   {
@@ -1806,8 +1806,8 @@
     "reach": 0.58,
     "value": 0.0
    },
-   "viral_score": 0.359,
-   "hook_score": 0.291,
+   "viral_score": 0.357,
+   "hook_score": 0.29,
    "final": true
   },
   {
@@ -1953,8 +1953,8 @@
     "reach": 5,
     "value": 1.62
    },
-   "viral_score": 3.698,
-   "hook_score": 3.308,
+   "viral_score": 3.702,
+   "hook_score": 3.312,
    "final": true
   },
   {
@@ -2075,16 +2075,16 @@
    "metrics": {
     "likes": 6.0,
     "comments": 0,
-    "views": 10905.0,
-    "reach": 10905.0
+    "views": 10916.0,
+    "reach": 10916.0
    },
-   "age_hours": 217,
+   "age_hours": 222,
    "powers": {
     "reach": 5,
     "value": 1.01
    },
-   "viral_score": 3.465,
-   "hook_score": 3.004
+   "viral_score": 3.466,
+   "hook_score": 3.006
   },
   {
    "id": "20261224-0042B",
@@ -2156,7 +2156,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 212,
+   "age_hours": 217,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -2224,16 +2224,16 @@
    "metrics": {
     "likes": 21.0,
     "comments": 0,
-    "views": 24711.0,
-    "reach": 24711.0
+    "views": 24719.0,
+    "reach": 24719.0
    },
-   "age_hours": 193,
+   "age_hours": 198,
    "powers": {
     "reach": 5,
     "value": 1.56
    },
-   "viral_score": 3.676,
-   "hook_score": 3.278
+   "viral_score": 3.679,
+   "hook_score": 3.282
   },
   {
    "id": "20261225-0034B",
@@ -2299,7 +2299,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 188,
+   "age_hours": 193,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -2368,10 +2368,10 @@
    "metrics": {
     "likes": 1.0,
     "comments": 0,
-    "views": 1832.0,
-    "reach": 1832.0
+    "views": 1842.0,
+    "reach": 1842.0
    },
-   "age_hours": 169,
+   "age_hours": 174,
    "powers": {
     "reach": 1.0,
     "value": 1.0
@@ -2444,7 +2444,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 164,
+   "age_hours": 169,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -2518,7 +2518,7 @@
     "views": 0,
     "reach": 0
    },
-   "age_hours": 146,
+   "age_hours": 151,
    "powers": {
     "reach": 0.0,
     "value": 0.0
@@ -2586,16 +2586,16 @@
    "metrics": {
     "likes": 11.0,
     "comments": 0,
-    "views": 9386.0,
-    "reach": 9386.0
+    "views": 9498.0,
+    "reach": 9498.0
    },
-   "age_hours": 121,
+   "age_hours": 126,
    "powers": {
     "reach": 5,
-    "value": 2.15
+    "value": 2.13
    },
-   "viral_score": 3.903,
-   "hook_score": 3.574
+   "viral_score": 3.897,
+   "hook_score": 3.567
   },
   {
    "id": "20261229-0419B",
@@ -3059,6 +3059,60 @@
    "published": true,
    "manual": true,
    "published_at": "2027-01-01T20:52:02.420839+05:30"
+  },
+  {
+   "id": "20270102-0141B",
+   "reel": "B",
+   "topic": "Salary vachaka first day aracheyi adirite adhi maha bhagyama leda kharchula sanketama? Elders cheppe 4 truths.",
+   "title": "జీతం రోజు **అరచేతి దురద** అదృష్టమా లేక ఖర్చా?",
+   "points": [
+    "జీతం పడ్డ రోజే అరచేతిలో దురద వస్తే పెద్దలు ధనలాభం అంటారు.",
+    "కుడి చేతి అదయితే డబ్బు చేతికి వస్తుందని అందరి నమ్మకం.",
+    "ఎడమ చేతిలో దురద ఉంటే ఖర్చులు పెరిగే సూచన అంటారు.",
+    "కొత్త ఉద్యోగంలో చేరిన తొలి నెలలో ఇది ఎక్కువగా కనిపిస్తుంది.",
+    "ఆఫీస్ పని ఒత్తిడి వల్ల కూడా ఇలా జరగవచ్చని సైన్స్ చెబుతుంది.",
+    "పెద్దల మాటలను నమ్మాలా వద్దా అనేది మీ ఆలోచనపై ఆధారపడి ఉంటుంది."
+   ],
+   "yt_title": "జీతం వచ్చిన మొదటి రోజు అరచేతి దురద పుడితే ఏంటి? #shorts",
+   "description": "జీతం వచ్చిన రోజు అరచేతి అదరడం గురించి పెద్దలు ఏం చెబుతారో ఈ వీడియోలో చూడండి.\n\nమరిన్ని ఆసక్తికరమైన విషయాల కోసం మన ఛానెల్ ని సబ్స్క్రైబ్ చేసుకోండి.\n\n#shorts #telugu #salarybeliefs #palmitchingsuperstition #telugubeliefs",
+   "tags": [
+    "salary beliefs",
+    "palm itching superstition",
+    "telugu beliefs",
+    "job life telugu",
+    "money signs",
+    "telugu shorts",
+    "telugu podcast",
+    "telugu one originals",
+    "telugu channel",
+    "think telugu podcast",
+    "telugu",
+    "తెలుగు"
+   ],
+   "labels": {
+    "niche": "beliefs_traits",
+    "format": "signs_beliefs",
+    "look": "torn",
+    "accent": "#1565C0",
+    "title_style": "if you can't do these...",
+    "photos": "1",
+    "hook_type": "curiosity",
+    "title_len": "medium (6-8 words)",
+    "has_number": "no",
+    "is_question": "yes"
+   },
+   "why": {
+    "why_niche": "testing (new idea)",
+    "why_title": "testing (new idea)",
+    "why_title_len": "proven winner",
+    "why_photos": "proven winner",
+    "why_format": "testing (new idea)",
+    "why_look": "proven winner"
+   },
+   "music": "calm2.mp3",
+   "made_on": "2027-01-02",
+   "folder": "youtube/posts/20270102-0141B",
+   "published": false
   }
  ],
  "playbook": [
@@ -3076,8 +3130,8 @@
   "AVOID: Do not use numbers in titles as they underperform compared to no-number titles."
  ],
  "baseline": {
-  "reach": 1832.0,
-  "value": 0.546
+  "reach": 1842.0,
+  "value": 0.543
  },
  "last_report": "2026-12-27",
  "used_photos": [
@@ -3136,18 +3190,19 @@
   "us15cXFq_G5IU",
   "uscQzUbJIx7qE",
   "usHgpkouYZrSY",
-  "usVuVERuIXWMc"
+  "usVuVERuIXWMc",
+  "usOXBE0-PGPUE"
  ],
  "active_powers": [
   "reach",
   "value"
  ],
  "winner_formulas": [
-  "Niche topic + 1 photo layout + problems_if/signs_beliefs format + medium title under 8 words + truth or curiosity hook",
-  "Psychology/Beliefs focus + classic or torn background + 1 photo + conversational Telugu bullet points + zero number title style",
-  "Short title (3-6 words) + curiosity gap hook + 1 photo visual + behavioral consequence points + high engagement style"
+  "Niche Hook (Psychology/Beliefs) + 1 Photo Layout + Problem/Sign Format + Relatable Bullet Points",
+  "Curiosity Title (Under 8 words, No Numbers) + Classic Visual Style + Truth Hook + Actionable Takeaway",
+  "Behavioral Consequence Format (Problems If...) + Torn Background + Short Title + Direct Human Truth"
  ],
- "insight": "Data shows that psychology and beliefs_traits niches utilizing single-photo layouts with medium-to-short titles under 8 words achieve the highest engagement and reach. Conversely, using 2 photos, adding numbers in titles, or writing long titles over 8 words consistently hurts performance.",
- "learned_on": "2027-01-01",
+ "insight": "Data shows that psychology and beliefs_traits niches dominate viewer engagement when paired with single-photo layouts and concise titles under 8 words. Avoiding numbers in titles and relying on curiosity or truth hooks significantly drives higher reach and retention.",
+ "learned_on": "2027-01-02",
  "last_month_report": "2027-01-01"
 }
