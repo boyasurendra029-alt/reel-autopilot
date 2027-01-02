@@ -2653,7 +2653,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 134,
+   "age_hours": 157,
    "reach_24h": 7156,
    "powers": {
     "reach": 1.93,
@@ -2726,7 +2726,7 @@
     "keyword_comments": 14,
     "source": "buffer"
    },
-   "age_hours": 110,
+   "age_hours": 133,
    "reach_24h": 3365,
    "kw_checked": true,
    "powers": {
@@ -2795,7 +2795,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 87,
+   "age_hours": 110,
    "reach_24h": 2279,
    "powers": {
     "reach": 0.6,
@@ -2862,7 +2862,7 @@
     "keyword_comments": 0,
     "source": "buffer"
    },
-   "age_hours": 41
+   "age_hours": 65
   },
   {
    "id": "20261231-2108A",
